@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Night of the Scout Camp — Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="fog"></div>
+<div class="stars"></div>
+
+<audio id="bg-music" src="audio/bg-ambient.mp3" loop preload="auto"></audio>
+<audio id="narration-audio" preload="auto"></audio>
+
+<!-- Optional login — never blocks play. Logged-out players just play normally. -->
+<div class="auth-bar" id="auth-bar">
+  <div class="auth-bar-logged-out" id="auth-bar-logged-out">
+    <button class="auth-bar-btn" id="auth-login-open-btn" onclick="toggleLoginForm()">เข้าสู่ระบบ / LOGIN</button>
+    <div class="auth-login-form" id="auth-login-form" style="display:none;">
+      <input type="email" id="auth-email-input" placeholder="อีเมลของคุณ">
+      <button class="auth-bar-btn" onclick="sendMagicLink()">ส่งลิงก์เข้าสู่ระบบ</button>
+      <p class="auth-status" id="auth-login-status"></p>
+    </div>
+  </div>
+  <div class="auth-bar-logged-in" id="auth-bar-logged-in" style="display:none;">
+    <span class="auth-email" id="auth-user-email"></span>
+    <button class="auth-bar-btn" onclick="logoutUser()">ออกจากระบบ</button>
+  </div>
+</div>
+
+<div id="app">
+
+  <!-- TITLE SCREEN -->
+  <section class="screen active" id="screen-title">
+    <div class="moon"></div>
+    <h1 class="title-th">คืนค่ายลูกเสือ</h1>
+    <h2 class="title-en">The Night of the Scout Camp</h2>
+    <p class="subtitle">School Urban Legend — Reading Adventure Demo</p>
+    <button class="btn-primary" onclick="goTo('screen-consent')">เริ่มเกม / START</button>
+    <p class="hint">Demo เวอร์ชันทดสอบ — ครอบคลุม Episode 1</p>
+  </section>
+
+  <!-- RESEARCH CONSENT -->
+  <section class="screen" id="screen-consent">
+    <h2 class="section-title">แบบขอความยินยอมเข้าร่วมงานวิจัย<br><span class="en">Research Consent Form</span></h2>
+    <div class="consent-box">
+      <p class="consent-text">
+        เกมนี้เป็นส่วนหนึ่งของงานวิจัยเรื่องการพัฒนาทักษะการอ่านภาษาอังกฤษผ่านเกม
+        "คืนค่ายลูกเสือ" (The Night of the Scout Camp) โดยอาจารย์พนิดา ภาควิชาเทคโนโลยี
+        สารสนเทศและนวัตกรรมดิจิทัล มหาวิทยาลัยธนบุรี หากคุณยินยอม ระบบจะบันทึกผลการเล่น
+        (คะแนน ระดับที่ได้ การใช้ปุ่มช่วยอ่าน เวลาที่ใช้) เพื่อใช้วิเคราะห์ในงานวิจัยเท่านั้น
+        ไม่มีการเปิดเผยชื่อจริงต่อสาธารณะ การเข้าร่วมเป็นไปโดยสมัครใจ — ไม่ยินยอมก็ยังเล่น
+        เกมได้ตามปกติ เพียงแต่จะไม่มีการบันทึกข้อมูลไปยังงานวิจัย
+      </p>
+      <p class="consent-text en">
+        This game is part of a research study on English reading skill development
+        ("The Night of the Scout Camp") by instructor Panida, Dept. of IT and Digital
+        Innovation, Thonburi University. If you agree, gameplay results (score, level
+        reached, use of reading-support buttons, time spent) will be recorded for
+        research analysis only. No real names are disclosed publicly. Participation is
+        voluntary — you may still play the full game without agreeing; your data simply
+        will not be recorded for the study.
+      </p>
+
+      <div class="consent-field">
+        <label for="consent-nickname">ชื่อเล่น หรือรหัสนักเรียน / Nickname or student code</label>
+        <input type="text" id="consent-nickname" placeholder="เช่น P007 หรือ น้องฟ้า">
+      </div>
+      <div class="consent-field">
+        <label for="consent-room">ห้อง/ชั้นเรียน / Class or room</label>
+        <input type="text" id="consent-room" placeholder="เช่น ม.2/3">
+      </div>
+      <div class="consent-field">
+        <label for="consent-age">อายุ / Age</label>
+        <input type="number" id="consent-age" min="5" max="99" placeholder="เช่น 14" oninput="updateConsentMinorUI()">
+      </div>
+
+      <div class="consent-field consent-minor-box" id="consent-minor-row" style="display:none;">
+        <p class="consent-minor-note">⚠️ เนื่องจากอายุต่ำกว่า 18 ปี ต้องได้รับความยินยอมจากผู้ปกครองด้วย / Since you are under 18, a parent or guardian must also consent.</p>
+        <label class="consent-checkbox">
+          <input type="checkbox" id="consent-parent-ok">
+          ผู้ปกครองของฉันรับทราบและยินยอมให้เข้าร่วมงานวิจัยนี้ / My parent or guardian is aware of and agrees to this research
+        </label>
+        <input type="text" id="consent-parent-name" placeholder="ชื่อผู้ปกครอง / Parent or guardian's name">
+      </div>
+
+      <label class="consent-checkbox consent-self-row">
+        <input type="checkbox" id="consent-self-ok">
+        ฉันอ่านและเข้าใจข้อตกลงข้างต้นแล้ว และยินยอมเข้าร่วมงานวิจัยนี้ / I have read and understood the above and agree to participate
+      </label>
+
+      <p class="consent-error" id="consent-error"></p>
+
+      <div class="consent-actions">
+        <button class="btn-primary" onclick="submitConsent(true)">ยินยอม / AGREE &amp; CONTINUE</button>
+        <button class="btn-secondary" onclick="submitConsent(false)">ไม่ยินยอม (เล่นแบบไม่เก็บข้อมูล) / DECLINE</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO CINEMATIC -->
+  <section class="screen" id="screen-intro-video">
+    <div class="video-wrap">
+      <video id="intro-video" src="video/intro.mp4" playsinline preload="auto"></video>
+    </div>
+    <button class="btn-skip" onclick="skipIntroVideo()">ข้าม / SKIP ▶</button>
+  </section>
+
+  <!-- AVATAR SELECT (independent of CEFR tier) -->
+  <section class="screen" id="screen-avatar">
+    <h2 class="section-title">เลือกอวตารของคุณ<br><span class="en">Choose Your Avatar</span></h2>
+    <p class="section-desc">เลือกได้อิสระตามใจชอบ ไม่เกี่ยวกับระดับภาษาที่จะได้รับ</p>
+    <div class="avatar-grid" id="avatar-grid"></div>
+    <button class="btn-primary" id="avatar-next-btn" disabled onclick="goTo('screen-placement')">ถัดไป / NEXT</button>
+  </section>
+
+  <!-- CEFR PLACEMENT TEST -->
+  <section class="screen" id="screen-placement">
+    <h2 class="section-title">แบบทดสอบวัดระดับก่อนเข้าค่าย<br><span class="en">Placement Test</span></h2>
+    <p class="section-desc">ตอบคำถามให้ดีที่สุด ระบบจะจัดหมู่ลูกเสือให้ตรงกับระดับภาษาอังกฤษของคุณ</p>
+    <div class="mission-panel placement-panel">
+      <div class="quiz-progress" id="placement-progress"></div>
+      <div class="mission-question" id="placement-q"></div>
+      <div class="mission-choices" id="placement-choices"></div>
+    </div>
+    <p class="skip-link" onclick="skipPlacementToFirstExercise()">ข้ามแบบทดสอบ (สำหรับอาจารย์ทดสอบระบบ)</p>
+  </section>
+
+  <!-- PLACEMENT RESULT -->
+  <section class="screen" id="screen-placement-result">
+    <div class="moon"></div>
+    <h2 class="section-title">ผลการวัดระดับ<br><span class="en">Your Result</span></h2>
+    <div class="result-card">
+      <span class="tier-name" id="result-name"></span>
+      <span class="tier-level" id="result-level"></span>
+      <span class="tier-desc" id="result-desc"></span>
+    </div>
+    <p class="section-desc" id="result-score"></p>
+    <button class="btn-primary" id="result-continue">เข้าค่าย / ENTER CAMP</button>
+  </section>
+
+  <!-- SCENE: CAMPFIRE -->
+  <section class="screen" id="screen-campfire">
+    <div class="scene-art art-campfire">
+      <div class="silhouette-trees"></div>
+      <div class="campfire-glow"></div>
+      <div class="scout-circle"></div>
+    </div>
+    <div class="dialogue-box">
+      <p class="episode-title">EP.1 <span class="en">The Extra Voice</span></p>
+      <button class="btn-voice" onclick="playSceneVoice('screen-campfire')">🔊 Play Voice</button>
+      <div class="story-passages" id="story-passages-screen-campfire"></div>
+      <div class="scene-next-area" id="next-area-screen-campfire"></div>
+    </div>
+  </section>
+
+  <!-- SCENE: INVESTIGATION / READING MISSIONS -->
+  <section class="screen" id="screen-rollcall">
+    <div class="scene-art art-rollcall">
+      <div class="lantern-light"></div>
+    </div>
+    <div class="dialogue-box">
+      <button class="btn-voice" onclick="playSceneVoice('screen-rollcall')">🔊 Play Voice</button>
+      <div class="story-passages" id="story-passages-screen-rollcall"></div>
+      <div class="mission-panel">
+        <div class="score-bar">💰 <span id="mission-score-val">0</span> / 100</div>
+        <div id="mission-progress" class="mission-progress"></div>
+        <div id="mission-body"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE: SUPPLY ROOM / UNLOCK -->
+  <section class="screen" id="screen-unlock">
+    <div class="scene-art art-unlock">
+      <div class="unlock-glow"></div>
+    </div>
+    <div class="dialogue-box">
+      <button class="btn-voice" onclick="playSceneVoice('screen-unlock')">🔊 Play Voice</button>
+      <p class="unlock-banner">🔓 UNLOCKED</p>
+      <div class="story-passages" id="story-passages-screen-unlock"></div>
+      <div class="reward-item" id="unlock-reward-item">📓 Received: Mission Notebook</div>
+      <p class="unlock-score-line">คุณสืบสวนภารกิจคืนนี้ได้ <span id="unlock-score-val">0</span> / 100 คะแนน = 💰 <span id="unlock-gold-val">0</span> เหรียญทอง</p>
+      <div class="scene-next-area" id="next-area-screen-unlock"></div>
+    </div>
+  </section>
+
+  <!-- SCENE: EP2 STORY — THE LIBRARY -->
+  <section class="screen" id="screen-library">
+    <div class="scene-art art-rollcall">
+      <div class="lantern-light"></div>
+    </div>
+    <div class="dialogue-box">
+      <p class="episode-title">EP.2 <span class="en">The Scratched Name</span></p>
+      <button class="btn-voice" onclick="playSceneVoice('screen-library')">🔊 Play Voice</button>
+      <div class="story-passages" id="story-passages-screen-library"></div>
+      <div class="scene-next-area" id="next-area-screen-library"></div>
+    </div>
+  </section>
+
+  <!-- SCENE: EP2 OUTRO — "...PRESENT." -->
+  <section class="screen" id="screen-ep2-outro">
+    <div class="scene-art art-campfire">
+      <div class="silhouette-trees"></div>
+      <div class="scout-circle"></div>
+    </div>
+    <div class="dialogue-box">
+      <button class="btn-voice" onclick="playSceneVoice('screen-ep2-outro')">🔊 Play Voice</button>
+      <div class="story-passages" id="story-passages-screen-ep2-outro"></div>
+      <div class="scene-next-area" id="next-area-screen-ep2-outro"></div>
+    </div>
+  </section>
+
+  <!-- ENDING / TEASER -->
+  <section class="screen" id="screen-ending">
+    <div class="moon moon-end"></div>
+    <h2 class="section-title" id="ending-heading">จบ Episode 1<br><span class="en">End of Episode 1</span></h2>
+    <button class="btn-voice" onclick="playSceneVoice('screen-ending')">🔊 Play Voice</button>
+    <div class="ending-card">
+      <p class="ending-title" id="ending-title"></p>
+      <div class="story-passages" id="story-passages-screen-ending"></div>
+    </div>
+    <div class="gold-summary">
+      <p>💰 เหรียญทองที่ได้ตอนนี้: <span id="ending-gold"></span> / 100</p>
+      <p class="exchange-note">อัตราแลก: เหรียญทองสะสม 10 เหรียญ = 1 คะแนนเก็บในห้องเรียน — ครูเป็นผู้ดำเนินการแลกให้เท่านั้น</p>
+    </div>
+    <p class="teaser" id="ending-teaser">Episode 2: The Scratched Name — เร็ว ๆ นี้ / Coming soon</p>
+
+    <div class="leaderboard-save" id="leaderboard-save-box">
+      <input type="text" id="nickname-input" maxlength="16" placeholder="ตั้งชื่อเล่นผู้เล่น (ไม่ต้องใช้ชื่อจริง)">
+      <button class="btn-primary small" onclick="saveToLeaderboard()">บันทึกคะแนน / SAVE SCORE</button>
+    </div>
+    <div class="course-complete-banner" id="course-complete-banner" style="display:none;">🎉 ผ่านทุกระดับแล้ว! 🎉</div>
+    <button class="btn-primary" id="ending-continue-ep2-btn" style="display:none;" onclick="goTo('screen-library')">ไปต่อ EP.2 / CONTINUE TO EP.2 →</button>
+    <button class="btn-primary" id="ending-levelup-btn" style="display:none;" onclick="levelUpToNextTier()">เลื่อนระดับ / LEVEL UP → เล่น <span id="levelup-next-tier"></span> ต่อเลย</button>
+    <button class="btn-primary" onclick="goTo('screen-leaderboard')">ดู Leaderboard</button>
+    <button class="btn-primary" onclick="restartGame()">เล่นอีกครั้ง / PLAY AGAIN</button>
+  </section>
+
+  <div class="fireworks-layer" id="fireworks-layer"></div>
+  <audio id="cheer-audio" src="audio/course-complete-cheer.mp3" preload="none"></audio>
+
+  <!-- LEADERBOARD -->
+  <section class="screen" id="screen-leaderboard">
+    <h2 class="section-title">กระดานผู้เล่น<br><span class="en">Leaderboard</span></h2>
+    <p class="section-desc">แสดงอันดับด้วยชื่อเล่น/อวตารเท่านั้น (Top 10 + อันดับของคุณ)</p>
+    <div id="leaderboard-list" class="leaderboard-list"></div>
+    <button class="btn-primary" onclick="restartGame()">เล่นอีกครั้ง / PLAY AGAIN</button>
+  </section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
