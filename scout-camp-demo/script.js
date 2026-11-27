@@ -10,55 +10,56 @@ const A1_MISSION = {
       title: "Camp Schedule",
       instructionTh: "อ่านตารางกิจกรรมค่าย แล้วตอบคำถาม",
       instructionEn: "Read the camp schedule, then answer the questions.",
+      image: "images/ep1-dawn-salute.jpg",
       table: {
         caption: "THARNTHIP WITTAYAKHOM SCHOOL — SCOUT CAMP, DAY 1 (Jan 25, 1998)",
         headers: ["Time", "Activity", "Place"],
         rows: [
-          ["07.30 – 08.00", "Sign Up", "Camp Office"],
-          ["08.00 – 08.30", "Flag Time and Prayer", "Parade Ground"],
-          ["08.30 – 09.00", "Camp Opening", "Main Field"],
-          ["09.00 – 10.00", "Team Games", "Activity Area"],
-          ["10.30 – 11.00", "Scout Learning", "Learning Area"],
-          ["11.00 – 11.30", "Scout Skills", "Training Ground"],
-          ["12.00 – 01.00", "Lunch", "Dining Hall"],
-          ["01.00 – 03.00", "Walk in the Forest", "Pine Forest Trail"],
-          ["03.00 – 04.30", "Scout Test", "Scout Training Area"],
-          ["04.30 – 05.30", "Put Up Tents / Shower", "Campsite"],
-          ["05.30 – 06.30", "Dinner", "Dining Hall"],
-          ["06.30 – 07.30", "Guest Talk", "Main Hall"],
-          ["07.30 – 08.30", "Campfire Show Practice", "Campfire Ground"],
-          ["08.30 – 09.00", "Night Prayer and News", "Main Field"],
-          ["09.00", "Bedtime", "Campsite"]
+          ["07:30 A.M. – 08:00 A.M.", "Sign Up", "Camp Office"],
+          ["08:00 A.M. – 08:30 A.M.", "Flag Time and Prayer", "Parade Ground"],
+          ["08:30 A.M. – 09:00 A.M.", "Camp Opening", "Main Field"],
+          ["09:00 A.M. – 10:00 A.M.", "Team Games", "Activity Area"],
+          ["10:30 A.M. – 11:00 A.M.", "Scout Learning", "Learning Area"],
+          ["11:00 A.M. – 11:30 A.M.", "Scout Skills", "Training Ground"],
+          ["12:00 P.M. – 01:00 P.M.", "Lunch", "Dining Hall"],
+          ["01:00 P.M. – 03:00 P.M.", "Walk in the Forest", "Pine Forest Trail"],
+          ["03:00 P.M. – 04:30 P.M.", "Scout Test", "Scout Training Area"],
+          ["04:30 P.M. – 05:30 P.M.", "Put Up Tents / Shower", "Campsite"],
+          ["05:30 P.M. – 06:30 P.M.", "Dinner", "Dining Hall"],
+          ["06:30 P.M. – 07:30 P.M.", "Guest Talk", "Main Hall"],
+          ["07:30 P.M. – 08:30 P.M.", "Campfire Show Practice", "Campfire Ground"],
+          ["08:30 P.M. – 09:00 P.M.", "Night Prayer and News", "Main Field"],
+          ["09:00 P.M.", "Bedtime", "Campsite"]
         ]
       },
       questions: [
         {
           q: "What time did the camp opening begin?",
-          choices: ["07.30 – 08.00", "08.00 – 08.30", "08.30 – 09.00", "09.00 – 10.00"],
+          choices: ["07:30 A.M. – 08:00 A.M.", "08:00 A.M. – 08:30 A.M.", "08:30 A.M. – 09:00 A.M.", "09:00 A.M. – 10:00 A.M."],
           correct: 2,
-          hint: "ดูแถวที่สามของตาราง (เวลา 08.30–09.00)"
+          hint: "ดูแถวที่สามของตาราง (เวลา 08:30 A.M. – 09:00 A.M.)"
         },
         {
-          q: "Which activity started at 10:30 a.m.?",
+          q: "Which activity started at 10:30 A.M.?",
           choices: ["Walk in the Forest", "Team Games", "Scout Skills", "Scout Learning"],
           correct: 3,
-          hint: "ดูแถวเวลา 10.30–11.00 ในตาราง"
+          hint: "ดูแถวเวลา 10:30 A.M. – 11:00 A.M. ในตาราง"
         },
         {
           q: "Where did the students have lunch?",
           choices: ["Dining Hall", "Main Field", "Main Hall", "Campsite"],
           correct: 0,
-          hint: "ดูแถวเวลา 12.00–01.00"
+          hint: "ดูแถวเวลา 12:00 P.M. – 01:00 P.M."
         },
         {
           q: "Where was the walk in the forest?",
           choices: ["Activity Area", "Scout Training Area", "Learning Area", "Pine Forest Trail"],
           correct: 3,
-          hint: "ดูแถวเวลา 01.00–03.00"
+          hint: "ดูแถวเวลา 01:00 P.M. – 03:00 P.M."
         },
         {
           q: "What time must students go to bed?",
-          choices: ["07.30", "08.30", "09.00", "10.00"],
+          choices: ["07:30 P.M.", "08:30 P.M.", "09:00 P.M.", "10:00 P.M."],
           correct: 2,
           hint: "ดูแถวสุดท้ายของตาราง"
         }
@@ -75,34 +76,39 @@ const A1_MISSION = {
         "Keep your tent clean.",
         "Do not play near the river.",
         "Do not go into the forest alone.",
-        "Be quiet after 9:00 p.m.",
+        "Be quiet after 09:00 P.M.",
         "Tell a teacher if you feel sick.",
-        "Do not go to the old campsite after 8:00 p.m.",
+        "Do not go to the old campsite after 08:00 P.M.",
         "Do not leave the camp at night."
       ],
       situations: [
         {
-          text: "It is 10:00 p.m. Ben sings and talks loudly outside his tent.",
-          correctRule: "Be quiet after 9:00 p.m.",
+          text: "It is 10:00 P.M. Ben sings and talks loudly outside his tent.",
+          image: "images/ep1-match-quiet.jpg",
+          correctRule: "Be quiet after 09:00 P.M.",
           hint: "เกี่ยวกับเวลาที่ต้องเงียบตอนกลางคืน"
         },
         {
           text: "Jack feels sick. He goes to bed but does not tell a teacher.",
+          image: "images/ep1-match-sick.jpg",
           correctRule: "Tell a teacher if you feel sick.",
           hint: "เกี่ยวกับการแจ้งครูเมื่อไม่สบาย"
         },
         {
           text: "At night, Emma leaves her friends. She walks around the camp alone.",
+          image: "images/ep1-match-alone.jpg",
           correctRule: "Stay with your group.",
           hint: "เกี่ยวกับการอยู่กับกลุ่มเสมอ"
         },
         {
           text: "Mike does not clean his tent. His clothes and food are on the floor.",
+          image: "images/ep1-match-tent.jpg",
           correctRule: "Keep your tent clean.",
           hint: "เกี่ยวกับความสะอาดของเต็นท์"
         },
         {
           text: "Lucy and her friends swim and play near the river.",
+          image: "images/ep1-match-river.jpg",
           correctRule: "Do not play near the river.",
           hint: "เกี่ยวกับการเล่นน้ำใกล้แม่น้ำ"
         }
@@ -148,312 +154,450 @@ They found a school bag near some trees, but they could not find the student.`,
 const A2_MISSION = {
   type: "multi",
   stages: [
-    {
-      kind: "quiz",
-      label: "เอกสาร 1 / Document 1",
-      title: "Camp Notice Board",
-      instructionTh: "อ่านประกาศหน้าค่าย แล้วตอบคำถาม",
-      instructionEn: "Read the camp notice board, then answer the questions.",
-      table: null,
-      text: `CAMP NOTICE BOARD
-Scout Camp, Chiang Mai — Night of January 25
-
-Welcome back, scouts. Please read this before lights-out.
-
-1. Stay with your group after dark.
-2. Lights-out is at 9:00 PM.
-3. Do not walk near the old forest path at night.
-4. If you hear your name during the night roll call, do not answer.
-   Only a teacher calls names at night.
-5. If you feel scared, go to the teacher's tent by the flagpole.
-
-Note: Patrol 7 is not using Tent Block C this year. The block
-has been empty since 1998.`,
-      questions: [
-        {
-          q: "What time is lights-out?",
-          choices: ["8:00 PM", "9:00 PM", "10:00 PM", "Midnight"],
-          correct: 1,
-          hint: "ดูข้อ 2 ในประกาศ"
-        },
-        {
-          q: "What should you do if you hear your name called at night?",
-          choices: ["Answer loudly", "Walk outside to look", "Do not answer", "Tell your friend first"],
-          correct: 2,
-          hint: "ดูข้อ 4 ในประกาศ"
-        },
-        {
-          q: "Since when has Tent Block C been empty?",
-          choices: ["2020", "1998", "2025", "Last year"],
-          correct: 1,
-          hint: "ดูโน้ตท้ายประกาศ"
-        }
+{
+      "kind": "quiz",
+      "label": "เอกสาร 1 / Document 1",
+      "title": "Scout Camp Schedule — A2",
+      "instructionTh": "อ่านตารางเวลาแล้วเลือกคำตอบที่ตรงกับข้อมูล",
+      "instructionEn": "Read the schedule and choose the best answer.",
+      "image": "images/ep1-dawn-salute.jpg",
+      "table": {
+        "caption": "THARNTHIP WITTAYAKHOM SCHOOL — SCOUT CAMP DAY 1 — January 25, 1998",
+        "headers": [
+          "Time",
+          "Activity",
+          "Place"
+        ],
+        "rows": [
+          ["07:30 A.M. – 08:00 A.M.", "Registration", "Camp Office"],
+          ["08:00 A.M. – 08:30 A.M.", "Flag Ceremony and Prayer", "Parade Ground"],
+          ["08:30 A.M. – 09:00 A.M.", "Opening Ceremony", "Main Field"],
+          ["09:00 A.M. – 10:00 A.M.", "Team Games", "Activity Area"],
+          ["10:30 A.M. – 11:00 A.M.", "Scout Learning", "Learning Area"],
+          ["11:00 A.M. – 11:30 A.M.", "Scout Skills", "Training Ground"],
+          ["12:00 P.M. – 01:00 P.M.", "Lunch", "Dining Hall"],
+          ["01:00 P.M. – 03:00 P.M.", "Forest Walk", "Pine Forest Trail"],
+          ["03:00 P.M. – 04:30 P.M.", "Scout Assessment", "Scout Training Area"],
+          ["04:30 P.M. – 05:30 P.M.", "Tent Preparation", "Campsite"],
+          ["05:30 P.M. – 06:30 P.M.", "Dinner", "Dining Hall"],
+          ["06:30 P.M. – 07:30 P.M.", "Guest Talk", "Main Hall"],
+          ["07:30 P.M. – 08:30 P.M.", "Campfire Practice", "Campfire Ground"],
+          ["08:30 P.M. – 09:00 P.M.", "Evening Prayer", "Main Field"],
+          ["09:00 P.M.", "Bedtime", "Campsite"]
+        ]
+      },
+      "questions": [
+        { "q": "Where should a student go at 07:45 A.M.?", "choices": ["Parade Ground","Camp Office","Main Field","Training Ground"], "correct": 1, "hint": "ดูเวลา Registration ในแถวแรก" },
+        { "q": "Which activity comes just before Scout Skills?", "choices": ["Team Games","Forest Walk","Opening Ceremony","Scout Learning"], "correct": 3, "hint": "ดูรายการที่อยู่ก่อน 11:00 A.M. น." },
+        { "q": "Which statement about the Forest Walk is correct?", "choices": ["It begins after lunch at the Pine Forest Trail.","It starts at 10:30 A.M. in the Learning Area.","It takes place before lunch at the Main Field.","It starts at 03:00 P.M. in the Activity Area."], "correct": 0, "hint": "ดูเวลาเริ่มและสถานที่ของ Forest Walk" },
+        { "q": "How long is the Scout Assessment?", "choices": ["30 minutes","1 hour","1 hour and 30 minutes","2 hours"], "correct": 2, "hint": "นับเวลาจาก 03:00 P.M. ถึง 04:30 P.M." },
+        { "q": "Which two activities take place at the Main Field?", "choices": ["Team Games and Dinner","Opening Ceremony and Evening Prayer","Flag Ceremony and Scout Skills","Campfire Practice and Lunch"], "correct": 1, "hint": "หาแถวที่ Place เป็น Main Field สองครั้ง" }
       ]
     },
-    {
-      kind: "match",
-      label: "เอกสาร 2 / Document 2",
-      title: "Camp Rules",
-      instructionTh: "อ่านกฎของค่าย แล้วหาว่าแต่ละสถานการณ์ทำผิดกฎข้อไหน",
-      instructionEn: "Read the camp rules, then find which rule each situation breaks.",
-      rules: [
-        "Stay with your group after dark.",
-        "Lights-out is at 9:00 PM.",
-        "Do not walk near the old forest path at night.",
-        "If you hear your name at night, do not answer."
+{
+      "kind": "match",
+      "label": "เอกสาร 2 / Document 2",
+      "title": "Scout Camp Rules — A2",
+      "instructionTh": "อ่านกฎแล้วจับคู่สถานการณ์กับกฎที่ถูกละเมิด",
+      "instructionEn": "Read the camp rules. Match each situation to the rule that was broken.",
+      "image": "images/ep1-room-mystery.jpg",
+      "rules": [
+        "Always stay with your group during camp activities.",
+        "Keep your tent and belongings clean and tidy.",
+        "Do not swim or play near the river without a teacher.",
+        "Do not enter the forest alone, especially after dark.",
+        "Be quiet after 09:00 P.M. so that other students can sleep.",
+        "Tell a teacher immediately if you feel sick or get hurt.",
+        "Do not visit the old campsite after 08:00 P.M., even with friends.",
+        "Do not leave the camp area at night without a teacher’s permission."
       ],
-      situations: [
-        {
-          text: "It is 9:30 PM. Ann is still outside, talking loudly near her tent.",
-          correctRule: "Lights-out is at 9:00 PM.",
-          hint: "เกี่ยวกับเวลาเงียบ (lights-out)"
-        },
-        {
-          text: "Tom hears someone call his name at midnight. He shouts \"Yes!\" and runs outside.",
-          correctRule: "If you hear your name at night, do not answer.",
-          hint: "เกี่ยวกับการตอบเสียงเรียกชื่อตอนเที่ยงคืน"
-        },
-        {
-          text: "Mia walks alone on the old forest path after dinner.",
-          correctRule: "Do not walk near the old forest path at night.",
-          hint: "เกี่ยวกับเส้นทางป่าเก่า"
-        }
+      "situations": [
+        { "text": "Ben sings loudly outside his tent at 10:00 P.M.", "correctRule": "Be quiet after 09:00 P.M. so that other students can sleep.", "hint": "ดูข้อกำหนดเรื่องเวลาห้ามส่งเสียงดัง" },
+        { "text": "Jack feels ill but goes to sleep without telling a teacher.", "correctRule": "Tell a teacher immediately if you feel sick or get hurt.", "hint": "เมื่อไม่สบายต้องแจ้งใคร" },
+        { "text": "Emma leaves her group during a camp activity and walks away.", "correctRule": "Always stay with your group during camp activities.", "hint": "กฎใดเกี่ยวกับการอยู่กับกลุ่ม" },
+        { "text": "Mike leaves his clothes and food all over the tent floor.", "correctRule": "Keep your tent and belongings clean and tidy.", "hint": "สังเกตคำว่า clean and tidy" },
+        { "text": "Lucy plays near the river while no teacher is watching.", "correctRule": "Do not swim or play near the river without a teacher.", "hint": "กฎใดกำหนดให้มีครูดูแลบริเวณแม่น้ำ" }
+      ]
+    },
+{
+      "kind": "sequence",
+      "label": "เอกสาร 3 / Document 3",
+      "title": "The Northern Daily — Student Missing (A2)",
+      "instructionTh": "อ่านข่าวแล้วเรียงเหตุการณ์ตามลำดับที่เกิดขึ้น ตั้งแต่แรกจนถึงสุดท้าย",
+      "instructionEn": "Read the report and put the five events in chronological order.",
+      "image": "images/ep1-newspaper.jpg",
+      "hint": "สังเกตคำบอกเวลา: began, later, checked, early on Sunday, found",
+      "article": "THE NORTHERN DAILY — MONDAY, JANUARY 26, 1998\nSTUDENT MISSING AFTER SCHOOL CAMP\nCHIANG MAI — A 17-year-old student named Tawan Meesuk disappeared at a school scout camp near Chiang Mai on Saturday night, January 24.\nThe campfire began at about 08:00 P.M. Students enjoyed the activities and later returned to their tents. Teachers checked the tents, but Tawan was not there. Some students remembered seeing him near the campfire.\nPolice arrived early on Sunday morning. They searched the forest paths and found a school bag beside some trees. They still could not find Tawan. The search continued because nobody knew what had happened.",
+      "events": [
+        "The campfire began at about 08:00 P.M.",
+        "The students returned to their tents.",
+        "Teachers checked the tents and discovered Tawan was missing.",
+        "The police arrived early on Sunday morning.",
+        "The police found a school bag beside some trees."
       ]
     }
   ]
 };
 
-// ---- B1: Tracker (150–250 words reading) ----
+const EP2_A2_MISSION = {
+  type: "multi",
+  stages: [
+{
+      "kind": "match",
+      "label": "EP2 — เอกสาร 1 / Document 1",
+      "title": "Old Library Safety and Archive Rules — A2",
+      "instructionTh": "อ่านข้อปฏิบัติในการสำรวจห้องสมุดเก่า แล้วจับคู่สถานการณ์กับข้อที่ถูกละเมิด",
+      "instructionEn": "Read the old-library instructions and match each situation to the rule it breaks.",
+      "image": "images/ep2-bell-tower.jpg",
+      "rules": [
+        "Keep your flashlight on when you walk in the old building.",
+        "Stay with a friend while you look for information.",
+        "Do not touch broken glass or damaged furniture.",
+        "Ask a teacher before opening a locked cupboard.",
+        "Write down the title and date of each document you find.",
+        "Put old papers back in their folders after reading them.",
+        "Do not go upstairs to the closed third floor.",
+        "Tell a teacher if you find something dangerous."
+      ],
+      "situations": [
+        { "text": "Mina walks into the dark library alone to find a book.", "correctRule": "Stay with a friend while you look for information.", "hint": "ลองหากฎที่บอกว่าไม่ควรเข้าไปสำรวจตามลำพัง" },
+        { "text": "Dan finds a letter dated 1998, but he forgets to record its date.", "correctRule": "Write down the title and date of each document you find.", "hint": "หากฎเกี่ยวกับชื่อและวันที่บนเอกสาร" },
+        { "text": "Nok sees a locked cupboard and opens it without asking a teacher.", "correctRule": "Ask a teacher before opening a locked cupboard.", "hint": "ตู้ที่ล็อกอยู่ต้องได้รับอนุญาตก่อน" },
+        { "text": "Pete climbs the stairs to the third floor, although the floor is closed.", "correctRule": "Do not go upstairs to the closed third floor.", "hint": "มองหาข้อห้ามเรื่องชั้นสาม" },
+        { "text": "Sara sees broken glass and picks it up with her bare hands.", "correctRule": "Do not touch broken glass or damaged furniture.", "hint": "แก้วแตกเป็นสิ่งที่ไม่ควรจับ" }
+      ]
+    },
+{
+      "kind": "quiz",
+      "label": "EP2 — เอกสาร 2 / Document 2",
+      "title": "The Scratched Name — Library Evidence (A2)",
+      "image": "images/ep2-old-office.jpg",
+      "instructionTh": "อ่านบันทึกหลักฐานจากห้องสมุดเก่า แล้วตอบคำถามโดยอ้างอิงข้อมูลในบทอ่าน",
+      "instructionEn": "Read the library evidence and choose the best supported answer.",
+      "text": "OLD SCHOOL LIBRARY — YEARBOOK NOTES, 1998\nThe power went out at the camp, so your group used a flashlight to enter the old library. A photograph showed seven scouts from Group 7. However, only six names were printed below it. One name was covered by a dark mark.\nBeside the photograph was another news cutting. It said that a small fire had damaged the old school building and that nobody was hurt. This was different from the earlier report about a missing scout. Your friend found a small brass lantern inside a cupboard. When the lantern shone on the page, some faded letters became easier to see.\nYou still could not read the missing name. A note told you to solve five word clues to find the word that would help you use the lantern.",
+      "questions": [
+        { "q": "How many scouts are shown in the photograph?", "choices": ["Five","Six","Seven","Eight"], "correct": 2, "hint": "นับจำนวนลูกเสือในภาพที่บันทึกกล่าวถึง" },
+        { "q": "What is unusual about the names below the photograph?", "choices": ["There are eight names.","There are only six names.","There are no names.","They are all new names."], "correct": 1, "hint": "เปรียบเทียบจำนวนคนในภาพกับจำนวนชื่อ" },
+        { "q": "What did the second news cutting report?", "choices": ["The library opened again.","All tents were lost.","A student returned home.","A small fire damaged the building."], "correct": 3, "hint": "มองหาประโยคเกี่ยวกับ fire" },
+        { "q": "What helped the students see the faded letters?", "choices": ["A brass lantern","A radio","A map","A clock"], "correct": 0, "hint": "สิ่งใดส่องแสงลงบนหน้าเอกสาร" },
+        { "q": "Why should the students read both reports?", "choices": ["To learn new songs","To prepare dinner","To compare information about the camp","To count the tents"], "correct": 2, "hint": "ข่าวสองฉบับให้ข้อมูลแตกต่างกัน" }
+      ]
+    },
+{
+      "kind": "code",
+      "label": "EP2 — เอกสาร 3 / Document 3",
+      "title": "The Lantern Cipher — A2",
+      "image": "images/ep2-supply-room.jpg",
+      "instructionTh": "เติมคำตอบให้ครบทุกข้อ ช่องสีส้มที่อ่านจากบนลงล่างคือโค้ดลับที่ซ่อนอยู่",
+      "instructionEn": "Fill in each answer. The highlighted (orange) boxes, read top to bottom, reveal the hidden code.",
+      "code": "LIGHT",
+      "downClueEn": "Five answers describe objects or places in the camp story. Use one highlighted letter from each answer to discover what makes faded writing visible.",
+      "downClueTh": "ตอบคำศัพท์เกี่ยวกับค่าย แล้วอ่านตัวอักษรที่ไฮไลต์จากบนลงล่างเพื่อหาคำบอกวิธีทำให้ข้อความที่เลือนหายมองเห็นได้",
+      "entries": [
+        { "num": 1, "clueEn": "A portable lamp with a handle, found in the old cupboard.", "clueTh": "ตะเกียงที่ถือได้", "answer": "LANTERN", "highlightIndex": 0 },
+        { "num": 2, "clueEn": "A bright, hot thing that damaged the old building.", "clueTh": "สิ่งที่ลุกไหม้อาคาร", "answer": "FIRE", "highlightIndex": 1 },
+        { "num": 3, "clueEn": "A door or opening in a fence.", "clueTh": "ประตูทางเข้าในรั้ว", "answer": "GATE", "highlightIndex": 0 },
+        { "num": 4, "clueEn": "A large room where students meet for activities.", "clueTh": "ห้องโถงสำหรับกิจกรรม", "answer": "HALL", "highlightIndex": 0 },
+        { "num": 5, "clueEn": "A small shelter made of cloth where scouts sleep.", "clueTh": "ที่พักผ้าใบของลูกเสือ", "answer": "TENT", "highlightIndex": 0 }
+      ]
+    }
+  ]
+};
+
 const B1_MISSION = {
   type: "multi",
   stages: [
-    {
-      kind: "quiz",
-      label: "เอกสาร 1 / Document 1",
-      title: "Staff Logbook — Night Shift",
-      instructionTh: "อ่านบันทึกเวรกลางคืนของเจ้าหน้าที่ แล้วตอบคำถามเชิงอนุมาน",
-      instructionEn: "Read the staff night-shift logbook, then answer the inference questions.",
-      table: null,
-      text: `STAFF LOGBOOK — NIGHT SHIFT RECORD
-Scout Camp, Chiang Mai — January 25, 1998 (transcribed copy)
-
-21:40 — All patrols checked. Six patrols present. Patrol 7's tent
-area remains closed for maintenance, as it has been since an
-incident years ago that was never fully explained in camp records.
-
-22:05 — A teacher reported hearing a faint voice near the old
-forest path, calling a name that did not match any registered
-student. Staff searched the area but found nothing unusual.
-
-22:30 — Students were reminded, again, that if they hear their
-name called during the night roll call, they must not answer.
-Only camp staff conduct the official roll call, and it is always
-done by a teacher holding a printed list.
-
-23:00 — One senior teacher requested that Tent Block C, used by
-the original Patrol 7, remain permanently off-limits to students,
-citing "ongoing safety concerns" rather than any specific
-explanation.`,
-      questions: [
-        {
-          q: "Why does the logbook say Patrol 7's tent area is closed?",
-          choices: [
-            "It is being repainted",
-            "For maintenance, linked to an unexplained past incident",
-            "Students requested it",
-            "It was never built"
-          ],
-          correct: 1,
-          hint: "ดูบรรทัด 21:40 ในบันทึก"
-        },
-        {
-          q: "What can you infer about the voice heard near the forest path?",
-          choices: [
-            "It was definitely a teacher's joke",
-            "It called the name of a registered student",
-            "It called a name that did not match any student, which is unexplained",
-            "It was just the wind"
-          ],
-          correct: 2,
-          hint: "ดูบรรทัด 22:05"
-        },
-        {
-          q: "Why might the senior teacher avoid giving a specific reason for closing Tent Block C?",
-          choices: [
-            "Budget cuts",
-            "Something may still be unresolved about the past incident",
-            "The block is being renovated into a pool",
-            "New students are assigned there"
-          ],
-          correct: 1,
-          hint: "ดูบรรทัด 23:00 — สังเกตคำว่า 'ongoing safety concerns'"
-        }
+{
+      "kind": "quiz",
+      "label": "เอกสาร 1 / Document 1",
+      "title": "Scout Camp Schedule — B1",
+      "instructionTh": "อ่านตาราง เปรียบเทียบช่วงเวลา และเลือกข้อสรุปที่ถูกต้อง",
+      "instructionEn": "Examine the schedule, compare activities, and choose the best answer.",
+      "image": "images/ep1-dawn-salute.jpg",
+      "table": {
+        "caption": "THARNTHIP WITTAYAKHOM SCHOOL — SCOUT CAMP DAY 1 — January 25, 1998",
+        "headers": ["Time", "Activity", "Place"],
+        "rows": [
+          ["07:30 A.M. – 08:00 A.M.", "Registration", "Camp Office"],
+          ["08:00 A.M. – 08:30 A.M.", "Flag Ceremony and Prayer", "Parade Ground"],
+          ["08:30 A.M. – 09:00 A.M.", "Opening Ceremony", "Main Field"],
+          ["09:00 A.M. – 10:00 A.M.", "Team Games", "Activity Area"],
+          ["10:30 A.M. – 11:00 A.M.", "Scout Learning", "Learning Area"],
+          ["11:00 A.M. – 11:30 A.M.", "Scout Skills", "Training Ground"],
+          ["12:00 P.M. – 01:00 P.M.", "Lunch", "Dining Hall"],
+          ["01:00 P.M. – 03:00 P.M.", "Forest Walk", "Pine Forest Trail"],
+          ["03:00 P.M. – 04:30 P.M.", "Scout Assessment", "Scout Training Area"],
+          ["04:30 P.M. – 05:30 P.M.", "Tent Preparation", "Campsite"],
+          ["05:30 P.M. – 06:30 P.M.", "Dinner", "Dining Hall"],
+          ["06:30 P.M. – 07:30 P.M.", "Guest Talk", "Main Hall"],
+          ["07:30 P.M. – 08:30 P.M.", "Campfire Practice", "Campfire Ground"],
+          ["08:30 P.M. – 09:00 P.M.", "Evening Prayer", "Main Field"],
+          ["09:00 P.M.", "Bedtime", "Campsite"]
+        ]
+      },
+      "questions": [
+        { "q": "What activity was scheduled at 02:00 P.M.?", "choices": ["Scout Assessment","Guest Talk","Forest Walk","Tent Preparation"], "correct": 2, "hint": "02:00 P.M. อยู่ในช่วงเวลาใด" },
+        { "q": "What was scheduled between the Forest Walk and Tent Preparation?", "choices": ["Scout Assessment","Team Games","Lunch","Campfire Practice"], "correct": 0, "hint": "ดูแถวที่คั่นระหว่าง 01:00 P.M. – 03:00 P.M. และ 04:30 P.M. – 05:30 P.M." },
+        { "q": "Which statement is correct about the evening programme?", "choices": ["Dinner was after the Guest Talk.","Evening Prayer began before Campfire Practice.","Bedtime was before Campfire Practice.","Campfire Practice was before Evening Prayer."], "correct": 3, "hint": "เทียบช่วงเวลาตั้งแต่ 05:30 P.M. เป็นต้นไป" },
+        { "q": "How long was it from the end of the Forest Walk to the start of Campfire Practice?", "choices": ["3 hours","4 hours and 30 minutes","5 hours","6 hours"], "correct": 1, "hint": "นับเวลาจาก 03:00 P.M. ถึง 07:30 P.M." },
+        { "q": "What can the schedule tell a student with certainty?", "choices": ["Which students really attended each activity","Why Group 7 became mysterious","The planned times and places of activities","What Mr. Wichai personally believed"], "correct": 2, "hint": "ตารางคือแผนกิจกรรม ไม่ใช่หลักฐานการเข้าร่วมจริง" }
       ]
     },
-    {
-      kind: "match",
-      label: "เอกสาร 2 / Document 2",
-      title: "Night Shift Conduct Rules",
-      instructionTh: "อ่านกฎการปฏิบัติตอนกลางคืน แล้วหาว่าแต่ละสถานการณ์ทำผิดกฎข้อไหน",
-      instructionEn: "Read the night-shift conduct rules, then find which rule each situation breaks.",
-      rules: [
-        "Confirm who is speaking before responding to any voice at night.",
-        "Let only staff conduct the official night roll call.",
-        "Report unusual sounds to a teacher immediately.",
-        "Stay away from Tent Block C at all times."
+{
+      "kind": "match",
+      "label": "เอกสาร 2 / Document 2",
+      "title": "Scout Camp Safety Rules — B1",
+      "instructionTh": "อ่านข้อกำหนดแล้วจับคู่กรณีที่ละเมิดกฎ",
+      "instructionEn": "Match each situation to the camp rule it violates.",
+      "image": "images/ep1-room-mystery.jpg",
+      "rules": [
+        "Students must remain with their assigned groups during all activities.",
+        "Tents and personal belongings must be kept clean and organised.",
+        "Students are not allowed to swim or play near the river without teacher supervision.",
+        "Nobody may enter the forest alone, particularly after sunset.",
+        "Students must remain quiet after 09:00 P.M. so that everyone can rest.",
+        "Students who become ill or injured must inform a teacher immediately.",
+        "Students must not visit the old campsite after 08:00 P.M., even if accompanied by friends.",
+        "Students may not leave the camp area at night without a teacher’s permission."
       ],
-      situations: [
-        {
-          text: "Kett hears his name whispered near the forest. He answers right away without checking who it is.",
-          correctRule: "Confirm who is speaking before responding to any voice at night.",
-          hint: "เกี่ยวกับการยืนยันแหล่งที่มาของเสียงก่อนตอบ"
-        },
-        {
-          text: "Two students decide to do their own \"name check\" for fun during lights-out, pretending to be staff.",
-          correctRule: "Let only staff conduct the official night roll call.",
-          hint: "เกี่ยวกับใครเป็นคนทำหน้าที่เรียกชื่อตอนกลางคืน"
-        },
-        {
-          text: "A group of students sneaks into Tent Block C at night to see what's inside.",
-          correctRule: "Stay away from Tent Block C at all times.",
-          hint: "เกี่ยวกับ Tent Block C"
-        }
+      "situations": [
+        { "text": "A student leaves the camp at midnight without permission.", "correctRule": "Students may not leave the camp area at night without a teacher’s permission.", "hint": "มองหาข้อกำหนดเรื่อง leaving the camp area" },
+        { "text": "A student explores the forest alone after sunset.", "correctRule": "Nobody may enter the forest alone, particularly after sunset.", "hint": "กฎมีคำว่า forest alone และ after sunset" },
+        { "text": "A student hides an injury from the teacher.", "correctRule": "Students who become ill or injured must inform a teacher immediately.", "hint": "พิจารณาคำว่า injured" },
+        { "text": "A student talks loudly outside the tent at 10:00 P.M.", "correctRule": "Students must remain quiet after 09:00 P.M. so that everyone can rest.", "hint": "quiet after 09:00 P.M." },
+        { "text": "A group visits the old campsite at 08:45 P.M.", "correctRule": "Students must not visit the old campsite after 08:00 P.M., even if accompanied by friends.", "hint": "ถึงจะมากับเพื่อนก็เข้าพื้นที่หลัง 08:00 P.M. ไม่ได้" }
+      ]
+    },
+{
+      "kind": "sequence",
+      "label": "เอกสาร 3 / Document 3",
+      "title": "The Northern Daily — Student Disappears (B1)",
+      "instructionTh": "อ่านข่าวแล้วเรียงเหตุการณ์ตามลำดับที่เกิดขึ้น ตั้งแต่แรกจนถึงสุดท้าย",
+      "instructionEn": "Read the report and put the five events in chronological order.",
+      "image": "images/ep1-newspaper.jpg",
+      "hint": "ใช้คำว่า after, when, early on Sunday, during the search เพื่อจัดลำดับ",
+      "article": "THE NORTHERN DAILY — MONDAY, JANUARY 26, 1998\nSTUDENT DISAPPEARS DURING SCOUT CAMP\nCHIANG MAI — A 17-year-old student named Tawan Meesuk has been reported missing after a school scout camp near Chiang Mai on Saturday night, January 24.\nThe campfire programme began at approximately 08:00 P.M. Students gathered around the fire for games and performances. After the programme finished, they returned to their tents. When the teachers checked the students, they discovered that Tawan was missing.\nSeveral students remembered seeing him near the campfire earlier that evening, but nobody could explain where he had gone. Teachers searched the tents and the nearby area without success.\nLocal police arrived early on Sunday morning and searched forest paths near the campsite. Officers discovered a school bag beside some trees. However, they could not confirm whether the bag explained Tawan’s disappearance.\nThe school asked parents to remain calm. The search continued, and police had not yet established what had happened to the missing student.",
+      "events": [
+        "The campfire programme began at approximately 08:00 P.M.",
+        "Students returned to their tents when the programme ended.",
+        "Teachers discovered Tawan was missing and searched nearby.",
+        "Police arrived early on Sunday morning.",
+        "Police discovered a school bag beside some trees."
       ]
     }
   ]
 };
 
-// ---- B2: Night Ranger (300–400 words reading) ----
+const EP2_B1_MISSION = {
+  type: "multi",
+  stages: [
+{
+      "kind": "match",
+      "label": "EP2 — เอกสาร 1 / Document 1",
+      "title": "Old Library Safety and Archive Rules — B1",
+      "image": "images/ep2-bell-tower.jpg",
+      "instructionTh": "อ่านข้อปฏิบัติในการสำรวจห้องสมุดเก่า แล้วจับคู่สถานการณ์กับข้อที่ถูกละเมิด",
+      "instructionEn": "Read the old-library instructions and match each situation to the rule it breaks.",
+      "rules": [
+        "Carry a working light whenever you enter an unlit room.",
+        "Explore the old building in pairs and report where you are going.",
+        "Leave damaged objects untouched and warn other group members.",
+        "Ask permission before opening any locked storage area.",
+        "Record each document’s date, source, and exact wording before making a claim.",
+        "Return borrowed archive materials in their original order.",
+        "Do not cross the barrier to the closed third floor.",
+        "Report any new hazard to the supervising teacher immediately."
+      ],
+      "situations": [
+        { "text": "Ben says an unsigned note proves the whole story, although he has not recorded where the note came from.", "correctRule": "Record each document’s date, source, and exact wording before making a claim.", "hint": "กฎใดให้ตรวจสอบที่มาและคำพูดของเอกสารก่อนสรุป" },
+        { "text": "Maya enters the library with a partner but tells nobody where they are going.", "correctRule": "Explore the old building in pairs and report where you are going.", "hint": "การมีเพื่อนอย่างเดียวเพียงพอหรือไม่" },
+        { "text": "Tom puts three old documents back in a different order, making the timeline harder to follow.", "correctRule": "Return borrowed archive materials in their original order.", "hint": "ลำดับเอกสารมีผลต่อการสืบค้น" },
+        { "text": "Nina opens a locked cabinet because she believes it might contain useful evidence.", "correctRule": "Ask permission before opening any locked storage area.", "hint": "ความสงสัยไม่ใช่ใบอนุญาต" },
+        { "text": "Leo steps across a warning barrier to examine the staircase leading upstairs.", "correctRule": "Do not cross the barrier to the closed third floor.", "hint": "หาแนวกั้นที่ห้ามข้าม" }
+      ]
+    },
+{
+      "kind": "quiz",
+      "label": "EP2 — เอกสาร 2 / Document 2",
+      "title": "The Scratched Name — Library Evidence (B1)",
+      "image": "images/ep2-old-office.jpg",
+      "instructionTh": "อ่านบันทึกหลักฐานจากห้องสมุดเก่า แล้วตอบคำถามโดยอ้างอิงข้อมูลในบทอ่าน",
+      "instructionEn": "Read the library evidence and choose the best supported answer.",
+      "text": "FROM THE 1998 YEARBOOK — GROUP 7\nWhen the lights went out, your friends followed the compass to the old library on the second floor. The wooden stairs creaked beneath their feet. Inside, a yearbook lay beside a newspaper clipping and an unsigned handwritten note.\nThe photograph in the yearbook showed seven members of Group 7, yet the caption named only six. The space where the first name should have appeared was badly scratched. If someone had made an ordinary printing mistake, the missing name would probably have been left blank rather than deliberately damaged.\nThe clipping described a fire in the school building and claimed that no one had been injured. However, the newspaper you discovered earlier described a missing scout on the same weekend. Both articles offered information, but neither explained why the school records seemed incomplete.\nA friend found a brass lantern in an unlocked display cabinet. When its light passed over the damaged caption, a few hidden strokes appeared. They were not enough to identify the student. A note inside the lantern case offered five vocabulary clues and a message: “The answer tells you what the truth still needs.”",
+      "questions": [
+        { "q": "What is the main problem with the yearbook caption?", "choices": ["It lists a different school.","It identifies more scouts than the picture shows.","It names fewer scouts than the photograph shows.","It gives the wrong camp address."], "correct": 2, "hint": "เปรียบเทียบจำนวนคนในภาพและจำนวนชื่อ" },
+        { "q": "Why does the scratched space seem more suspicious than a simple omission?", "choices": ["It appears to have been deliberately damaged.","It is printed in a small font.","It was written in another language.","It was placed beside a map."], "correct": 0, "hint": "ดูความแตกต่างระหว่าง blank กับ deliberately damaged" },
+        { "q": "Which statement is safest after reading the two newspaper articles?", "choices": ["The missing scout started the fire.","No scout could have been missing.","Both articles are certainly false.","The accounts raise questions that need further evidence."], "correct": 3, "hint": "ข้อมูลขัดกันยังพิสูจน์สาเหตุไม่ได้" },
+        { "q": "What happened when the lantern lit the damaged caption?", "choices": ["The photograph disappeared.","Some hidden marks became visible.","The yearbook caught fire.","All seven names appeared clearly."], "correct": 1, "hint": "แสงทำให้เห็นบางส่วน ไม่ใช่ทั้งหมด" },
+        { "q": "Which source would best help establish who was in Group 7?", "choices": ["A camp menu","A weather forecast","A complete attendance register","A forest trail map"], "correct": 2, "hint": "ต้องการหลักฐานรายชื่อสมาชิก" }
+      ]
+    },
+{
+      "kind": "code",
+      "label": "EP2 — เอกสาร 3 / Document 3",
+      "title": "The Lantern Cipher — B1",
+      "image": "images/ep2-supply-room.jpg",
+      "instructionTh": "เติมคำตอบให้ครบทุกข้อ ช่องสีส้มที่อ่านจากบนลงล่างคือโค้ดลับที่ซ่อนอยู่",
+      "instructionEn": "Fill in each answer. The highlighted (orange) boxes, read top to bottom, reveal the hidden code.",
+      "code": "LIGHT",
+      "downClueEn": "The answer is a five-letter word describing what the damaged record still needs. Collect the highlighted letters in order.",
+      "downClueTh": "คำลับ 5 ตัวอักษรบอกสิ่งที่ต้องใช้เพื่ออ่านข้อความเลือนราง รวบรวมตัวอักษรที่กำหนดจากทุกคำตอบ",
+      "entries": [
+        { "num": 1, "clueEn": "An object that gives portable illumination without electricity.", "clueTh": "อุปกรณ์ให้แสงสว่างแบบพกพา", "answer": "LANTERN", "highlightIndex": 0 },
+        { "num": 2, "clueEn": "A written record made each day about personal experiences.", "clueTh": "บันทึกประจำวัน", "answer": "DIARY", "highlightIndex": 1 },
+        { "num": 3, "clueEn": "A written or printed notice that gives information or directions.", "clueTh": "ป้ายประกาศหรือเครื่องหมายบอกข้อมูล", "answer": "SIGN", "highlightIndex": 2 },
+        { "num": 4, "clueEn": "A large indoor space used for meetings or activities.", "clueTh": "ห้องโถงสำหรับจัดกิจกรรม", "answer": "HALL", "highlightIndex": 0 },
+        { "num": 5, "clueEn": "The tall school structure that contains the bell.", "clueTh": "หอสูงที่แขวนระฆัง", "answer": "TOWER", "highlightIndex": 0 }
+      ]
+    }
+  ]
+};
+
 const B2_MISSION = {
   type: "multi",
   stages: [
-    {
-      kind: "quiz",
-      label: "เอกสาร 1 / Document 1",
-      title: "Counsellor's Field Notes",
-      instructionTh: "อ่านบันทึกภาคสนามของครูที่ปรึกษา แล้วตอบคำถามเชิงตีความ",
-      instructionEn: "Read the counsellor's field notes, then answer the interpretive questions.",
-      table: null,
-      text: `CONFIDENTIAL — COUNSELLOR'S FIELD NOTES
-Thonburi Scout Camp, Site B, Night of January 25, 1998
-(recovered copy, water-damaged)
-
-I was asked to oversee the evening roll call this year, a task I
-had not expected to find unsettling. The format is simple: each
-patrol leader counts aloud, and a staff member confirms the
-number against the registration list. For six of the seven
-patrols, the process went exactly as it should.
-
-Patrol 7, however, has always been treated differently by the
-senior staff, though no one has ever explained why in writing.
-Tonight, when their count reached eight instead of seven, the
-patrol leader froze mid-sentence. I checked the list myself.
-Seven names, seven students, all accounted for by sight — except
-that an eighth voice had clearly been heard by at least four
-witnesses standing nearby.
-
-When I raised the matter with the camp director afterward, he
-gave a practiced answer: clerical error, echo off the hillside,
-overtired children exaggerating a story. It was the kind of
-explanation that technically closes the question without
-actually answering it.
-
-I later learned, from an older staff member who has worked here
-since the 1990s, that Tent Block C — the block historically
-assigned to Patrol 7 — was quietly taken out of use after a 1998
-incident involving a missing student. No further detail was
-offered, and I did not press for one, though I suspect the two
-threads, this year's miscount and that old, unresolved case, are
-not as separate as the camp would prefer students to believe.
-
-For now, my official recommendation is procedural only:
-reinforce the no-response policy during night roll call, and
-continue to treat Tent Block C as off-limits. Anything beyond
-that falls outside what I am authorized, or frankly willing, to
-put in writing.`,
-      questions: [
-        {
-          q: "What does the counsellor imply by saying the director's explanation \"technically closes the question without actually answering it\"?",
-          choices: [
-            "The explanation was detailed and convincing",
-            "The explanation sounded official but didn't really explain anything",
-            "The director refused to say anything at all",
-            "The explanation was written down officially"
-          ],
-          correct: 1,
-          hint: "สังเกตน้ำเสียงของผู้เขียนตอนพูดถึงคำอธิบายของผู้อำนวยการ"
-        },
-        {
-          q: "Why does the counsellor mention the older staff member's story about 1998?",
-          choices: [
-            "To prove the story is false",
-            "To suggest a possible connection to tonight's miscount",
-            "To complain about staff gossip",
-            "Because it has nothing to do with Patrol 7"
-          ],
-          correct: 1,
-          hint: "สังเกตว่าทำไมผู้เขียนถึงเล่าเรื่องปี 1998 ต่อจากเหตุการณ์คืนนี้"
-        },
-        {
-          q: "What is the counsellor's attitude toward writing down more detail about the connection between the two incidents?",
-          choices: [
-            "Eager and fully transparent",
-            "Reluctant and cautious",
-            "Angry and dismissive",
-            "Indifferent"
-          ],
-          correct: 1,
-          hint: "สังเกตประโยคสุดท้ายของบันทึก"
-        }
+{
+      "kind": "quiz",
+      "label": "เอกสาร 1 / Document 1",
+      "title": "Scout Schedule and an Unsigned Note — B2",
+      "instructionTh": "ตรวจสอบตารางและบันทึกที่ไม่ลงชื่อ แล้วแยกแผนงานจากหลักฐานการเข้าร่วมจริง",
+      "instructionEn": "Evaluate the schedule and an unsigned note. Choose only conclusions justified by the evidence.",
+      "image": "images/ep1-dawn-salute.jpg",
+      "table": {
+        "caption": "THARNTHIP WITTAYAKHOM SCHOOL — SCOUT CAMP DAY 1 — January 25, 1998",
+        "note": "Unsigned note: \"Group 7 was supposed to attend the evening activities with the other groups. However, I cannot remember seeing them after dinner.\" The note has no signature or date.",
+        "headers": ["Time", "Activity", "Place"],
+        "rows": [
+          ["07:30 A.M. – 08:00 A.M.", "Registration", "Camp Office"],
+          ["08:00 A.M. – 08:30 A.M.", "Flag Ceremony and Prayer", "Parade Ground"],
+          ["08:30 A.M. – 09:00 A.M.", "Opening Ceremony", "Main Field"],
+          ["09:00 A.M. – 10:00 A.M.", "Team Games", "Activity Area"],
+          ["10:30 A.M. – 11:00 A.M.", "Scout Learning", "Learning Area"],
+          ["11:00 A.M. – 11:30 A.M.", "Scout Skills", "Training Ground"],
+          ["12:00 P.M. – 01:00 P.M.", "Lunch", "Dining Hall"],
+          ["01:00 P.M. – 03:00 P.M.", "Forest Walk", "Pine Forest Trail"],
+          ["03:00 P.M. – 04:30 P.M.", "Scout Assessment", "Scout Training Area"],
+          ["04:30 P.M. – 05:30 P.M.", "Tent Preparation", "Campsite"],
+          ["05:30 P.M. – 06:30 P.M.", "Dinner", "Dining Hall"],
+          ["06:30 P.M. – 07:30 P.M.", "Guest Talk", "Main Hall"],
+          ["07:30 P.M. – 08:30 P.M.", "Campfire Practice", "Campfire Ground"],
+          ["08:30 P.M. – 09:00 P.M.", "Evening Prayer", "Main Field"],
+          ["09:00 P.M.", "Bedtime", "Campsite"]
+        ]
+      },
+      "questions": [
+        { "q": "Which conclusion is directly supported by the schedule?", "choices": ["Group 7 did not attend the evening programme.","The campfire was cancelled due to bad weather.","Activities were planned to continue until bedtime at 9:00 p.m.","Mr. Wichai personally supervised every activity."], "correct": 2, "hint": "ตารางระบุเพียงกิจกรรมที่วางแผนไว้" },
+        { "q": "Why should the handwritten note be treated cautiously?", "choices": ["Its author and date cannot be verified.","It uses difficult vocabulary.","It mentions an activity absent from the schedule.","It was written on paper."], "correct": 0, "hint": "พิจารณาว่าใครเขียนและเขียนเมื่อใด" },
+        { "q": "Which additional source would best verify whether Group 7 attended the evening activities?", "choices": ["A forest equipment list","A map of the dining hall","A description of the weather","An evening attendance register"], "correct": 3, "hint": "หลักฐานใดบันทึกการมาร่วมกิจกรรมจริง" },
+        { "q": "What is the clearest difference between the schedule and the note?", "choices": ["Only the note mentions students.","The schedule records a plan; the note reports an uncertain recollection.","The schedule contains opinions; the note contains confirmed facts.","The schedule is a witness interview."], "correct": 1, "hint": "แยกแผนที่กำหนดไว้กับความทรงจำที่ยังตรวจสอบไม่ได้" },
+        { "q": "Which claim is not established by these materials?", "choices": ["The Forest Walk was planned for after lunch.","Campfire Practice was planned for 7:30 p.m.","All Group 7 members actually attended Campfire Practice.","Bedtime was listed at 9:00 p.m."], "correct": 2, "hint": "คำว่า actually ต้องใช้หลักฐานการเข้าร่วม" }
       ]
     },
-    {
-      kind: "match",
-      label: "เอกสาร 2 / Document 2",
-      title: "Staff Conduct Protocol",
-      instructionTh: "อ่านระเบียบปฏิบัติของเจ้าหน้าที่ แล้วหาว่าแต่ละสถานการณ์ทำผิดข้อไหน",
-      instructionEn: "Read the staff conduct protocol, then find which rule each situation breaks.",
-      rules: [
-        "Confirm any unexplained voice before reacting.",
-        "Only staff conduct the official night roll call.",
-        "Treat Tent Block C as permanently off-limits.",
-        "Report discrepancies in headcounts immediately, in writing."
+{
+      "kind": "match",
+      "label": "เอกสาร 2 / Document 2",
+      "title": "Safety Regulations: Evidence and Uncertainty — B2",
+      "instructionTh": "อ่านกฎอย่างละเอียดแล้วจับคู่สถานการณ์กับข้อกำหนดที่เกี่ยวข้อง",
+      "instructionEn": "Match each incident with the precise regulation it violates.",
+      "image": "images/ep1-room-mystery.jpg",
+      "rules": [
+        "Students must remain with their assigned groups unless a teacher gives permission to separate.",
+        "All tents and personal belongings must be kept clean and properly organised.",
+        "Activities near the river require direct teacher supervision.",
+        "Students are prohibited from entering the forest alone, particularly after sunset.",
+        "Quiet hours begin at 9:00 p.m.; students must remain in their designated sleeping areas.",
+        "Any illness, accident or injury must be reported immediately to a responsible teacher.",
+        "Access to the old campsite is prohibited after 8:00 p.m., even when students are accompanied by friends.",
+        "Students must not leave the camp boundaries at night without explicit teacher permission."
       ],
-      situations: [
-        {
-          text: "A counsellor notices the headcount is off by one but decides not to file a report, assuming it was a simple mistake.",
-          correctRule: "Report discrepancies in headcounts immediately, in writing.",
-          hint: "เกี่ยวกับการรายงานตัวเลขนับที่ไม่ตรง"
-        },
-        {
-          text: "A patrol leader, hearing an unfamiliar voice join the count, answers back to it directly instead of verifying the source.",
-          correctRule: "Confirm any unexplained voice before reacting.",
-          hint: "เกี่ยวกับการตอบเสียงที่ไม่คุ้นก่อนตรวจสอบ"
-        },
-        {
-          text: "A group of curious staff members unofficially opens Tent Block C to show visitors \"the famous ghost tent.\"",
-          correctRule: "Treat Tent Block C as permanently off-limits.",
-          hint: "เกี่ยวกับ Tent Block C"
-        }
+      "situations": [
+        { "text": "At 8:30 p.m., several scouts enter the old campsite together. Which rule applies despite their being in a group?", "correctRule": "Access to the old campsite is prohibited after 8:00 p.m., even when students are accompanied by friends.", "hint": "คำว่า even when accompanied by friends เป็นกุญแจ" },
+        { "text": "A student with a twisted ankle hides the injury from supervisors.", "correctRule": "Any illness, accident or injury must be reported immediately to a responsible teacher.", "hint": "ดู illness, accident or injury" },
+        { "text": "A scout enters the forest alone after sunset to investigate a rumour.", "correctRule": "Students are prohibited from entering the forest alone, particularly after sunset.", "hint": "ห้ามเข้าป่าคนเดียวโดยเฉพาะหลังพระอาทิตย์ตก" },
+        { "text": "A student leaves the camp boundary at midnight without approval.", "correctRule": "Students must not leave the camp boundaries at night without explicit teacher permission.", "hint": "สังเกต explicit teacher permission" },
+        { "text": "A student separates from their assigned group without asking anyone.", "correctRule": "Students must remain with their assigned groups unless a teacher gives permission to separate.", "hint": "ดู unless a teacher gives permission" }
       ]
     },
-    {
-      kind: "sequence",
-      label: "เอกสาร 3 / Document 3",
-      title: "Field Notes — Event Order",
-      instructionTh: "อ่านบันทึกอีกครั้ง แล้วเรียงลำดับเหตุการณ์ให้ถูกต้อง",
-      instructionEn: "Re-read the field notes, then arrange the events in the correct order.",
-      hint: "เริ่มจากการนับหมู่ที่ราบรื่นก่อน แล้วค่อยไล่ตามที่ย่อหน้าเล่าไป",
-      article: `(See Document 1 above — Counsellor's Field Notes)
+{
+      "kind": "sequence",
+      "label": "เอกสาร 3 / Document 3",
+      "title": "The Northern Daily — Evidence Timeline (B2)",
+      "instructionTh": "อ่านข่าวแล้วเรียงเหตุการณ์ตามลำดับที่เกิดขึ้น ตั้งแต่แรกจนถึงสุดท้าย",
+      "instructionEn": "Read the report and put the five events in chronological order.",
+      "image": "images/ep1-newspaper.jpg",
+      "hint": "แยกสิ่งที่เกิดตามลำดับจากข้อสรุปที่ยังไม่มีหลักฐาน และดูคำบอกเวลาในข่าว",
+      "article": "THE NORTHERN DAILY — MONDAY, JANUARY 26, 1998\nMISSING SCOUT REMAINS UNFOUND AS SEARCH CONTINUES\nCHIANG MAI — Local authorities are continuing their search for a 17-year-old student who disappeared during a school scout camp near Chiang Mai on Saturday night, January 24, 1998.\nThe missing student, identified as Tawan Meesuk, was taking part in an organised outdoor programme. According to the school’s initial statement, campfire activities began at approximately 8:00 p.m. When the programme ended, most students returned to their assigned tents. Teachers subsequently discovered that Tawan was missing.\nSeveral students reported seeing him near the campfire earlier that evening. However, their accounts did not establish precisely when or where he was last seen. A teacher involved in the search said staff had checked the tents and surrounding area before contacting local authorities. These searches failed to locate him.\nPolice officers arrived early on Sunday morning and extended the search to nearby forest paths. They discovered a school bag beside some trees, although authorities have not confirmed whether it belonged to Tawan or was connected to his disappearance.\nSchool representatives asked parents to remain calm and warned students against spreading unverified explanations. No official finding has established why Tawan disappeared. Although several accounts have circulated, none has been independently confirmed.\nThe case has raised questions about student safety during overnight activities. Nevertheless, officials have not announced that a camp rule was broken or that an accident occurred. Investigators say further evidence is needed before a reliable conclusion can be reached.",
+      "events": [
+        "The campfire activities began at approximately 8:00 p.m.",
+        "Most students returned to their assigned tents after the programme.",
+        "Teachers noticed Tawan was missing and searched the surrounding area.",
+        "Police arrived early on Sunday morning and extended the search.",
+        "Officers discovered a school bag, but could not confirm its connection to Tawan."
+      ]
+    }
+  ]
+};
 
-Re-read the notes carefully and put these five events back in
-the order they happened during that night and afterward.`,
-      events: [
-        "The roll call for six patrols goes smoothly.",
-        "Patrol 7's count reaches eight instead of seven.",
-        "The counsellor raises the issue with the camp director.",
-        "An older staff member mentions the 1998 incident.",
-        "The counsellor recommends keeping Tent Block C off-limits."
+const EP2_B2_MISSION = {
+  type: "multi",
+  stages: [
+{
+      "kind": "match",
+      "label": "EP2 — เอกสาร 1 / Document 1",
+      "title": "Old Library Safety and Archive Rules — B2",
+      "image": "images/ep2-bell-tower.jpg",
+      "instructionTh": "อ่านข้อปฏิบัติในการสำรวจห้องสมุดเก่า แล้วจับคู่สถานการณ์กับข้อที่ถูกละเมิด",
+      "instructionEn": "Read the old-library instructions and match each situation to the rule it breaks.",
+      "rules": [
+        "Illuminate each room before entering and verify that the route is safe.",
+        "Work in pairs and notify the supervising adult of any change of location.",
+        "Preserve damaged objects in place; document potential hazards without handling them.",
+        "Obtain explicit authorisation before accessing secured or restricted archives.",
+        "Distinguish dated primary records from anonymous recollections when evaluating evidence.",
+        "Maintain the original sequence and condition of archival documents.",
+        "Treat the sealed third-floor staircase as inaccessible regardless of the apparent value of evidence beyond it.",
+        "Report discrepancies and hazards accurately; do not present untested explanations as established facts."
+      ],
+      "situations": [
+        { "text": "A student quotes an unidentified margin note as if it were a verified eyewitness statement.", "correctRule": "Distinguish dated primary records from anonymous recollections when evaluating evidence.", "hint": "เปรียบเทียบเอกสารต้นทางที่ระบุวันกับความทรงจำไม่ลงชื่อ" },
+        { "text": "Another scout insists that the newspaper discrepancy proves a deliberate cover-up.", "correctRule": "Report discrepancies and hazards accurately; do not present untested explanations as established facts.", "hint": "ระวังการสรุปเกินหลักฐานที่ตรวจสอบแล้ว" },
+        { "text": "A researcher rearranges fragile pages to make a more convincing timeline, without recording their original order.", "correctRule": "Maintain the original sequence and condition of archival documents.", "hint": "ลำดับต้นฉบับของเอกสารต้องคงไว้" },
+        { "text": "A student opens a secured archive drawer without obtaining approval, claiming that urgency justifies the action.", "correctRule": "Obtain explicit authorisation before accessing secured or restricted archives.", "hint": "ความเร่งด่วนไม่ยกเลิกข้อกำหนดอนุญาต" },
+        { "text": "Someone crosses the barrier on the sealed staircase because an important record might be upstairs.", "correctRule": "Treat the sealed third-floor staircase as inaccessible regardless of the apparent value of evidence beyond it.", "hint": "ข้อห้ามบริเวณชั้นสามไม่มีข้อยกเว้นเพราะหลักฐาน" }
+      ]
+    },
+{
+      "kind": "quiz",
+      "label": "EP2 — เอกสาร 2 / Document 2",
+      "title": "The Scratched Name — Library Evidence (B2)",
+      "image": "images/ep2-old-office.jpg",
+      "instructionTh": "อ่านบันทึกหลักฐานจากห้องสมุดเก่า แล้วตอบคำถามโดยอ้างอิงข้อมูลในบทอ่าน",
+      "instructionEn": "Read the library evidence and choose the best supported answer.",
+      "text": "ARCHIVAL EXTRACT — THARNTHIP WITTAYAKHOM SCHOOL, 1998\nWhen the compass directed the group towards the school's former library, an unexplained power failure had already left the second floor in darkness. The room contained a yearbook, two newspaper cuttings, and a brass lantern, but no official explanation for why these materials had been stored together.\nA group photograph in the yearbook portrayed seven scouts. Only six names appeared in the caption, while the space reserved for another name had been scraped so thoroughly that the paper fibres were exposed. The damage could have been accidental; nevertheless, its precise location suggested that the original caption deserved closer examination. It did not, by itself, establish who had altered the document or why.\nOne newspaper cutting referred to a fire in the old building and reported no injuries. An earlier cutting described a scout who had disappeared during the camp. The two accounts were not necessarily mutually exclusive: a person might have gone missing without being recorded as injured. Even so, the articles provided different emphases, and neither supplied an independently verified chronology of the night.\nAn unsigned annotation claimed that the school's records had once been revised. Because the writer, date, and source of this claim were unknown, it remained an allegation rather than evidence of misconduct. The students therefore separated what the documents actually stated from what they merely invited readers to suspect.\nWhen a friend held the lantern over the damaged yearbook page, faint marks became visible beneath the scratched area. However, the remaining letters could not be read with confidence. Tucked beneath the lantern was a vocabulary challenge and a final instruction: “Use the highlighted letters to name what the hidden record requires.” The five-letter answer might allow the students to examine the page again, but it would not automatically settle the mystery.",
+      "questions": [
+        { "q": "Which claim is most strongly supported by the extract?", "choices": ["The caption was damaged exactly where another name would be expected.","The school director ordered the damage.","The lantern proves the newspapers were false.","The missing scout caused the power failure."], "correct": 0, "hint": "ข้อความสนับสนุนตำแหน่งรอยขูด ไม่ได้ระบุผู้กระทำ" },
+        { "q": "Why are the two newspaper articles not necessarily contradictory?", "choices": ["Both name the same eyewitness.","They were printed by the school.","A disappearance could be reported separately from injuries in a fire.","One was written several years later."], "correct": 2, "hint": "missing กับ injured ไม่ใช่คำที่แทนกัน" },
+        { "q": "How should readers treat the unsigned annotation?", "choices": ["As a verified official statement","As an unconfirmed allegation requiring corroboration","As proof that the caption was changed by the principal","As an instruction to destroy the records"], "correct": 1, "hint": "ผู้เขียนและวันไม่ปรากฏ" },
+        { "q": "What does the phrase “invited readers to suspect” suggest?", "choices": ["The evidence completely removes doubt.","Readers are prohibited from investigating.","The newspapers have identical conclusions.","The documents may create suspicions without establishing them."], "correct": 3, "hint": "สงสัยได้ แต่ยังสรุปเป็นข้อเท็จจริงไม่ได้" },
+        { "q": "Which evidence would most directly test whether the yearbook caption had been revised?", "choices": ["A comparison with an original roster or earlier print proof","A map of modern school buildings","A list of current scout activities","The camp’s weather forecast"], "correct": 0, "hint": "ตรวจเทียบกับต้นฉบับก่อนแก้ไข" }
+      ]
+    },
+{
+      "kind": "code",
+      "label": "EP2 — เอกสาร 3 / Document 3",
+      "title": "The Lantern Cipher — B2",
+      "image": "images/ep2-supply-room.jpg",
+      "instructionTh": "เติมคำตอบให้ครบทุกข้อ ช่องสีส้มที่อ่านจากบนลงล่างคือโค้ดลับที่ซ่อนอยู่",
+      "instructionEn": "Fill in each answer. The highlighted (orange) boxes, read top to bottom, reveal the hidden code.",
+      "code": "LIGHT",
+      "downClueEn": "The five highlighted letters identify what permits the erased inscription to be examined. Solve each clue precisely; a plausible but incorrect synonym may alter the final code.",
+      "downClueTh": "ใช้คำศัพท์ที่ตรงกับนิยามเพื่อรวมตัวอักษรเป็นรหัส 5 ตัว แสงช่วยตรวจรอยลบได้ แต่ยังไม่ยืนยันข้อสรุป",
+      "entries": [
+        { "num": 1, "clueEn": "A portable lamp enclosed to protect its flame, such as the brass object found in the archive.", "clueTh": "ตะเกียงแบบมีที่ครอบเปลวไฟ", "answer": "LANTERN", "highlightIndex": 0 },
+        { "num": 2, "clueEn": "A reasoned conclusion drawn from evidence rather than stated directly.", "clueTh": "การอนุมานจากข้อมูล", "answer": "INFERENCE", "highlightIndex": 0 },
+        { "num": 3, "clueEn": "A complete list of names used to record membership or attendance.", "clueTh": "ทะเบียนรายชื่อสมาชิกหรือผู้เข้าแถว", "answer": "REGISTER", "highlightIndex": 2 },
+        { "num": 4, "clueEn": "A proposed explanation that still requires testing against evidence.", "clueTh": "ข้อสันนิษฐานที่ต้องตรวจสอบ", "answer": "HYPOTHESIS", "highlightIndex": 0 },
+        { "num": 5, "clueEn": "A personal account from someone who observed an event.", "clueTh": "คำให้การของผู้เห็นเหตุการณ์", "answer": "TESTIMONY", "highlightIndex": 0 }
       ]
     }
   ]
@@ -532,65 +676,21 @@ const STORY_SCREENS = {
       hint: "ลองนับจำนวนเพื่อนในหมู่ 7 จากย่อหน้าแรก แล้วเทียบกับตัวเลขที่ได้ยินตอนนับ"
     }
   },
-  // Reused for both episodes' "investigate the documents" transition screen —
-  // content depends on currentEpisode (set right before goTo in startMissionFor()).
+  // Reused for every episode's "investigate the documents" transition screen —
+  // content depends on currentEpisode (set right before goTo() calls startMission()).
+  // See EPISODE_ROLLCALL_TEXT / EPISODE_UNLOCK_CONTENT (near TIER_EP2_CODE) for
+  // the per-episode text.
   "screen-rollcall": {
-    passages: () => currentEpisode === 2 ? [
-      {
-        en: "Before anyone finds out what's in that diary, you need to look through the library documents first...",
-        vocab: [{ word: "look through", th: "ค้นหา / ตรวจดู" }],
-        hint: "ภารกิจต่อไปของคุณคืออะไร?",
-        thai: "ก่อนจะรู้ความลับในไดอารี คุณต้องตรวจดูเอกสารในห้องสมุดก่อน"
-      }
-    ] : [
-      {
-        en: "Before you find out what's on that paper, you need to investigate the camp's own documents first...",
-        vocab: [{ word: "investigate", th: "สืบสวน / ตรวจสอบ" }],
-        hint: "ภารกิจต่อไปของคุณคืออะไร?",
-        thai: "ก่อนจะรู้ว่ากระดาษนั้นเขียนว่าอะไร คุณต้องสืบจากเอกสารในค่ายก่อน"
-      }
-    ]
+    passages: () => [EPISODE_ROLLCALL_TEXT[currentEpisode] || EPISODE_ROLLCALL_TEXT[1]]
   },
-  // Reused for both episodes' "unlocked!" reveal screen — content and the
-  // next destination depend on currentEpisode and (for episode 1) currentTier,
-  // since EP2 only exists for the A1 tier.
+  // Reused for every episode's "unlocked!" reveal screen and for all four
+  // CEFR tiers — content depends on currentEpisode, and the EP2 code word
+  // shown/quizzed depends on currentTier (see TIER_EP2_CODE).
   "screen-unlock": {
-    nextScreen: () => {
-      if(currentEpisode === 2) return "screen-ep2-outro";
-      return "screen-ending";
-    },
+    nextScreen: () => EPISODE_OUTRO_SCREEN[currentEpisode] || "screen-ending",
     nextLabel: "NEXT",
-    passages: () => currentEpisode === 2 ? [
-      {
-        en: "You crack the code hidden in the diary: F — I — R — E. The word burns itself into your mind as you close the old notebook.",
-        vocab: [{ word: "crack the code", th: "ไขรหัส" }],
-        hint: "โค้ดที่ซ่อนอยู่ในไดอารีคือคำว่าอะไร?",
-        thai: "คุณไขรหัสที่ซ่อนอยู่ในไดอารีได้: F — I — R — E คำนี้ฝังอยู่ในใจคุณตอนที่ปิดสมุดเก่าเล่มนั้น"
-      }
-    ] : [
-      {
-        en: "You read the camp rules correctly. Uncle Chom hands you a mission notebook... \"Keep it safe. In case you see something strange tonight.\"",
-        vocab: [{ word: "hands you", th: "ยื่นให้คุณ" }, { word: "in case", th: "เผื่อว่า" }],
-        hint: "ทำไมลุงชมถึงเตือนให้เก็บสมุดไว้ดี ๆ?",
-        thai: "คุณอ่านกฎค่ายได้ถูกต้อง ลุงชมเลยยื่นสมุดบันทึกภารกิจให้ พร้อมเตือนให้เก็บไว้ดี ๆ เผื่อเจอเรื่องแปลกคืนนี้"
-      }
-    ],
-    checkpoint: () => currentEpisode === 2 ? {
-      q: "What word did you uncover from the hidden code?",
-      choices: ["FIRE", "WATER", "NIGHT", "DIARY"],
-      correct: 0,
-      hint: "ย้อนไปดูตัวอักษรที่แรเงาไว้ในภารกิจที่แล้ว"
-    } : {
-      q: "Why does Uncle Chom tell you to keep the notebook safe?",
-      choices: [
-        "Because it is expensive",
-        "In case something strange happens tonight",
-        "Because he wants it back tomorrow",
-        "Because the notebook is a prize"
-      ],
-      correct: 1,
-      hint: "ดูประโยคสุดท้ายที่ลุงชมพูด"
-    }
+    passages: () => resolveField((EPISODE_UNLOCK_CONTENT[currentEpisode] || EPISODE_UNLOCK_CONTENT[1]).passages),
+    checkpoint: () => resolveField((EPISODE_UNLOCK_CONTENT[currentEpisode] || EPISODE_UNLOCK_CONTENT[1]).checkpoint)
   },
   "screen-library": {
     nextScreen: "screen-rollcall",
@@ -694,6 +794,153 @@ const STORY_SCREENS = {
         thai: "แต๊มองนาฬิกาอย่างเร็ว 23:58 น. เขาพูดเสียงต่ำว่า \"ทุกคน... เราต้องไปแล้ว เดี๋ยวนี้\""
       }
     ]
+  },
+  // ---- EP3: Three Whistles ----
+  "screen-ep3-intro": {
+    nextScreen: "screen-rollcall",
+    nextLabel: "NEXT",
+    passages: [
+      {
+        en: "Behind you, the old bookshelves are quiet. For a moment, nothing happens. Then... Tweet! A whistle comes from outside.",
+        vocab: [{ word: "a whistle", th: "เสียงนกหวีด" }],
+        hint: "มีเสียงอะไรดังขึ้นหลังความเงียบ?",
+        thai: "หลังชั้นหนังสือเก่าเงียบสงัด ไม่มีอะไรเกิดขึ้นชั่วขณะ แล้ว... ปรื๊ด! เสียงนกหวีดดังมาจากข้างนอก"
+      },
+      {
+        en: "Dong... Dong... Dong... The big grandfather clock near the stairs begins to ring. Its loud sound fills the quiet school. The clock strikes twelve. \"It's twelve o'clock...\" Mook says quietly.",
+        vocab: [{ word: "strikes twelve", th: "ตีสิบสองครั้ง (เที่ยงคืน)" }],
+        hint: "นาฬิกาตีกี่ครั้ง และเป็นเวลาอะไร?",
+        thai: "ดง... ดง... ดง... นาฬิกาตั้งโต๊ะเรือนใหญ่ใกล้บันไดเริ่มดังขึ้น เสียงดังกึกก้องไปทั่วโรงเรียนที่เงียบสงัด นาฬิกาตีสิบสองครั้ง มุกพูดเบา ๆ ว่า \"เที่ยงคืนแล้ว...\""
+      },
+      {
+        en: "Tae looks outside. \"That whistle came from the dormitory in Building 2,\" he says. You follow Tae to the dormitory. When you get to the hallway, a voice calls from the dark. \"Patrol Seven, fall in!\"",
+        vocab: [{ word: "fall in", th: "เข้าแถว (คำสั่งทางทหาร/ลูกเสือ)" }],
+        hint: "เสียงจากความมืดสั่งให้ใครทำอะไร?",
+        thai: "แต๊มองออกไปข้างนอก พูดว่า \"เสียงนกหวีดนั้นมาจากหอพักตึก 2\" คุณตามแต๊ไปที่หอพัก พอถึงทางเดิน มีเสียงดังจากความมืดว่า \"หมู่เจ็ด เข้าแถว!\""
+      },
+      {
+        en: "Without thinking, Mook answers, \"Here!\" She stops. Her eyes grow wide. \"Oh, no!\" She did not want to answer. The words just came out.",
+        quote: true,
+        vocab: [{ word: "grow wide", th: "(ตา) เบิกกว้าง" }],
+        hint: "มุกพูดอะไรออกไปโดยไม่ได้ตั้งใจ?",
+        thai: "มุกตอบออกไปโดยไม่ทันคิดว่า \"มา!\" แล้วเธอก็หยุดนิ่ง ตาเบิกกว้าง \"อุ๊ย ไม่นะ!\" เธอไม่ได้ตั้งใจจะตอบ คำพูดมันหลุดออกมาเอง"
+      },
+      {
+        en: "Then— CLICK! All the lights go out. \"What's happening?\" Tae shouts. You quickly turn on your flashlight. But Mook is gone. Only you and Tae are there. \"Mook!!!\" Tae screams.",
+        quote: true,
+        vocab: [{ word: "all the lights go out", th: "ไฟดับหมด" }],
+        hint: "เกิดอะไรขึ้นหลังไฟดับ?",
+        thai: "แล้ว— แคลิก! ไฟดับหมดทุกดวง แต๊ตะโกนว่า \"เกิดอะไรขึ้น?\" คุณรีบเปิดไฟฉาย แต่มุกหายไปแล้ว เหลือแค่คุณกับแต๊ แต๊กรีดร้องว่า \"มุก!!!\""
+      },
+      {
+        en: "You look around with your flashlight. Then you see something odd. One wooden floorboard next to an empty bed is not flat. You lift the board. Under it, you find some old things for a scout camp.",
+        vocab: [{ word: "floorboard", th: "แผ่นไม้พื้น" }],
+        hint: "คุณพบอะไรใต้พื้นไม้ที่ไม่เรียบ?",
+        thai: "คุณใช้ไฟฉายส่องมองไปรอบ ๆ แล้วเห็นสิ่งแปลกตา แผ่นไม้พื้นแผ่นหนึ่งข้างเตียงว่างไม่เรียบเสมอกัน คุณงัดแผ่นไม้ขึ้น ใต้นั้นพบอุปกรณ์เข้าค่ายลูกเสือเก่า ๆ"
+      }
+    ]
+  },
+  // ---- EP4: The Witness ----
+  "screen-ep4-intro": {
+    nextScreen: "screen-rollcall",
+    nextLabel: "NEXT",
+    passages: [
+      {
+        en: "Under the old equipment, you find an old logbook with dust on it. Some pages are missing and out of order — they tell the story of the scout camp in 1998, and you piece them back together. Then you fill in the missing words in the last page — and the locked door of Building 1 finally opens.",
+        vocab: [{ word: "piece together", th: "ปะติดปะต่อ" }],
+        hint: "คุณทำอะไรสำเร็จก่อนประตูจะเปิด?",
+        thai: "ใต้อุปกรณ์เก่า คุณพบสมุดบันทึกเก่าเปื้อนฝุ่น บางหน้าหายไปและเรียงสลับกัน เป็นเรื่องราวของค่ายลูกเสือปี 1998 คุณปะติดปะต่อจนครบ แล้วเติมคำที่หายไปในหน้าสุดท้าย — ประตูตึก 1 ที่ล็อกอยู่ก็เปิดออกในที่สุด"
+      },
+      {
+        en: "01:00 AM — Staff Room, Building 1. The rain gets heavier. You and Tae follow Kru Wichai inside. Tae opens the door. Inside, Mr. Wichai is quickly putting some papers into his desk. He closes it when he hears the door.",
+        vocab: [{ word: "staff room", th: "ห้องพักครู" }],
+        hint: "คุณกับแต๊ตามใครเข้าไปในห้องพักครู?",
+        thai: "ตีหนึ่ง ห้องพักครู ตึก 1 ฝนตกหนักขึ้น คุณกับแต๊ตามครูวิชัยเข้าไปข้างใน แต๊เปิดประตู ข้างในครูวิชัยกำลังรีบเก็บเอกสารใส่โต๊ะ เขาปิดลิ้นชักทันทีที่ได้ยินเสียงประตู"
+      },
+      {
+        en: "\"What are you two doing here? It's one o'clock in the morning!\" Tae walks closer. \"Then what are YOU doing here, sir? Why do you have those papers? What are you hiding?\" The papers fall from his hands onto the floor.",
+        quote: true,
+        vocab: [{ word: "what are you hiding", th: "คุณกำลังซ่อนอะไรอยู่" }],
+        hint: "แต๊ถามครูวิชัยว่าอะไร?",
+        thai: "\"พวกเธอมาทำอะไรที่นี่ ตีหนึ่งแล้วนะ!\" แต๊เดินเข้าไปใกล้ \"แล้วครูมาทำอะไรที่นี่ล่ะครับ มีเอกสารอะไรซ่อนอยู่?\" เอกสารหล่นจากมือครูวิชัยลงพื้น"
+      },
+      {
+        en: "\"Do you remember a boy named Tawan, sir? What happened 28 years ago?\" Kru Wichai stops moving. His face turns white. \"Who told you about him?\" He runs to the stairs. \"Sir! Wait!\" Tae shouts. But he is gone — only the papers are left. You pick them up.",
+        vocab: [{ word: "turns white", th: "หน้าซีด" }],
+        hint: "ครูวิชัยมีปฏิกิริยาอย่างไรเมื่อถูกถามถึงตะวัน?",
+        thai: "\"ครูจำเด็กชื่อตะวันได้ไหมครับ เกิดอะไรขึ้นเมื่อ 28 ปีก่อน?\" ครูวิชัยหยุดนิ่ง หน้าซีดลง \"ใครบอกเรื่องเขาให้เธอรู้?\" แล้ววิ่งหนีไปทางบันได แต๊ตะโกนตาม แต่ครูวิชัยหายไปแล้ว เหลือแต่เอกสารที่ตกอยู่ คุณเก็บมันขึ้นมาอ่าน"
+      }
+    ]
+  },
+  "screen-ep4-outro": {
+    nextScreen: "screen-ending",
+    nextLabel: "NEXT",
+    passages: [
+      {
+        en: "You finish reading both statements. Then Uncle Chom steps out of the dark, keys jingling in his hand. \"Uncle Chom? What are you doing here?\" \"Don't believe everything in those papers,\" he says. \"I was the little one.\"",
+        vocab: [{ word: "I was the little one", th: "ฉันคือ \"คนตัวเล็ก\" ที่พูดถึง (ชมเอง)" }],
+        hint: "ลุงชมเฉลยว่าตัวเองคือใครในเรื่องราวนี้?",
+        thai: "คุณอ่านคำให้การทั้งสองฉบับจบ แล้วลุงชมก็เดินออกมาจากความมืด มือถือพวงกุญแจ \"ลุงชม? มาทำอะไรที่นี่ครับ?\" \"อย่าเชื่อทุกอย่างในเอกสารพวกนั้น\" ลุงชมพูด \"ฉันคือคนตัวเล็กคนนั้น\""
+      },
+      {
+        en: "\"Mr. Wichai said Tawan ran away,\" you say. \"But Chom said Tawan saved him!\" Tae says. \"Who should we believe?\" Tae looks around and shouts, \"Hey! If you're here, show yourself! HERE! I'm right here! Come and get me!\"",
+        quote: true,
+        vocab: [{ word: "show yourself", th: "ออกมาให้เห็นตัวสิ" }],
+        hint: "แต๊ตัดสินใจทำอะไรหลังฟังสองคำให้การที่ขัดกัน?",
+        thai: "\"ครูวิชัยบอกว่าตะวันหนีไป\" คุณพูด \"แต่ลุงชมบอกว่าตะวันช่วยเขาไว้!\" แต๊พูด \"เราควรเชื่อใครดี?\" แต๊มองไปรอบ ๆ แล้วตะโกนว่า \"นี่! ถ้าแกอยู่ที่นี่ ออกมาให้เห็นหน้าสิ! ฉันอยู่ตรงนี้! มาเอาฉันไปเลย!\""
+      },
+      {
+        en: "His flashlight falls from his hand and hits the floor. You look up. Tae is gone! You look down in shock. Only his flashlight is there.",
+        vocab: [{ word: "in shock", th: "ตกใจสุดขีด" }],
+        hint: "เกิดอะไรขึ้นกับแต๊ทันทีหลังเขาตะโกนท้าทาย?",
+        thai: "ไฟฉายของแต๊หล่นจากมือลงพื้น คุณเงยหน้ามอง แต๊หายไปแล้ว! คุณก้มมองพื้นด้วยความตกใจ เหลือเพียงไฟฉายของเขาวางอยู่ตรงนั้น"
+      }
+    ]
+  },
+  // ---- EP5: The Bell Tower ----
+  "screen-ep5-intro": {
+    nextScreen: "screen-rollcall",
+    nextLabel: "NEXT",
+    passages: [
+      {
+        en: "02:00 AM, 3rd Floor, Bell Tower. You stand alone in the dark. Then you hear a voice counting: \"One... two... three...\" You see Mook and Tae standing in a line, eyes closed, not moving. A tall shadow in an old hat stands in front of them, counting. There is one empty place in the line.",
+        vocab: [{ word: "a tall shadow", th: "เงาตัวสูง" }],
+        hint: "ใครกำลังยืนเข้าแถวอยู่ และมีอะไรแปลกเกี่ยวกับแถวนั้น?",
+        thai: "ตีสอง ชั้น 3 หอระฆัง คุณยืนอยู่คนเดียวในความมืด แล้วได้ยินเสียงนับ \"หนึ่ง... สอง... สาม...\" คุณเห็นมุกกับแต๊ยืนเข้าแถว หลับตา ไม่ขยับ เงาตัวสูงสวมหมวกเก่ายืนนับอยู่ตรงหน้าพวกเขา แถวนั้นมีที่ว่างอยู่หนึ่งที่"
+      },
+      {
+        en: "\"Tae! Mook!\" you shout. But they do not move. The shadow points to the wall — a big board full of old photos, news clippings, and papers about the fire and about Tawan, connected with red lines. One old letter catches your eye. You take it and slowly open it.",
+        image: "images/ep5-board.jpg",
+        vocab: [{ word: "catches your eye", th: "ดึงดูดสายตาคุณ" }],
+        hint: "คุณหยิบอะไรขึ้นมาอ่านจากบอร์ดปริศนา?",
+        thai: "คุณตะโกนเรียกชื่อแต๊กับมุก แต่พวกเขาไม่ขยับ เงาชี้ไปที่ผนัง — บอร์ดใหญ่เต็มไปด้วยรูปเก่า ข่าว และเอกสารเรื่องไฟไหม้และตะวัน เชื่อมกันด้วยเส้นสีแดง มีจดหมายเก่าฉบับหนึ่งดึงดูดสายตาคุณ คุณหยิบมันขึ้นมาเปิดอ่านช้า ๆ"
+      }
+    ]
+  },
+  "screen-ep5-outro": {
+    nextScreen: "screen-ending",
+    nextLabel: "NEXT",
+    passages: [
+      {
+        en: "DING! DING! DING! The school bell rings three times — the same sound from Mr. Wichai's statement. You run to the top of the bell tower. Mr. Wichai is there. \"You found my board,\" he says. \"I put all the papers here. I want to tell everyone what really happened to Tawan. He saved Chom that night.\"",
+        vocab: [{ word: "you found my board", th: "แกเจอบอร์ดของฉันแล้วสินะ" }],
+        hint: "ครูวิชัยพูดว่าใครเป็นคนช่วยชมไว้จริง ๆ?",
+        thai: "ดิ๊ง! ดิ๊ง! ดิ๊ง! ระฆังโรงเรียนดังสามครั้ง เสียงเดียวกับในคำให้การของครูวิชัย คุณวิ่งขึ้นไปบนยอดหอระฆัง ครูวิชัยอยู่ที่นั่น \"แกเจอบอร์ดของฉันแล้วสินะ\" เขาพูด \"ฉันเอาเอกสารทั้งหมดมาติดไว้ตรงนี้ ฉันอยากให้ทุกคนรู้ความจริงว่าเกิดอะไรขึ้นกับตะวัน เขาช่วยชมไว้คืนนั้น\""
+      },
+      {
+        en: "\"When the third whistle sounds, I will answer it for the children. I will be the last scout in the line.\" The shadow stops counting and turns to face you. \"Patrol Seven. One more.\" Mr. Wichai walks closer. You know what he is about to do. You must stop him!",
+        quote: true,
+        vocab: [{ word: "the last scout in the line", th: "ลูกเสือคนสุดท้ายในแถว" }],
+        hint: "ครูวิชัยตั้งใจจะทำอะไรเมื่อเสียงนกหวีดที่สามดังขึ้น?",
+        thai: "\"เมื่อเสียงนกหวีดที่สามดังขึ้น ฉันจะตอบรับแทนเด็ก ๆ ฉันจะเป็นลูกเสือคนสุดท้ายในแถว\" เงาหยุดนับแล้วหันมามองคุณ \"หมู่เจ็ด อีกคนเดียว\" ครูวิชัยเดินเข้ามาใกล้ คุณรู้ว่าเขากำลังจะทำอะไร คุณต้องหยุดเขาให้ได้!"
+      },
+      {
+        en: "Your flashlight shakes in your hand. This is the last puzzle of the night — solving it would be the only way to stop him and bring Tae and Mook back. (That final challenge is still being designed — coming soon.)",
+        vocab: [{ word: "still being designed", th: "ยังอยู่ระหว่างออกแบบ" }],
+        hint: "ภารกิจสุดท้ายของคืนนี้คืออะไร?",
+        thai: "ไฟฉายในมือคุณสั่นเทา นี่คือปริศนาสุดท้ายของคืนนี้ การไขปริศนานี้คือทางเดียวที่จะหยุดครูวิชัยและพาแต๊กับมุกกลับมาได้ (ด่านสุดท้ายนี้ยังอยู่ระหว่างออกแบบ — เร็ว ๆ นี้)"
+      }
+    ]
   }
 };
 
@@ -705,6 +952,9 @@ const MISSIONS = { A1: A1_MISSION, A2: A2_MISSION, B1: B1_MISSION, B2: B2_MISSIO
 // per-level — adjust the numbers below any time.
 const TIER_ORDER = ["A1", "A2", "B1", "B2"];
 const TIER_LEVEL_UP_THRESHOLD = { A1: 70, A2: 75, B1: 80, B2: 85 };
+// How many episodes are actually built per tier lives in episodesBuiltFor()
+// (near EPISODE_MISSIONS, below) — only A1 has EP3-5 so far, so level-up /
+// course-complete only triggers after EP2 for the other three tiers.
 
 // ---- EP2 (A1 only, from teacher's source file): The Scratched Name ----
 const EP2_A1_MISSION = {
@@ -718,12 +968,15 @@ const EP2_A1_MISSION = {
       title: "Character Board",
       instructionTh: "อ่านคำบรรยายแต่ละอัน แล้วเลือกว่าตรงกับตัวละครคนไหน",
       instructionEn: "Read each description, then pick which character it matches.",
-      image: "images/ep2-character-board-numbered.png",
+      images: [
+        { src: "images/ep2-board-description-cards.jpg", caption: "Description Cards" },
+        { src: "images/ep2-board-identify-people.jpg", caption: "Identify the People" }
+      ],
       hideRulesList: true,
       listCaption: "CHARACTERS",
       itemWordTh: "ตัวละคร",
       itemWordEn: "character",
-      pickInstruction: "เลือกตัวละครที่ตรงกับคำบรรยาย (ดูหมายเลข 1-6 ในภาพ) / Pick the character that matches (see numbers 1-6 in the picture)",
+      pickInstruction: "เลือกตัวละครที่ตรงกับคำบรรยาย (ดูภาพ Description Cards และ Identify the People ประกอบ) / Pick the character that matches (use the Description Cards and Identify the People boards)",
       rules: ["Tawan", "Mr. Wichai", "The Writer", "The Teachers", "The Students"],
       situations: [
         {
@@ -820,6 +1073,454 @@ I will never forget this night.`,
   ]
 };
 
+// EP2 mission content, one set per CEFR tier (all four tiers now have an EP2).
+const EP2_MISSIONS = { A1: EP2_A1_MISSION, A2: EP2_A2_MISSION, B1: EP2_B1_MISSION, B2: EP2_B2_MISSION };
+// The secret word each tier's EP2 cipher stage reveals — used by the
+// screen-unlock story text/checkpoint so it matches what the player actually solved.
+const TIER_EP2_CODE = { A1: "FIRE", A2: "LIGHT", B1: "LIGHT", B2: "LIGHT" };
+
+// ---- EP3 (A1 only, from teacher's source file): Three Whistles ----
+const EP3_A1_MISSION = {
+  type: "multi",
+  episode: 3,
+  stages: [
+    {
+      kind: "match",
+      label: "เอกสาร 1 / Document 1",
+      title: "Scout Equipment",
+      instructionTh: "อ่านสถานการณ์ แล้วเลือกอุปกรณ์เข้าค่ายที่เหมาะกับสถานการณ์นั้น",
+      instructionEn: "Read each situation, then pick the piece of scout equipment it needs.",
+      image: "images/ep3-equipment.jpg",
+      hideRulesList: true,
+      listCaption: "EQUIPMENT",
+      itemWordTh: "อุปกรณ์",
+      itemWordEn: "item",
+      pickInstruction: "เลือกอุปกรณ์ที่เหมาะกับสถานการณ์ / Pick the equipment that fits the situation",
+      rules: ["Flashlight", "Compass", "First aid kit", "Whistle", "Rope"],
+      situations: [
+        { text: "You cannot see the way in the dark library. What do you need?", correctRule: "Flashlight", hint: "ช่วยให้มองเห็นในที่มืด" },
+        { text: "You hold it in your hand. Its needle helps you know which way is north.", correctRule: "Compass", hint: "เข็มชี้ทิศเหนือ" },
+        { text: "Your friend has a small cut on their hand. What do you need?", correctRule: "First aid kit", hint: "ใช้ปฐมพยาบาลเบื้องต้น" },
+        { text: "You put it in your mouth and blow. It makes a sharp sound.", correctRule: "Whistle", hint: "เป่าแล้วมีเสียงดัง" },
+        { text: "It is long and strong. You use it to tie things together.", correctRule: "Rope", hint: "ใช้ผูกมัดสิ่งของ" }
+      ]
+    },
+    {
+      kind: "sequence",
+      label: "เอกสาร 2 / Document 2",
+      title: "Tawan's Scout Camp Logbook — January 24, 1998",
+      instructionTh: "สมุดบันทึกค่ายลูกเสือของตะวันหน้าขาดและเรียงสลับกัน อ่านแล้วเรียงเหตุการณ์ให้ถูกต้อง",
+      instructionEn: "The pages of Tawan's camp logbook are torn out and out of order. Read them and put the events back in order.",
+      hint: "สังเกตช่วงเวลาในแต่ละข้อความ: today, in the afternoon, 9:00 PM, 2:10 AM, และตอนที่กลิ่นไหม้ลอยมา",
+      article: `SCOUT BADGE LOGBOOK — Name: Tawan Meesuk — Group 7 — Date: January 24, 1998
+These torn pages from the logbook are not in the right order. Put them back in the order the events really happened.`,
+      events: [
+        "Today, we had many scout activities. We put up our tents and learned how to tie knots. Kru W. taught us how to use a compass and read a map. The little one was the youngest boy in Group 7. He was good at these activities and always helped his friends.",
+        "In the afternoon, we had a scout skills test. We had to find our way in the forest. The little one found the right way first. He was very good at reading maps. But Kru W. looked angry. \"Do as I say! Don't think you know everything!\" he shouted at him. The little one looked down and said nothing. Kru W. was very hard on him.",
+        "At 9:00 PM, Kru W. locked the back door of Building 1. He said it was a camp rule. Nobody could use that door. Later, at 11:30 PM, a big storm came. The rain was heavy, and suddenly all the lights went out. The whole school was dark.",
+        "At 2:10 AM, Group 7 was the last group for the night test. Kru W. told us to walk through Building 1. \"Move faster! Don't waste time!\" he shouted. We followed his orders.",
+        "Something smelled bad. I could smell smoke, but I didn't know where it came from. I looked around for the others. The little one was missing! I ran to the back door, but it was locked."
+      ]
+    },
+    {
+      kind: "quiz",
+      label: "เอกสาร 3 / Document 3",
+      title: "Crack the Locked Door — Fill in the Logbook",
+      instructionTh: "อ่านข้อความจากสมุดบันทึก แล้วเลือกคำที่เติมลงในช่องว่างแต่ละข้อให้ถูกต้อง เพื่อปลดล็อกประตู",
+      instructionEn: "Read the logbook passage, then choose the word that correctly fills each numbered blank to unlock the door.",
+      text: `Today, we had many scout activities. We put up our tents and learned how to tie knots. Kru W. taught us how to use a compass 1.)___ read a map. The little one was the youngest boy in Group 7. He was good at these activities and always helped his friends.
+In the afternoon, we had a scout skills test. We had to find our way in the forest. The little one found the right way first. He was very good 2.)___ reading maps. But Kru W. looked angry. "Do as I say! Don't think you know everything!" he shouted at him. The little one looked down and said nothing. Kru W. was very hard on him.
+At 9:00 PM, Kru W. locked the back door of Building 1. He said it was a camp rule. Nobody could use that door. Later, at 11:30 PM, a big storm came. The rain was heavy, and suddenly all the lights went 3.)___ The whole school was dark.
+At 2:10 AM, Group 7 was the last group for the night test. Kru W. told us to walk through Building 1. "Move faster! Don't waste time!" he shouted. We followed 4.)___ orders.
+Something smelled bad. I could smell smoke, but I didn't know 5.)___ it came from. I looked around for the others. The little one was missing! I ran to the back door, but it was locked.`,
+      questions: [
+        { q: "Blank 1: \"...a compass 1.)___ read a map.\"", choices: ["A. or", "B. and", "C. but", "D. so"], correct: 1, hint: "ต้องการตัวเชื่อมที่แปลว่า \"และ\"" },
+        { q: "Blank 2: \"He was very good 2.)___ reading maps.\"", choices: ["A. for", "B. in", "C. on", "D. at"], correct: 3, hint: "สำนวน good at + V-ing" },
+        { q: "Blank 3: \"...all the lights went 3.)___\"", choices: ["A. out", "B. on", "C. in", "D. up"], correct: 0, hint: "ไฟดับ = the lights went out" },
+        { q: "Blank 4: \"We followed 4.)___ orders.\"", choices: ["A. he", "B. him", "C. his", "D. himself"], correct: 2, hint: "ต้องใช้คำแสดงความเป็นเจ้าของหน้าคำนาม orders" },
+        { q: "Blank 5: \"I didn't know 5.)___ it came from.\"", choices: ["A. who", "B. where", "C. when", "D. why"], correct: 1, hint: "ถามเรื่องสถานที่ที่กลิ่นควันมาจาก" }
+      ]
+    }
+  ]
+};
+const EP3_MISSIONS = { A1: EP3_A1_MISSION };
+
+// ---- EP4 (A1 only, from teacher's source file): The Witness ----
+const EP4_A1_MISSION = {
+  type: "multi",
+  episode: 4,
+  stages: [
+    {
+      kind: "match",
+      label: "เอกสาร 1 / Document 1",
+      title: "Witness Statement — Reading Test",
+      instructionTh: "อ่านประโยคแต่ละข้อ แล้วจับคู่กับภาพที่ตรงกัน",
+      instructionEn: "Read each sentence, then match it to the correct picture.",
+      image: "images/ep4-witness-pictures.jpg",
+      hideRulesList: true,
+      listCaption: "PICTURES",
+      itemWordTh: "ภาพ",
+      itemWordEn: "picture",
+      pickInstruction: "เลือกภาพ (A-E) ที่ตรงกับประโยค / Pick the picture (A-E) that matches the sentence",
+      rules: ["A", "B", "C", "D", "E"],
+      situations: [
+        { text: "Tawan was not with the other students when the fire started.", correctRule: "C", hint: "ภาพเด็กวิ่งคนเดียวในป่า" },
+        { text: "Mr. Wichai looked for Tawan, but he was gone.", correctRule: "E", hint: "ภาพคนใช้ไฟฉายส่องหาในป่า" },
+        { text: "The teachers took the other students to a safe place.", correctRule: "D", hint: "ภาพครูพาเด็กกลุ่มใหญ่ออกมา" },
+        { text: "Mr. Wichai saw smoke near the old building at about 2:30 AM.", correctRule: "B", hint: "ภาพตึกไฟไหม้ตอนกลางคืน" },
+        { text: "A teacher told Tawan off in front of the other students.", correctRule: "A", hint: "ภาพครูชี้หน้าเด็กต่อหน้าเพื่อน ๆ" }
+      ]
+    },
+    {
+      kind: "match",
+      label: "เอกสาร 2 / Document 2",
+      title: "Mr. Wichai's Statement — Action and Motive",
+      instructionTh: "อ่านคำให้การของครูวิชัย แล้วจับคู่การกระทำแต่ละข้อกับแรงจูงใจที่ตรงกัน",
+      instructionEn: "Read Mr. Wichai's statement, then match each action (1-5) with the correct motive (A-E).",
+      hideRulesList: true,
+      listCaption: "MOTIVES",
+      itemWordTh: "แรงจูงใจ",
+      itemWordEn: "motive",
+      pickInstruction: "เลือกแรงจูงใจ (A-E) ที่ตรงกับการกระทำ / Pick the motive (A-E) that matches the action",
+      rules: [
+        "A. To give a reason why Tawan might leave the camp.",
+        "B. To show that he tried to find all the students.",
+        "C. To make Tawan look like a student who made problems.",
+        "D. To make people believe Tawan was not hurt in the fire.",
+        "E. To show that he told others about the danger."
+      ],
+      situations: [
+        { text: "He says Tawan did something wrong at the campfire.", correctRule: "C. To make Tawan look like a student who made problems.", hint: "ทำให้ตะวันดูเหมือนเป็นเด็กมีปัญหา" },
+        { text: "He says Tawan was angry.", correctRule: "A. To give a reason why Tawan might leave the camp.", hint: "ให้เหตุผลว่าทำไมตะวันอาจจะหนีไป" },
+        { text: "He says he told the other teachers about the smoke.", correctRule: "E. To show that he told others about the danger.", hint: "แสดงว่าตนเองแจ้งอันตรายให้คนอื่นรู้" },
+        { text: "He says he asked the teachers to check the students again.", correctRule: "B. To show that he tried to find all the students.", hint: "แสดงว่าพยายามตามหาเด็กทุกคน" },
+        { text: "He says he does not think Tawan was in the old building.", correctRule: "D. To make people believe Tawan was not hurt in the fire.", hint: "ทำให้คนเชื่อว่าตะวันไม่ได้บาดเจ็บจากไฟไหม้" }
+      ]
+    },
+    {
+      kind: "match",
+      label: "เอกสาร 3 / Document 3",
+      title: "Two Statements — Who Said It?",
+      instructionTh: "อ่านคำให้การทั้งสองฉบับ (ครูวิชัย และ ชม) แล้วระบุว่าข้อความแต่ละข้อเป็นของใคร (บางข้อเป็นของทั้งสองคน)",
+      instructionEn: "Read both statements (Mr. Wichai's and Chom's), then identify who each statement belongs to — some belong to both.",
+      hideRulesList: true,
+      listCaption: "WHO SAID IT",
+      itemWordTh: "ผู้ให้ปากคำ",
+      itemWordEn: "witness",
+      pickInstruction: "เลือกผู้ให้ปากคำที่ตรงกับข้อความ / Pick who the statement belongs to",
+      rules: ["Mr. Wichai", "Chom", "Both"],
+      situations: [
+        { text: "Tawan was angry after the teacher told him off.", correctRule: "Mr. Wichai", hint: "มีอยู่ในคำให้การของครูวิชัยเท่านั้น" },
+        { text: "There was a fire at the old building.", correctRule: "Both", hint: "ทั้งสองคนพูดถึงไฟไหม้" },
+        { text: "The teachers checked the students at the camp.", correctRule: "Mr. Wichai", hint: "มีอยู่ในคำให้การของครูวิชัยเท่านั้น" },
+        { text: "The school bell rang three times.", correctRule: "Chom", hint: "มีอยู่ในคำให้การของชมเท่านั้น" },
+        { text: "The scout leaders came at 02:47 AM.", correctRule: "Chom", hint: "มีอยู่ในคำให้การของชมเท่านั้น" }
+      ]
+    }
+  ]
+};
+const EP4_MISSIONS = { A1: EP4_A1_MISSION };
+
+// ---- EP5 (A1 only, from teacher's source file): The Bell Tower ----
+// Stage 3 was originally a Contexto-style semantic-guessing game (needs an
+// embeddings API this sandbox can't reach), but Panida's coach revised it to
+// a "Finish the words" letter-tile puzzle instead. Built as multiple-choice
+// (pick the whole word) rather than true per-letter drag-fill, to ship today
+// without new drag/drop engineering — same pattern as the EP3/EP4 "Crack the
+// Code" blank-fill stages.
+const EP5_A1_MISSION = {
+  type: "multi",
+  episode: 5,
+  stages: [
+    {
+      kind: "quiz",
+      label: "เอกสาร 1 / Document 1",
+      title: "Tawan's Letter to Granny",
+      instructionTh: "อ่านจดหมายของตะวันที่เขียนถึงคุณยาย แล้วตอบคำถาม",
+      instructionEn: "Read Tawan's letter to his grandmother, then answer the questions.",
+      text: `Dear Granny,
+I miss you. I want to go home.
+Today, Mr. Wichai was angry with me. He told me off in front of my friends. I felt so bad. Everyone looked at me. I was very angry, too.
+I know I am not good at school. I like to play and have fun. Sometimes, I say things without thinking. My teachers think I am a bad boy.
+But Grandma, I am not bad.
+I love my friends. I don't like to see people get hurt. I never hurt smaller kids. I don't like things that are not fair. I always try to help. I wish people knew the real me.
+I want to come home. I miss your food. I miss talking to you. I want to see you soon.
+Love,
+Tawan`,
+      questions: [
+        {
+          q: "Which sentence gives the strongest reason to believe Tawan is a good friend?",
+          choices: ["A. I love my friends.", "B. I want to go home.", "C. I am not good at school.", "D. I like to play and have fun."],
+          correct: 0,
+          hint: "มองหาประโยคที่พูดถึงเพื่อนโดยตรง"
+        },
+        {
+          q: "Which sentence best supports the idea that Tawan thinks about other people's safety?",
+          choices: ["A. I always try to help.", "B. I want to see you soon.", "C. I don't like to see people get hurt.", "D. Sometimes, I say things without thinking."],
+          correct: 2,
+          hint: "มองหาประโยคที่พูดถึงไม่อยากให้ใครเจ็บตัว"
+        },
+        {
+          q: "Which sentence shows that Tawan's teachers may not understand his true character?",
+          choices: ["A. I never hurt smaller kids.", "B. I like to play and have fun.", "C. I don't like things that are not fair.", "D. My teachers think I am a bad boy."],
+          correct: 3,
+          hint: "มองหาประโยคที่พูดถึงมุมมองของครูที่มีต่อตะวัน"
+        },
+        {
+          q: "Which statement is NOT supported by Tawan's letter?",
+          choices: ["A. He wants to help other people.", "B. He left the camp before the fire started.", "C. He sometimes speaks before he thinks.", "D. He feels bad when his teacher tells him off."],
+          correct: 1,
+          hint: "จดหมายไม่ได้พูดถึงช่วงเวลาที่ไฟไหม้เริ่มขึ้นเลย"
+        },
+        {
+          q: "Which judgment is the fairest based on Tawan's letter?",
+          choices: [
+            "A. Tawan is a good boy because he loves his friends and wants to help them.",
+            "B. Tawan is a bad boy because he makes mistakes and makes his teacher angry.",
+            "C. Tawan is not a bad boy because his teacher does not know how he really feels.",
+            "D. Tawan makes mistakes, but his letter shows that he also cares about other people."
+          ],
+          correct: 3,
+          hint: "เลือกข้อที่มองทั้งสองด้านอย่างสมดุล ไม่เอียงไปทางใดทางหนึ่ง"
+        }
+      ]
+    },
+    {
+      kind: "match",
+      label: "เอกสาร 2 / Document 2",
+      title: "Mr. Wichai's Second Statement — What Does the Evidence Say?",
+      instructionTh: "อ่านคำให้การฉบับที่สองของครูวิชัย แล้วเลือกว่าแต่ละข้อมูลนั้น ยืนยันแล้ว (CONFIRMED) อาจเป็นจริง (POSSIBLE) หรือไม่ได้กล่าวถึง (NOT STATED)",
+      instructionEn: "Read Mr. Wichai's second statement, then decide if each clue is CONFIRMED, POSSIBLE, or NOT STATED.",
+      table: {
+        caption: "WITNESS STATEMENT — Mr. Wichai Jai-aree — January 25, 1998",
+        note: "That night, the boys in Group 7 had a fight. They said the others did it. In the end, Tawan said, \"I made the mistake.\" I told him off. After that, Tawan was quiet. He stayed with Chom, the youngest boy in his group. He did not leave Chom alone. At about 2:30 AM, I saw smoke near the old building. I told the other teachers. We checked the students again. Two boys from Group 7 were not there. They were Tawan and Chom. I went to the back door, but it was locked. I could not open it. Then, I heard the school bell ring three times. I did not see who rang it. I did not know where Tawan was. He may be in the old building. I found a letter with Tawan's name near the old building. It was a letter to his grandmother. At about 2:47 AM, the bell tower fell because of the fire. The last group of scouts came out with Chom. Some boys carried him on their backs. Chom was safe. I asked the boys about Tawan. They said they were very busy when they helped Chom. They did not know where Tawan was. We looked for Tawan, but we could not find him."
+      },
+      hideRulesList: true,
+      listCaption: "EVIDENCE STATUS",
+      itemWordTh: "สถานะ",
+      itemWordEn: "status",
+      pickInstruction: "เลือกสถานะของหลักฐาน / Pick the evidence status",
+      rules: ["CONFIRMED", "POSSIBLE", "NOT STATED"],
+      situations: [
+        { text: "Tawan wanted to keep Chom safe.", correctRule: "POSSIBLE", hint: "คำให้การบอกว่าตะวันอยู่กับชมเสมอ แต่ไม่ได้บอกเหตุผลตรง ๆ" },
+        { text: "Tawan rang the school bell three times.", correctRule: "NOT STATED", hint: "ครูวิชัยบอกว่าไม่เห็นว่าใครเป็นคนตีระฆัง" },
+        { text: "The person who rang the bell wanted to call for help.", correctRule: "NOT STATED", hint: "คำให้การไม่ได้พูดถึงเหตุผลของคนตีระฆังเลย" },
+        { text: "Tawan may have been in the old building.", correctRule: "POSSIBLE", hint: "ครูวิชัยพูดตรง ๆ ว่า \"he may be in the old building\"" },
+        { text: "Mr. Wichai found Tawan's letter near the old building.", correctRule: "CONFIRMED", hint: "ครูวิชัยยืนยันตรง ๆ ว่าพบจดหมายใกล้ตึกเก่า" }
+      ]
+    },
+    {
+      kind: "quiz",
+      label: "เอกสาร 3 / Document 3",
+      title: "Finish the Words",
+      instructionTh: "ตัวอักษรที่หายไปในแต่ละคำกระจัดกระจายอยู่บนพื้น ลองเติมในใจแล้วเลือกคำที่ถูกต้อง",
+      instructionEn: "The missing letters for each word are scattered on the floor. Work out each word, then choose the correct one.",
+      image: "images/ep5-lettertiles.jpg",
+      text: `1. F I _ _ _ T
+2. _ E T _ E _
+3. _ L _ N _
+4. M _ S _ _ K _
+5. _ R A _ D _ O _ H E _`,
+      questions: [
+        {
+          q: "Word 1: F I _ _ _ T",
+          choices: ["FIGHT", "FRIEND", "FOREST", "FLOAT"],
+          correct: 0,
+          hint: "เหตุการณ์ที่เด็ก ๆ หมู่ 7 ทะเลาะกันคืนนั้น"
+        },
+        {
+          q: "Word 2: _ E T _ E _",
+          choices: ["LADDER", "LANTERN", "LETTER", "MATTER"],
+          correct: 2,
+          hint: "สิ่งที่ตะวันเขียนถึงคุณยาย"
+        },
+        {
+          q: "Word 3: _ L _ N _",
+          choices: ["AWAKE", "ABOVE", "ALONE", "AFRAID"],
+          correct: 2,
+          hint: "ตะวันไม่ยอมทิ้งชมไว้แบบนี้ในคืนนั้น"
+        },
+        {
+          q: "Word 4: M _ S _ _ K _",
+          choices: ["MESSAGE", "MIDNIGHT", "MISTAKE", "MISSING"],
+          correct: 2,
+          hint: "คำที่ตะวันพูดตอนรับผิดแทนเพื่อน \"I made the ___\""
+        },
+        {
+          q: "Word 5: _ R A _ D _ O _ H E _",
+          choices: ["GRANDFATHER", "GRANDPARENT", "GRANDCHILD", "GRANDMOTHER"],
+          correct: 3,
+          hint: "คนที่ตะวันเขียนจดหมายไปหา — \"Dear Granny\""
+        }
+      ]
+    }
+  ]
+};
+const EP5_MISSIONS = { A1: EP5_A1_MISSION };
+
+// ---- Generalized episode lookup (EP1 + EP2 use the older MISSIONS/EP2_MISSIONS
+// names for backward compatibility; EP3-5 are A1-only until more tiers'
+// source files arrive). ----
+const EPISODE_MISSIONS = { 1: MISSIONS, 2: EP2_MISSIONS, 3: EP3_MISSIONS, 4: EP4_MISSIONS, 5: EP5_MISSIONS };
+function missionForEpisode(ep, tier){
+  const table = EPISODE_MISSIONS[ep];
+  return table ? table[tier] : undefined;
+}
+// How many episodes currently exist for a tier — only A1 has EP3-5 so far;
+// the other three CEFR tiers still stop after EP2 (same as before).
+function episodesBuiltFor(tier){ return tier === "A1" ? 5 : 2; }
+// Which screen plays the short narrative leading into each episode's mission,
+// and which screen (if any) plays a cliffhanger scene right after that
+// episode's "unlock" reveal and before the recap screen.
+const EPISODE_INTRO_SCREEN = { 2: "screen-library", 3: "screen-ep3-intro", 4: "screen-ep4-intro", 5: "screen-ep5-intro" };
+const EPISODE_OUTRO_SCREEN = { 2: "screen-ep2-outro", 4: "screen-ep4-outro", 5: "screen-ep5-outro" };
+
+// Per-episode text for the shared screen-rollcall ("go investigate the
+// documents") transition line shown just above the mission panel.
+const EPISODE_ROLLCALL_TEXT = {
+  1: {
+    en: "Before you find out what's on that paper, you need to investigate the camp's own documents first...",
+    vocab: [{ word: "investigate", th: "สืบสวน / ตรวจสอบ" }],
+    hint: "ภารกิจต่อไปของคุณคืออะไร?",
+    thai: "ก่อนจะรู้ว่ากระดาษนั้นเขียนว่าอะไร คุณต้องสืบจากเอกสารในค่ายก่อน"
+  },
+  2: {
+    en: "Before anyone finds out what's in that diary, you need to look through the library documents first...",
+    vocab: [{ word: "look through", th: "ค้นหา / ตรวจดู" }],
+    hint: "ภารกิจต่อไปของคุณคืออะไร?",
+    thai: "ก่อนจะรู้ความลับในไดอารี คุณต้องตรวจดูเอกสารในห้องสมุดก่อน"
+  },
+  3: {
+    en: "Before you can get through that locked door, you need to go through the equipment and the old logbook first...",
+    vocab: [{ word: "locked door", th: "ประตูที่ล็อกอยู่" }],
+    hint: "ภารกิจต่อไปของคุณคืออะไร?",
+    thai: "ก่อนจะผ่านประตูที่ล็อกอยู่ คุณต้องตรวจดูอุปกรณ์และสมุดบันทึกเก่าก่อน"
+  },
+  4: {
+    en: "Before you can trust either of them, you need to go through both witness statements first...",
+    vocab: [{ word: "witness statement", th: "คำให้การของพยาน" }],
+    hint: "ภารกิจต่อไปของคุณคืออะไร?",
+    thai: "ก่อนจะรู้ว่าควรเชื่อใคร คุณต้องตรวจดูคำให้การของพยานทั้งสองฝ่ายก่อน"
+  },
+  5: {
+    en: "Before you can face what's waiting at the top of the tower, you need to go through the letter and the report first...",
+    vocab: [{ word: "face", th: "เผชิญหน้ากับ" }],
+    hint: "ภารกิจต่อไปของคุณคืออะไร?",
+    thai: "ก่อนจะเผชิญหน้ากับสิ่งที่รออยู่บนยอดหอคอย คุณต้องตรวจดูจดหมายและรายงานก่อน"
+  }
+};
+
+// Per-episode text for the shared screen-unlock ("mission complete / reward")
+// reveal screen, plus its reading checkpoint. "reward" is the short reward
+// line shown in #unlock-reward-item (see goTo() dispatch for screen-unlock).
+const EPISODE_UNLOCK_CONTENT = {
+  1: {
+    reward: "📓 Received: Mission Notebook",
+    passages: [
+      {
+        en: "You read the camp rules correctly. Uncle Chom hands you a mission notebook... \"Keep it safe. In case you see something strange tonight.\"",
+        vocab: [{ word: "hands you", th: "ยื่นให้คุณ" }, { word: "in case", th: "เผื่อว่า" }],
+        hint: "ทำไมลุงชมถึงเตือนให้เก็บสมุดไว้ดี ๆ?",
+        thai: "คุณอ่านกฎค่ายได้ถูกต้อง ลุงชมเลยยื่นสมุดบันทึกภารกิจให้ พร้อมเตือนให้เก็บไว้ดี ๆ เผื่อเจอเรื่องแปลกคืนนี้"
+      }
+    ],
+    checkpoint: {
+      q: "Why does Uncle Chom tell you to keep the notebook safe?",
+      choices: [
+        "Because it is expensive",
+        "In case something strange happens tonight",
+        "Because he wants it back tomorrow",
+        "Because the notebook is a prize"
+      ],
+      correct: 1,
+      hint: "ดูประโยคสุดท้ายที่ลุงชมพูด"
+    }
+  },
+  2: {
+    reward: () => `🔑 Code cracked: ${(TIER_EP2_CODE[currentTier] || "FIRE").split("").join("-")}`,
+    passages: () => [
+      {
+        en: `You crack the code hidden in the diary: ${(TIER_EP2_CODE[currentTier] || "FIRE").split("").join(" — ")}. The word burns itself into your mind as you close the old notebook.`,
+        vocab: [{ word: "crack the code", th: "ไขรหัส" }],
+        hint: "โค้ดที่ซ่อนอยู่ในไดอารีคือคำว่าอะไร?",
+        thai: `คุณไขรหัสที่ซ่อนอยู่ในไดอารีได้: ${(TIER_EP2_CODE[currentTier] || "FIRE").split("").join(" — ")} คำนี้ฝังอยู่ในใจคุณตอนที่ปิดสมุดเก่าเล่มนั้น`
+      }
+    ],
+    checkpoint: () => ({
+      q: "What word did you uncover from the hidden code?",
+      choices: [TIER_EP2_CODE[currentTier] || "FIRE", "WATER", "NIGHT", "DIARY"],
+      correct: 0,
+      hint: "ย้อนไปดูตัวอักษรที่แรเงาไว้ในภารกิจที่แล้ว"
+    })
+  },
+  3: {
+    reward: "🧰 Found: old scout camp equipment",
+    passages: [
+      {
+        en: "The last blank clicks into place. CLUNK — the lock gives way, and the back door of Building 1 swings open. Through the gap, you see Mr. Wichai disappear down the hallway, an old folder under his arm.",
+        vocab: [{ word: "swings open", th: "เปิดออก" }],
+        hint: "ประตูที่ล็อกอยู่เปิดออกได้อย่างไร?",
+        thai: "ช่องว่างสุดท้ายถูกเติมจนครบ คลิก! กลอนประตูหลุดออก ประตูหลังตึก 1 เปิดออก ผ่านช่องประตู คุณเห็นครูวิชัยเดินลับหายไปในทางเดิน พร้อมแฟ้มเอกสารเก่าใต้แขน"
+      }
+    ],
+    checkpoint: {
+      q: "In the logbook, what happened right after the lights went out?",
+      choices: [
+        "Group 7 went to sleep",
+        "A big storm came and the whole school went dark",
+        "Kru W. unlocked the back door",
+        "The students had a campfire"
+      ],
+      correct: 1,
+      hint: "ดูข้อความช่วงเวลา 11:30 PM ในสมุดบันทึก"
+    }
+  },
+  4: {
+    reward: "📜 Found: two witness statements",
+    passages: [
+      {
+        en: "You finish reading both statements. Mr. Wichai's words paint Tawan as a troublemaker who ran. Chom's words tell a very different story — of a boy who saved him.",
+        vocab: [{ word: "troublemaker", th: "เด็กสร้างปัญหา" }],
+        hint: "คำให้การสองฉบับเล่าเรื่องตะวันต่างกันอย่างไร?",
+        thai: "คุณอ่านคำให้การทั้งสองฉบับจบ คำพูดของครูวิชัยวาดภาพให้ตะวันดูเหมือนเด็กสร้างปัญหาที่หนีไป ส่วนคำพูดของชมกลับเล่าเรื่องราวที่ต่างออกไปมาก — เรื่องของเด็กที่ช่วยชีวิตเขาไว้"
+      }
+    ],
+    checkpoint: {
+      q: "According to Chom's own statement, what did Tawan actually do for him that night?",
+      choices: [
+        "He left Chom alone in the fire",
+        "He helped Chom and rang the bell to call for help",
+        "He locked Chom in the old room",
+        "He told a teacher on Chom"
+      ],
+      correct: 1,
+      hint: "ดูคำให้การของชมเรื่องเชือกและเสียงระฆัง"
+    }
+  },
+  5: {
+    reward: "✉️ Found: Tawan's letter and Mr. Wichai's second statement",
+    passages: [
+      {
+        en: "Between the letter and the second statement, the picture is clearer now — Tawan was not the troublemaker everyone remembers. But the shadow at the top of the tower isn't finished yet.",
+        vocab: [{ word: "the picture is clearer", th: "ภาพรวมชัดเจนขึ้น" }],
+        hint: "หลักฐานสองชิ้นนี้ทำให้คุณเข้าใจตะวันมากขึ้นอย่างไร?",
+        thai: "เมื่อเทียบจดหมายกับคำให้การฉบับที่สอง ภาพรวมก็ชัดเจนขึ้น ตะวันไม่ใช่เด็กสร้างปัญหาอย่างที่ทุกคนจำได้ แต่เงาที่ยอดหอระฆังยังไม่จบภารกิจของมัน"
+      }
+    ],
+    checkpoint: {
+      q: "Based on Mr. Wichai's second statement, which two students were missing when the teachers checked again?",
+      choices: [
+        "Mook and Tae",
+        "Tawan and Chom",
+        "Tawan and Mr. Wichai",
+        "Chom and Tae"
+      ],
+      correct: 1,
+      hint: "ดูประโยค \"Two boys from Group 7 were not there\""
+    }
+  }
+};
+
 const TIER_INFO = {
   A1: { name: "Cub Scout", desc: "30–60 คำ • มีรูปช่วยอ่าน" },
   A2: { name: "Trail Scout", desc: "80–120 คำ" },
@@ -891,8 +1592,14 @@ let lastSavedEntry = null;
 let readingSupportUsed = {}; // passageKey -> { vocab:bool, hint:bool } — gates Thai Support
 let checkpointPassed = {};   // screenId -> bool
 let lastEndingKey = null;    // "best" | "mid" | "low" — set by renderEndingScreen()
-let currentEpisode = 1;      // 1 or 2 — picks which content screen-rollcall/screen-unlock show
-let episode1Score = 0;       // missionScore captured right before EP1's screen-unlock (A1 tier only)
+let currentEpisode = 1;      // 1-5 — picks which content screen-rollcall/screen-unlock show
+// Set by loadProgressFromSupabase() just before it calls goTo("screen-rollcall")
+// when resuming partway through an unfinished episode. startMission() consumes
+// (and clears) this once, instead of always starting the mission at stage 0.
+let pendingResume = null;    // { stageIndex, missionScore } | null
+// missionScore captured right before each finished episode's screen-unlock,
+// keyed by episode number — used to average the run's total gold coins.
+let episodeScores = {};
 let currentMission = null;         // the mission object currently being played
 let missionCompleteScreen = "screen-unlock"; // where nextStageOrUnlock() sends the player when done
 
@@ -903,19 +1610,19 @@ function resolveField(value){
   return typeof value === "function" ? value() : value;
 }
 
-// ================= RESEARCH DATA COLLECTION (opt-in) =================
-// Everything in this block only runs if the player ticked "agree" on the
-// consent screen (screen-consent). Declining still lets them play the full
-// game normally — researchConsent.given just stays false and nothing here
-// is ever sent anywhere.
+// ================= PLAYER PROFILE + RESEARCH DATA COLLECTION =================
+// screen-consent (now just a quick "before you start" screen, not a legal
+// consent form) collects a nickname and grade-level band so gameplay stats
+// can still be grouped per student/class. There is no opt-in/opt-out step
+// anymore — every player who starts the game gets their data recorded the
+// same way, just like score tracking in any other classroom tool.
 //
 // SETUP FOR THE TEACHER: paste your Google Apps Script Web App URL below.
 // See RESEARCH_SETUP.md for the step-by-step Google Sheet setup.
 const RESEARCH_WEBHOOK_URL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
 
-let researchConsent = {
-  given: false,
-  nickname: "", room: "", age: null, isMinor: false, parentName: ""
+let playerProfile = {
+  nickname: "", gradeLevel: ""
 };
 
 let researchStats = {
@@ -947,40 +1654,17 @@ function researchTrackScreenEnter(screenId){
   if(researchStats.sessionStartMs === null) researchStats.sessionStartMs = now;
 }
 
-function updateConsentMinorUI(){
-  const ageVal = parseInt(document.getElementById("consent-age").value, 10);
-  const row = document.getElementById("consent-minor-row");
-  if(!row) return;
-  row.style.display = (!isNaN(ageVal) && ageVal < 18) ? "block" : "none";
-}
-
-function submitConsent(agreed){
+function submitProfile(){
   const nickname = document.getElementById("consent-nickname").value.trim();
-  const room = document.getElementById("consent-room").value.trim();
-  const ageRaw = document.getElementById("consent-age").value;
-  const age = ageRaw ? parseInt(ageRaw, 10) : null;
+  const gradeLevel = document.getElementById("consent-grade-level").value;
   const errEl = document.getElementById("consent-error");
   errEl.textContent = "";
-  const isMinor = age !== null && age < 18;
 
-  if(agreed){
-    if(!nickname || !room || age === null){
-      errEl.textContent = "กรุณากรอกชื่อเล่น/รหัส, ห้อง, และอายุให้ครบก่อนนะคะ / Please fill in all fields.";
-      return;
-    }
-    if(!document.getElementById("consent-self-ok").checked){
-      errEl.textContent = "กรุณาติ๊กยินยอมเข้าร่วมงานวิจัยก่อนค่ะ / Please check the consent box.";
-      return;
-    }
-    const parentName = document.getElementById("consent-parent-name").value.trim();
-    if(isMinor && (!document.getElementById("consent-parent-ok").checked || !parentName)){
-      errEl.textContent = "เนื่องจากอายุต่ำกว่า 18 ปี กรุณาให้ผู้ปกครองติ๊กยินยอมและกรอกชื่อด้วยค่ะ / As you are under 18, a parent/guardian must also check the box and give their name.";
-      return;
-    }
-    researchConsent = { given: true, nickname, room, age, isMinor, parentName: isMinor ? parentName : "" };
-  } else {
-    researchConsent = { given: false, nickname, room, age, isMinor, parentName: "" };
+  if(!nickname || !gradeLevel){
+    errEl.textContent = "กรุณากรอกชื่อเล่น/รหัส และเลือกช่วงชั้นให้ครบก่อนนะคะ / Please fill in your nickname and school level.";
+    return;
   }
+  playerProfile = { nickname, gradeLevel };
   goTo("screen-intro-video");
 }
 
@@ -988,11 +1672,8 @@ function researchBuildPayload(){
   researchTrackScreenEnter(_researchCurrentScreen); // flush time on the current (ending) screen
   return {
     submittedAt: new Date().toISOString(),
-    nickname: researchConsent.nickname,
-    room: researchConsent.room,
-    age: researchConsent.age,
-    isMinor: researchConsent.isMinor,
-    parentName: researchConsent.parentName,
+    nickname: playerProfile.nickname,
+    gradeLevel: playerProfile.gradeLevel,
     avatar: selectedAvatar,
     cefrTier: currentTier,
     missionScore: Math.round(missionScore),
@@ -1013,7 +1694,7 @@ function researchBuildPayload(){
 }
 
 function sendResearchDataIfConsented(){
-  if(!researchConsent.given || researchStats.sentAlready) return;
+  if(researchStats.sentAlready) return;
   if(!RESEARCH_WEBHOOK_URL || RESEARCH_WEBHOOK_URL.indexOf("PASTE_YOUR") === 0){
     console.warn("Research webhook URL not configured — skipping data submission. See RESEARCH_SETUP.md.");
     return;
@@ -1032,9 +1713,30 @@ function sendResearchDataIfConsented(){
 // Background music plays only during the intro narration (campfire scene) —
 // it stops once the player moves on to the reading mission. The cinematic
 // intro video carries its own embedded audio track, so it is excluded too.
-const MUSIC_SCREENS = ["screen-campfire", "screen-library"];
+const MUSIC_SCREENS = ["screen-campfire", "screen-library", "screen-ep3-intro", "screen-ep4-intro", "screen-ep5-intro"];
 
-function goTo(screenId){
+// "Back" is available on every screen from right after the game's intro
+// cinematic onward (screen-leaderboard has its own dedicated back button —
+// see item 3 — so it's left out here).
+const BACK_ENABLED_SCREENS = ["screen-avatar", "screen-placement", "screen-choose-level", "screen-campfire",
+  "screen-rollcall", "screen-unlock", "screen-library", "screen-ep2-outro",
+  "screen-ep3-intro", "screen-ep4-intro", "screen-ep4-outro", "screen-ep5-intro", "screen-ep5-outro",
+  "screen-ending"];
+// Same "in-game" screens as BACK_ENABLED_SCREENS, plus the leaderboard and
+// boss-select/victory/defeat screens (but not screen-pet-gacha itself, and
+// not screen-boss-fight — distracting to offer mid-battle).
+const PET_SHOP_BUTTON_SCREENS = BACK_ENABLED_SCREENS.concat(
+  ["screen-leaderboard", "screen-boss-select", "screen-boss-victory", "screen-boss-defeat"]
+);
+let screenHistory = [];
+// Every episode-intro and episode-outro screen id, in one place, so goTo()'s
+// dispatch below doesn't need one "if" per episode.
+const EPISODE_INTRO_SCREEN_IDS = Object.values(EPISODE_INTRO_SCREEN);
+const EPISODE_OUTRO_SCREEN_IDS = Object.values(EPISODE_OUTRO_SCREEN);
+
+function goTo(screenId, opts){
+  const isBack = !!(opts && opts.isBack);
+  closeImageLightbox(); // never leave the image lightbox covering the next screen
   stopVoice();
   researchTrackScreenEnter(screenId);
   const introVideo = document.getElementById("intro-video");
@@ -1042,33 +1744,116 @@ function goTo(screenId){
     introVideo.pause();
   }
 
+  const currentActive = document.querySelector(".screen.active");
+  if(!isBack && currentActive && currentActive.id !== screenId){
+    screenHistory.push(currentActive.id);
+  }
+  reviewingStageIndex = null; // leaving/entering any screen exits stage-review mode
+
   document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
   document.getElementById(screenId).classList.add("active");
   window.scrollTo({top:0, behavior:"smooth"});
+
+  const backBtn = document.getElementById("global-back-btn");
+  if(backBtn) backBtn.style.display = BACK_ENABLED_SCREENS.includes(screenId) ? "inline-flex" : "none";
+  const petShopBtn = document.getElementById("pet-shop-float-btn");
+  if(petShopBtn) petShopBtn.style.display = PET_SHOP_BUTTON_SCREENS.includes(screenId) ? "inline-flex" : "none";
 
   if(screenId === "screen-intro-video") playIntroVideo();
   if(screenId === "screen-avatar") renderAvatarScreen();
   if(screenId === "screen-campfire"){ currentEpisode = 1; renderStoryScreen(screenId); }
   if(screenId === "screen-rollcall"){
     renderStoryScreen(screenId);
-    if(currentEpisode === 2) startMission(EP2_A1_MISSION, "screen-unlock");
-    else startMission(MISSIONS[currentTier], "screen-unlock");
+    startMission(missionForEpisode(currentEpisode, currentTier), "screen-unlock");
   }
   if(screenId === "screen-unlock"){
     const rewardEl = document.getElementById("unlock-reward-item");
     if(rewardEl){
-      rewardEl.textContent = currentEpisode === 2 ? "🔑 Code cracked: F-I-R-E" : "📓 Received: Mission Notebook";
+      const content = EPISODE_UNLOCK_CONTENT[currentEpisode] || EPISODE_UNLOCK_CONTENT[1];
+      rewardEl.textContent = resolveField(content.reward);
+    }
+    // EP1 gets the Uncle Chom video (notebook hand-off + his line); every
+    // other episode's reveal keeps the plain glow background.
+    const chomVideo = document.getElementById("unlock-chom-video");
+    const glowEl = document.querySelector("#screen-unlock .unlock-glow");
+    if(chomVideo){
+      if(currentEpisode === 1){
+        chomVideo.style.display = "block";
+        if(glowEl) glowEl.style.display = "none";
+        chomVideo.currentTime = 0;
+      } else {
+        chomVideo.pause();
+        chomVideo.style.display = "none";
+        if(glowEl) glowEl.style.display = "";
+      }
     }
     renderStoryScreen(screenId);
   }
-  if(screenId === "screen-library"){ currentEpisode = 2; renderStoryScreen(screenId); }
-  if(screenId === "screen-ep2-outro") renderStoryScreen(screenId);
+  if(EPISODE_INTRO_SCREEN_IDS.includes(screenId)){
+    const ep = Object.keys(EPISODE_INTRO_SCREEN).find(k => EPISODE_INTRO_SCREEN[k] === screenId);
+    currentEpisode = parseInt(ep, 10);
+    renderStoryScreen(screenId);
+  }
+  if(EPISODE_OUTRO_SCREEN_IDS.includes(screenId)) renderStoryScreen(screenId);
   if(screenId === "screen-placement") startPlacementTest();
+  if(screenId === "screen-choose-level") renderChooseLevelScreen();
   if(screenId === "screen-ending"){ renderEndingScreen(); sendResearchDataIfConsented(); saveProgressToSupabase(); }
+  if(screenId === "screen-levelup") startLevelUpSequence();
   if(screenId === "screen-leaderboard") renderLeaderboardScreen();
+  if(screenId === "screen-boss-select"){ renderBossSelectScreen(); renderBossPetSelectGrid(); }
+  if(screenId === "screen-pet-gacha") renderPetGachaScreen();
+  if(screenId === "screen-boss-fight") startBossFight();
+  if(screenId === "screen-boss-victory") launchFireworks();
 
   if(MUSIC_SCREENS.includes(screenId)) startBgMusic();
   else stopBgMusic();
+}
+
+// "Back" means different things depending on where the player is:
+// - Reviewing a past mission stage already → step back to the live stage
+//   (or, if review was opened from screen-unlock/library/etc., back to there).
+// - Partway through (or just past) a mission with completed stages behind
+//   them → open a read-only review of the most recent one (no re-editing —
+//   it was already submitted 100% correct, since that's the only way to
+//   have advanced). This applies even once the player has moved on to
+//   screen-unlock/library/ep2-outro/ending, so "Back" there can't
+//   accidentally re-run startMission() and wipe mission progress.
+// - Otherwise → return to whichever top-level screen they came from.
+let reviewReturnScreen = null;
+
+function exitStageReview(){
+  closeImageLightbox();
+  reviewingStageIndex = null;
+  if(reviewReturnScreen){
+    const target = reviewReturnScreen;
+    reviewReturnScreen = null;
+    goTo(target, { isBack: true });
+  } else {
+    renderStage();
+  }
+}
+
+function goBack(){
+  closeImageLightbox();
+  if(reviewingStageIndex !== null){
+    exitStageReview();
+    return;
+  }
+  const onRollcall = document.getElementById("screen-rollcall").classList.contains("active");
+  if(onRollcall && stageIndex > 0){
+    reviewStage(stageIndex - 1);
+    return;
+  }
+  if(!onRollcall && currentMission && stageIndex > 0){
+    reviewReturnScreen = document.querySelector(".screen.active").id;
+    document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+    document.getElementById("screen-rollcall").classList.add("active");
+    window.scrollTo({top:0, behavior:"smooth"});
+    reviewStage(stageIndex - 1);
+    return;
+  }
+  const prev = screenHistory.pop();
+  if(prev) goTo(prev, { isBack: true });
 }
 
 // ================= INTRO CINEMATIC =================
@@ -1130,6 +1915,7 @@ function renderPassagesInto(containerId, screenId, passages){
     const block = document.createElement("div");
     block.className = "passage-block";
     block.innerHTML = `
+      ${p.image ? `<img class="passage-image" src="${escapeHtml(p.image)}" alt="">` : ""}
       <p class="${textClass}">${escapeHtml(p.en)}</p>
       <div class="reading-support-buttons">
         ${hasVocab ? `<button class="btn-support btn-vocab" id="vocabbtn-${key}">📖 Vocabulary</button>` : ""}
@@ -1291,13 +2077,16 @@ function stopBgMusic(){
 // of the browser's built-in Web Speech voice. Everything else falls back to Web Speech.
 const SCENE_NARRATION = {
   "screen-campfire": "audio/ep1-narration.mp3",
-  "screen-library": "audio/ep2-narration.mp3"
+  "screen-library": "audio/ep2-narration.mp3",
+  "screen-ep3-intro": "audio/ep3-narration.mp3",
+  "screen-ep4-intro": "audio/ep4-narration.mp3",
+  "screen-ep4-outro": "audio/ep4-outro-narration.mp3",
+  "screen-ep5-intro": "audio/ep5-narration.mp3"
 };
 
 let voiceQueue = [];
 let voicePlaying = false;
 let voiceButtonEl = null;
-let originalWordHTML = new Map();
 
 function stopVoice(){
   if("speechSynthesis" in window) window.speechSynthesis.cancel();
@@ -1307,30 +2096,15 @@ function stopVoice(){
     narrationAudio.currentTime = 0;
     narrationAudio.onended = null;
   }
+  const chomVideo = document.getElementById("unlock-chom-video");
+  if(chomVideo){
+    chomVideo.pause();
+    chomVideo.onended = null;
+  }
   voiceQueue = [];
   voicePlaying = false;
   if(voiceButtonEl) voiceButtonEl.classList.remove("playing");
   voiceButtonEl = null;
-}
-
-function wrapWords(el){
-  if(!originalWordHTML.has(el)) originalWordHTML.set(el, el.textContent);
-  const text = originalWordHTML.get(el);
-  const parts = text.split(/(\s+)/); // keep whitespace as separators
-  el.innerHTML = "";
-  let offset = 0;
-  parts.forEach(part => {
-    if(part.trim() === ""){
-      el.appendChild(document.createTextNode(part));
-    } else {
-      const span = document.createElement("span");
-      span.className = "word";
-      span.textContent = part;
-      span.dataset.start = offset;
-      el.appendChild(span);
-    }
-    offset += part.length;
-  });
 }
 
 function playSceneVoice(screenId){
@@ -1343,6 +2117,30 @@ function playSceneVoice(screenId){
   voiceButtonEl = btn;
   if(btn) btn.classList.add("playing");
 
+  // EP1's screen-unlock has its own recorded video (Uncle Chom handing over
+  // the notebook, speaking the line out loud) — play that instead of
+  // reading the passage text aloud.
+  if(screenId === "screen-unlock" && currentEpisode === 1){
+    const chomVideo = document.getElementById("unlock-chom-video");
+    if(chomVideo){
+      voicePlaying = true;
+      chomVideo.currentTime = 0;
+      chomVideo.onended = () => {
+        voicePlaying = false;
+        if(btn) btn.classList.remove("playing");
+      };
+      chomVideo.play().catch(() => {
+        voicePlaying = false;
+        if(btn) btn.classList.remove("playing");
+        alert("เล่นคลิปไม่ได้ ลองกดปุ่มอีกครั้ง");
+      });
+      return;
+    }
+  }
+
+  const screen = document.getElementById(screenId);
+  const paragraphs = Array.from(screen.querySelectorAll(".story-en, .story-quote"));
+
   const recordedFile = SCENE_NARRATION[screenId];
   if(recordedFile){
     playRecordedNarration(recordedFile, btn);
@@ -1354,21 +2152,21 @@ function playSceneVoice(screenId){
     return;
   }
 
-  const screen = document.getElementById(screenId);
-  const paragraphs = Array.from(screen.querySelectorAll(".story-en, .story-quote"));
-  paragraphs.forEach(p => wrapWords(p));
   voiceQueue = paragraphs.slice();
   voicePlaying = true;
   speakNextParagraph();
 }
 
-// Play a real recorded narration file (e.g. ElevenLabs export) instead of Web Speech.
+// Play a real recorded narration file (e.g. ElevenLabs export) instead of Web
+// Speech. The script text is shown normally alongside the audio — no
+// word-by-word highlighting.
 function playRecordedNarration(fileSrc, btn){
   const audio = document.getElementById("narration-audio");
   if(!audio) return;
   audio.src = fileSrc;
   audio.currentTime = 0;
   voicePlaying = true;
+
   audio.onended = () => {
     voicePlaying = false;
     if(btn) btn.classList.remove("playing");
@@ -1387,39 +2185,42 @@ function speakNextParagraph(){
     return;
   }
   const el = voiceQueue.shift();
-  const text = originalWordHTML.get(el) || el.textContent;
-  const wordSpans = el.querySelectorAll(".word");
+  const text = el.textContent;
 
   const utter = new SpeechSynthesisUtterance(text);
   utter.lang = "en-US";
   utter.rate = 0.95;
 
-  utter.onboundary = (event) => {
-    if(event.name !== "word") return;
-    wordSpans.forEach(s => s.classList.remove("speaking"));
-    // pick the last word span whose start offset is <= the boundary's charIndex
-    let target = null;
-    for(const span of wordSpans){
-      if(Number(span.dataset.start) <= event.charIndex) target = span;
-      else break;
-    }
-    if(target) target.classList.add("speaking");
-  };
-
   utter.onend = () => {
-    wordSpans.forEach(s => s.classList.remove("speaking"));
     speakNextParagraph();
   };
 
   window.speechSynthesis.speak(utter);
 }
 
-// Teacher QA shortcut: skip the placement test and jump straight into the
-// campfire story (EP1 intro), skipping only the CEFR placement questions.
-// Defaults to the A1 tier, which has the fullest demo content.
-function skipPlacementToFirstExercise(){
-  currentTier = "A1";
+// Teacher QA shortcut: skip the placement test and let the teacher pick
+// exactly which CEFR level to jump into (screen-choose-level), instead of
+// always defaulting to A1.
+function renderChooseLevelScreen(){
+  const grid = document.getElementById("choose-level-grid");
+  if(!grid) return;
+  grid.innerHTML = TIER_ORDER.map(tier => {
+    const info = TIER_INFO[tier];
+    return `
+      <button class="tier-card" onclick="chooseLevelManually('${tier}')">
+        <span class="tier-level">${tier}</span>
+        <span class="tier-name">${escapeHtml(info.name)}</span>
+        <span class="tier-desc">${escapeHtml(info.desc)}</span>
+      </button>
+    `;
+  }).join("");
+}
+
+function chooseLevelManually(tier){
+  if(!TIER_INFO[tier]) return;
+  currentTier = tier;
   currentEpisode = 1;
+  episodeScores = {};
   goTo("screen-campfire");
 }
 
@@ -1431,19 +2232,598 @@ function restartGame(){
   hintUsedMap = {};
   readingSupportUsed = {}; checkpointPassed = {};
   scoreSaved = false; lastSavedEntry = null;
-  currentEpisode = 1; episode1Score = 0;
+  currentEpisode = 1; episodeScores = {};
   goTo("screen-title");
 }
 
 // Jumps straight into the next CEFR tier's missions, skipping the placement
 // test — used by the "LEVEL UP" button on the ending screen.
+// Mr. Wichai's congratulations, keyed by the tier the player just finished.
+const LEVEL_UP_MENTOR_QUOTES = {
+  A1: {
+    en: "\"You read every word on that board like you've been a scout for years. I think you're ready for something harder.\"",
+    th: "\"เธออ่านทุกคำบนป้ายนั้นได้เหมือนเป็นลูกเสือมานานแล้ว ครูว่าเธอพร้อมสำหรับอะไรที่ยากขึ้นแล้วล่ะ\""
+  },
+  A2: {
+    en: "\"Not many students notice when a story doesn't quite add up. You did. Keep that up.\"",
+    th: "\"นักเรียนไม่กี่คนที่สังเกตได้ว่าเรื่องราวมันไม่ตรงกัน แต่เธอทำได้ รักษามาตรฐานนี้ไว้นะ\""
+  },
+  B1: {
+    en: "\"You're reading between the lines now, not just the lines themselves. That's the hardest part — and you've got it.\"",
+    th: "\"ตอนนี้เธออ่านสิ่งที่ซ่อนอยู่ระหว่างบรรทัดได้แล้ว ไม่ใช่แค่ตัวอักษร นั่นคือส่วนที่ยากที่สุด และเธอก็ทำได้แล้ว\""
+  }
+};
+
+// ================= BOSS BATTLE (before leveling up to the next tier) =================
+// One "magic item" per episode played so far in this tier, each tied to that
+// episode's story beat. The player picks 3 of the 5 to carry into the fight;
+// each can be used once per attempt.
+const BOSS_ITEMS = [
+  { id: "ep1", icon: "📓", name: "สมุดบันทึกภารกิจ", nameEn: "Mission Notebook", effect: "reveal",
+    desc: "เฉลยคำตอบที่ถูกต้องให้ทันที (ไม่เสียหัวใจ) / Reveals the correct answer for free." },
+  { id: "ep2", icon: "🔑", name: "รหัสลับที่ไขได้", nameEn: "Cracked Code", effect: "eliminate",
+    desc: "ตัดตัวเลือกที่ผิดออก 1 ข้อ / Removes one wrong choice." },
+  { id: "ep3", icon: "🧭", name: "เข็มทิศ & นกหวีด", nameEn: "Compass & Whistle", effect: "time",
+    desc: "เพิ่มเวลาให้อีก 15 วินาที / Adds 15 seconds to the clock." },
+  { id: "ep4", icon: "📜", name: "คำให้การพยาน", nameEn: "Witness Statement", effect: "hint",
+    desc: "ขอคำใบ้ของข้อนี้ได้ฟรีทันที / Reveals this question's hint for free." },
+  { id: "ep5", icon: "✉️", name: "จดหมายของตะวัน", nameEn: "Tawan's Letter", effect: "shield",
+    desc: "ตอบผิดครั้งถัดไปจะไม่เสียหัวใจ / Your next wrong answer this fight won't cost a heart." }
+];
+const BOSS_QUESTION_COUNT = 8;
+const BOSS_START_HEARTS = 3;
+const BOSS_QUESTION_SECONDS = 20;
+
+// ================= MOON SHARDS + PET GACHA =================
+// A second, permanent currency — separate from totalGoldCoins (which is only
+// an average score used for the 3 story endings / level-up threshold / boss
+// unlock, and is recalculated every time, never "spent"). Moon Shards are
+// earned once per finished episode based on that episode's score, they never
+// get reset by restartGame(), and they persist to Supabase so a player keeps
+// their collection across devices/sessions. Spending them on the gacha never
+// touches totalGoldCoins or the story endings.
+const PET_GACHA_COST = 20;
+// 0–10 shards per finished episode, scaled to missionScore (0-100); a
+// minimum of 1 keeps even a rough run worth something.
+function moonShardsEarnedFor(score){ return Math.max(1, Math.round((score || 0) / 10)); }
+
+// 8 pets across 3 rarities. Every skill here is a mechanic NOT used by any
+// of the 5 BOSS_ITEMS above (which only ever reveal/eliminate/add time/hint/
+// shield-one-hit) — pets add scouting, skip, economy, streak-protection,
+// an extra starting heart, a full-fight reveal, and a one-time revive.
+// "Haunted Pets" roster — reskinned per Panida's reference (Moon Moth,
+// One-Eyed Spider, Demon Goat, Midnight Raven, Cerberus Pup are hers; Kuman
+// Thong, Phi Pop Shade, and Krasue Flame are 3 more in the same spirit-camp
+// flavor added to round the roster out to 8 across the same 3 rarities).
+// Active pets show a button the player clicks to use their skill; passive
+// pets apply automatically (and say so in the UI) — no click needed.
+const PETS = [
+  { id: "raven", icon: "🐦‍⬛", rarity: "common", nameTh: "อีกาดำเที่ยงคืน", nameEn: "Midnight Raven",
+    skillNameTh: "จดจำเบาะแส", skillNameEn: "Remember the Clues", effect: "recall-source", active: false,
+    descTh: "ก่อนเริ่มสู้ จะช่วยทบทวนว่าคำถามรอบนี้มาจาก Episode ไหนบ้าง ช่วยให้นึกเนื้อเรื่องออกง่ายขึ้น" },
+  { id: "kuman", icon: "🪆", rarity: "common", nameTh: "กุมารทอง", nameEn: "Kuman Thong",
+    skillNameTh: "โชคลาภ", skillNameEn: "Fortune's Blessing", effect: "bonus-shards", active: false,
+    descTh: "ไม่ว่าผลการสู้จะเป็นอย่างไร จะได้เศษแสงจันทร์พิเศษเพิ่มอีก 2 หลังจบการสู้" },
+  { id: "moth", icon: "🦋", rarity: "common", nameTh: "ผีเสื้อกลางคืนปีกเรืองแสง", nameEn: "Moon Moth",
+    skillNameTh: "ส่องแสงเรืองรอง", skillNameEn: "Illuminate Hidden Clues", effect: "partial-hint", active: false,
+    descTh: "ทุกข้อในการสู้ จะเรืองแสงเผยคำใบ้บางส่วนให้อัตโนมัติ (ไม่เต็มเหมือนของวิเศษ แต่ช่วยนำทางได้)" },
+  { id: "spider", icon: "🕷️", rarity: "rare", nameTh: "แมงมุมตาเดียว", nameEn: "One-Eyed Spider",
+    skillNameTh: "จับผิดจุดต่าง", skillNameEn: "Spot the Difference", effect: "eliminate-two", active: true,
+    descTh: "กดใช้เพื่อตัดตัวเลือกที่ผิดออกทันที 2 ข้อ (เก่งกว่าของวิเศษที่ตัดได้แค่ 1 ข้อ) ใช้ได้ครั้งเดียวต่อการสู้" },
+  { id: "goat", icon: "🐐", rarity: "rare", nameTh: "แพะปีศาจเขาแดง", nameEn: "Demon Goat",
+    skillNameTh: "ฝ่าฟันอุปสรรค", skillNameEn: "Break Through", effect: "retry", active: true,
+    descTh: "กดใช้เพื่อเตรียมไว้ล่วงหน้า — ถ้าตอบข้อถัดไปผิด จะไม่เสียหัวใจ และได้ลองตอบข้อเดิมใหม่อีกครั้ง" },
+  { id: "pop", icon: "👻", rarity: "rare", nameTh: "เงาผีปอบ", nameEn: "Phi Pop Shade",
+    skillNameTh: "เงาปอบปกป้อง", skillNameEn: "Shade's Ward", effect: "streak-shield", active: false,
+    descTh: "ตอบถูกติดกัน 2 ข้อเมื่อไหร่ ครั้งถัดไปที่ตอบผิดจะไม่เสียหัวใจ (เกิดซ้ำได้ตลอดการสู้)" },
+  { id: "cerberus", icon: "🐕‍🦺", rarity: "legendary", nameTh: "ลูกสุนัขสามหัวจากโลกใต้พิภพ", nameEn: "Cerberus Pup",
+    skillNameTh: "ปัญญาสามเศียร", skillNameEn: "Three-Headed Wisdom", effect: "extra-heart2", active: false,
+    descTh: "สามหัว สามโอกาส — เริ่มการสู้ด้วยหัวใจ 5 ดวงแทนที่จะเป็น 3 ดวง" },
+  { id: "krasue", icon: "🔥", rarity: "legendary", nameTh: "ดวงไฟผีกระสือ", nameEn: "Krasue Flame",
+    skillNameTh: "ฟื้นจากเงามืด", skillNameEn: "Revive from the Dark", effect: "revive", active: false,
+    descTh: "ถ้าหัวใจหมดระหว่างสู้ จะไม่แพ้ทันที — ฟื้นกลับมาด้วยหัวใจ 1 ดวง (ใช้ได้ครั้งเดียวต่อการสู้)" }
+];
+const GACHA_RATES = { common: 0.60, rare: 0.30, legendary: 0.10 };
+
+// ---- persistent state (also saved to/loaded from Supabase — see
+// saveProgressToSupabase / loadProgressFromSupabase) ----
+let moonShards = 0;
+let petsOwned = {};     // pet id -> count owned (duplicates refund shards instead of stacking)
+let equippedPet = null; // pet id brought into the current/next boss fight, or null
+
+// ---- per-boss-fight-only state ----
+let petSkillUsed = false;
+let petReviveUsed = false;
+let petStreakCorrect = 0;
+let petRetryArmed = false; // Demon Goat: armed via its button, consumed on the next wrong answer
+let petBonusShardsAwarded = false;
+// Where the player was before popping open the pet shop from the floating
+// button, so its BACK button returns them to the right place.
+let prePetShopScreenId = null;
+
+// Raccoon's "Lucky Stash" pays out once per fight, win or lose.
+function awardPetBonusShardsIfAny(){
+  if(petBonusShardsAwarded) return;
+  const pet = equippedPet ? PETS.find(p => p.id === equippedPet) : null;
+  if(pet && pet.effect === "bonus-shards"){
+    moonShards += 2;
+    petBonusShardsAwarded = true;
+    saveProgressToSupabase();
+  }
+}
+
+function rollGachaRarity(){
+  const r = Math.random();
+  if(r < GACHA_RATES.legendary) return "legendary";
+  if(r < GACHA_RATES.legendary + GACHA_RATES.rare) return "rare";
+  return "common";
+}
+
+function pullPetGacha(){
+  if(moonShards < PET_GACHA_COST) return;
+  moonShards -= PET_GACHA_COST;
+  const rarity = rollGachaRarity();
+  const pool = PETS.filter(p => p.rarity === rarity);
+  const pet = pool[Math.floor(Math.random() * pool.length)];
+  const alreadyOwned = !!petsOwned[pet.id];
+  const refund = Math.round(PET_GACHA_COST / 2);
+  if(alreadyOwned){
+    petsOwned[pet.id]++;
+    moonShards += refund; // never "waste" a duplicate — it buys a partial re-roll instead
+  } else {
+    petsOwned[pet.id] = 1;
+    if(equippedPet === null) equippedPet = pet.id; // auto-equip the player's first pet
+  }
+  saveProgressToSupabase();
+  renderPetGachaScreen();
+
+  const reveal = document.getElementById("gacha-reveal");
+  if(reveal){
+    reveal.style.display = "flex";
+    reveal.className = `gacha-reveal rarity-${rarity}`;
+    reveal.innerHTML = `
+      <span class="gacha-reveal-icon">${pet.icon}</span>
+      <span class="gacha-reveal-rarity">${rarity === "legendary" ? "ในตำนาน" : rarity === "rare" ? "หายาก" : "ธรรมดา"}</span>
+      <span class="gacha-reveal-name">${escapeHtml(pet.nameTh)} / ${escapeHtml(pet.nameEn)}</span>
+      <span class="gacha-reveal-skill">✨ ${escapeHtml(pet.skillNameTh)}: ${escapeHtml(pet.descTh)}</span>
+      ${alreadyOwned ? `<span class="gacha-reveal-dup">ได้ตัวซ้ำ! คืนเศษแสงจันทร์ ${refund} 🌙</span>` : ""}
+    `;
+  }
+}
+
+function renderPetGachaScreen(){
+  const balEl = document.getElementById("shard-balance-val");
+  if(balEl) balEl.textContent = Math.max(0, Math.round(moonShards));
+  const pullBtn = document.getElementById("gacha-pull-btn");
+  const affordNote = document.getElementById("gacha-afford-note");
+  const canAfford = moonShards >= PET_GACHA_COST;
+  if(pullBtn) pullBtn.disabled = !canAfford;
+  if(affordNote) affordNote.style.display = canAfford ? "none" : "block";
+  const reveal = document.getElementById("gacha-reveal");
+  if(reveal) reveal.style.display = "none";
+
+  const grid = document.getElementById("pet-collection-grid");
+  if(grid){
+    grid.innerHTML = PETS.map(p => {
+      const count = petsOwned[p.id] || 0;
+      if(count === 0){
+        return `<div class="pet-card locked rarity-${p.rarity}">
+          <span class="pet-icon">❓</span><span class="pet-name">???</span>
+        </div>`;
+      }
+      return `<div class="pet-card rarity-${p.rarity}">
+        ${count > 1 ? `<span class="pet-count-badge">x${count}</span>` : ""}
+        <span class="pet-icon">${p.icon}</span>
+        <span class="pet-name">${escapeHtml(p.nameTh)}</span>
+        <span class="pet-skill-name">${escapeHtml(p.skillNameTh)}</span>
+      </div>`;
+    }).join("");
+  }
+}
+
+// Pet picker shown on screen-boss-select, alongside the 3 magic items —
+// at most one pet can be brought into the fight, and it's optional.
+function renderBossPetSelectGrid(){
+  const grid = document.getElementById("boss-pet-select-grid");
+  const note = document.getElementById("boss-no-pet-note");
+  if(!grid) return;
+  const owned = PETS.filter(p => petsOwned[p.id]);
+  if(note) note.style.display = owned.length === 0 ? "block" : "none";
+  if(equippedPet && !petsOwned[equippedPet]) equippedPet = null;
+  grid.innerHTML = owned.map(p => `
+    <button class="pet-card rarity-${p.rarity} ${equippedPet === p.id ? "selected" : ""}" onclick="selectBossPet('${p.id}')">
+      <span class="pet-icon">${p.icon}</span>
+      <span class="pet-name">${escapeHtml(p.nameTh)}</span>
+      <span class="pet-skill-name">${escapeHtml(p.skillNameTh)}</span>
+    </button>
+  `).join("") + (owned.length ? `
+    <button class="pet-card none-option ${equippedPet === null ? "selected" : ""}" onclick="selectBossPet(null)">
+      <span class="pet-icon">🚫</span><span class="pet-name">ไม่ใช้สัตว์เลี้ยง</span>
+    </button>` : "");
+}
+
+function selectBossPet(id){
+  equippedPet = id;
+  renderBossPetSelectGrid();
+}
+
+// Lets the player pop their pet collection open from anywhere (to show a
+// friend what they've got) without losing their place in the game.
+function openPetShopFromAnywhere(){
+  const current = document.querySelector(".screen.active");
+  prePetShopScreenId = current ? current.id : "screen-ending";
+  goTo("screen-pet-gacha");
+}
+function closePetShop(){
+  goTo(prePetShopScreenId || "screen-ending");
+}
+
+// Pulls every quiz question and match situation out of every episode this
+// tier has played (EP1-5), so the boss fight mixes content from the whole
+// tier instead of introducing brand-new material.
+function buildBossQuestionPool(tier){
+  const pool = [];
+  [1, 2, 3, 4, 5].forEach(ep => {
+    const mission = missionForEpisode(ep, tier);
+    if(!mission) return;
+    mission.stages.forEach(stage => {
+      if(stage.kind === "quiz"){
+        stage.questions.forEach(q => pool.push({ q: q.q, choices: q.choices.slice(), correct: q.correct, hint: q.hint, ep }));
+      } else if(stage.kind === "match" && stage.rules && stage.rules.length > 1){
+        stage.situations.forEach(s => {
+          const correctIdx = stage.rules.indexOf(s.correctRule);
+          if(correctIdx === -1) return;
+          pool.push({ q: s.text, choices: stage.rules.slice(), correct: correctIdx, hint: s.hint, ep });
+        });
+      }
+    });
+  });
+  return pool;
+}
+
+function shuffleArray(arr){ return arr.map(x => x).sort(() => Math.random() - 0.5); }
+
+let bossSelectedItems = [];
+let bossQuestions = [];
+let bossQuestionIndex = 0;
+let bossHearts = BOSS_START_HEARTS;
+let bossItemUsed = {};
+let bossShieldActive = false;
+let bossTimerHandle = null;
+let bossTimeLeft = 0;
+
+function renderBossSelectScreen(){
+  bossSelectedItems = [];
+  const grid = document.getElementById("boss-select-grid");
+  const confirmBtn = document.getElementById("boss-select-confirm-btn");
+  if(!grid) return;
+  grid.innerHTML = BOSS_ITEMS.map(item => `
+    <button class="tier-card" id="boss-item-${item.id}" onclick="toggleBossItem('${item.id}')">
+      <span class="tier-level">${item.icon}</span>
+      <span class="tier-name">${escapeHtml(item.name)}</span>
+      <span class="tier-desc">${escapeHtml(item.desc)}</span>
+    </button>
+  `).join("");
+  if(confirmBtn){ confirmBtn.disabled = true; confirmBtn.textContent = "เลือกของวิเศษ 3 ชิ้น (0/3) / Pick 3 items (0/3)"; }
+}
+
+function toggleBossItem(id){
+  const btn = document.getElementById(`boss-item-${id}`);
+  const confirmBtn = document.getElementById("boss-select-confirm-btn");
+  const idx = bossSelectedItems.indexOf(id);
+  if(idx > -1){
+    bossSelectedItems.splice(idx, 1);
+    if(btn) btn.classList.remove("selected");
+  } else {
+    if(bossSelectedItems.length >= 3) return;
+    bossSelectedItems.push(id);
+    if(btn) btn.classList.add("selected");
+  }
+  if(confirmBtn){
+    confirmBtn.disabled = bossSelectedItems.length !== 3;
+    confirmBtn.textContent = `เลือกของวิเศษ 3 ชิ้น (${bossSelectedItems.length}/3) / Pick 3 items (${bossSelectedItems.length}/3)`;
+  }
+}
+
+function confirmBossItems(){
+  if(bossSelectedItems.length !== 3) return;
+  goTo("screen-boss-fight");
+}
+
+function startBossFight(){
+  const pool = shuffleArray(buildBossQuestionPool(currentTier));
+  bossQuestions = pool.slice(0, Math.min(BOSS_QUESTION_COUNT, pool.length));
+  bossQuestionIndex = 0;
+  bossHearts = BOSS_START_HEARTS;
+  bossItemUsed = {};
+  bossShieldActive = false;
+
+  // Reset per-fight pet state.
+  petSkillUsed = false;
+  petReviveUsed = false;
+  petStreakCorrect = 0;
+  petRetryArmed = false;
+  petBonusShardsAwarded = false;
+  const pet = equippedPet ? PETS.find(p => p.id === equippedPet) : null;
+  if(pet && pet.effect === "extra-heart2") bossHearts = BOSS_START_HEARTS + 2;
+
+  renderBossHearts();
+  renderBossItemBar();
+  renderBossPetBar();
+
+  const infoEl = document.getElementById("boss-pet-info");
+  if(infoEl){
+    if(pet && pet.effect === "recall-source"){
+      const tally = {};
+      bossQuestions.forEach(q => { tally[q.ep] = (tally[q.ep] || 0) + 1; });
+      const summary = Object.keys(tally).sort().map(ep => `EP${ep}×${tally[ep]}`).join(" · ");
+      infoEl.style.display = "block";
+      infoEl.textContent = `${pet.icon} ${pet.skillNameTh}: คำถามรอบนี้มาจาก ${summary}`;
+    } else {
+      infoEl.style.display = "none";
+      infoEl.textContent = "";
+    }
+  }
+
+  renderBossQuestion();
+}
+
+function renderBossPetBar(){
+  const bar = document.getElementById("boss-pet-bar");
+  if(!bar) return;
+  const pet = equippedPet ? PETS.find(p => p.id === equippedPet) : null;
+  if(!pet || !pet.active){
+    // Passive pets have nothing to click mid-fight — they apply automatically.
+    bar.innerHTML = pet ? `<span class="pet-skill-name">${pet.icon} ${escapeHtml(pet.skillNameTh)} (ทำงานอัตโนมัติ)</span>` : "";
+    return;
+  }
+  const armed = pet.effect === "retry" && petRetryArmed;
+  const label = armed ? `${pet.icon} ${escapeHtml(pet.skillNameTh)} (พร้อมใช้)` : `${pet.icon} ${escapeHtml(pet.skillNameTh)}`;
+  bar.innerHTML = `<button class="btn-secondary small" id="pet-skill-btn" ${petSkillUsed ? "disabled" : ""} onclick="usePetSkill()">${label}</button>`;
+}
+
+function usePetSkill(){
+  if(petSkillUsed || !equippedPet) return;
+  const pet = PETS.find(p => p.id === equippedPet);
+  if(!pet || !pet.active) return;
+  const choicesEl = document.getElementById("boss-choices");
+  const feedbackEl = document.getElementById("boss-feedback");
+
+  if(pet.effect === "eliminate-two"){
+    const q = bossQuestions[bossQuestionIndex];
+    petSkillUsed = true;
+    renderBossPetBar();
+    const wrongBtns = choicesEl ? Array.from(choicesEl.querySelectorAll(".choice-btn")).filter(b => +b.dataset.idx !== q.correct && !b.disabled) : [];
+    shuffleArray(wrongBtns).slice(0, 2).forEach(b => { b.disabled = true; b.style.opacity = "0.35"; });
+    if(feedbackEl) feedbackEl.textContent = `${pet.icon} จับผิดจุดต่าง! ตัดตัวเลือกผิดออก 2 ข้อ / Spotted the difference — 2 wrong choices removed!`;
+  } else if(pet.effect === "retry"){
+    petSkillUsed = true;
+    petRetryArmed = true;
+    renderBossPetBar();
+    if(feedbackEl) feedbackEl.textContent = `${pet.icon} เตรียมพร้อมแล้ว — ถ้าตอบข้อถัดไปผิด จะไม่เสียหัวใจและได้ลองใหม่ / Armed — your next wrong answer costs nothing and you'll get a retry.`;
+  }
+}
+
+// Moon Moth: passively shows a truncated "teaser" hint for every question
+// (no click, no single-use limit) — deliberately weaker than the EP4 item's
+// on-demand full hint text.
+function applyPetPartialHintIfAny(q){
+  const pet = equippedPet ? PETS.find(p => p.id === equippedPet) : null;
+  if(!pet || pet.effect !== "partial-hint" || !q.hint) return;
+  const slot = document.getElementById("boss-hint-slot");
+  if(!slot) return;
+  const teaser = q.hint.length > 18 ? q.hint.slice(0, 18) + "…" : q.hint;
+  slot.innerHTML = `<p class="hint-text">${pet.icon} ${escapeHtml(teaser)}</p>`;
+}
+
+function renderBossHearts(){
+  const el = document.getElementById("boss-hearts");
+  if(!el) return;
+  el.textContent = "❤️".repeat(Math.max(bossHearts, 0)) + "🖤".repeat(Math.max(BOSS_START_HEARTS - bossHearts, 0));
+}
+
+function renderBossItemBar(){
+  const bar = document.getElementById("boss-item-bar");
+  if(!bar) return;
+  bar.innerHTML = bossSelectedItems.map(id => {
+    const item = BOSS_ITEMS.find(i => i.id === id);
+    const used = !!bossItemUsed[id];
+    return `<button class="btn-secondary small" id="boss-use-${id}" ${used ? "disabled" : ""} onclick="useBossItem('${id}')">${item.icon} ${escapeHtml(item.nameEn)}</button>`;
+  }).join("");
+}
+
+function clearBossTimer(){
+  if(bossTimerHandle){ clearInterval(bossTimerHandle); bossTimerHandle = null; }
+}
+
+function renderBossQuestion(){
+  clearBossTimer();
+  if(bossQuestionIndex >= bossQuestions.length){ awardPetBonusShardsIfAny(); goTo("screen-boss-victory"); return; }
+  const q = bossQuestions[bossQuestionIndex];
+  const body = document.getElementById("boss-body");
+  if(!body) return;
+  bossTimeLeft = BOSS_QUESTION_SECONDS;
+  body.innerHTML = `
+    <div class="quiz-progress">ข้อที่ ${bossQuestionIndex + 1} / ${bossQuestions.length}</div>
+    <p class="mission-question" id="boss-question-text">${escapeHtml(q.q)}</p>
+    <div class="hint-slot" id="boss-hint-slot"></div>
+    <div class="mission-choices" id="boss-choices"></div>
+    <p class="drag-instruction">⏱️ เวลาที่เหลือ / Time left: <span id="boss-timer">${bossTimeLeft}</span>s</p>
+    <div class="mission-feedback" id="boss-feedback"></div>
+  `;
+  renderBossItemBar();
+
+  let answered = false;
+  const choicesEl = document.getElementById("boss-choices");
+  q.choices.forEach((choiceText, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "choice-btn";
+    btn.textContent = choiceText;
+    btn.dataset.idx = idx;
+    btn.onclick = () => {
+      if(answered) return;
+      answered = true;
+      clearBossTimer();
+      resolveBossAnswer(idx === q.correct, btn, choicesEl);
+    };
+    choicesEl.appendChild(btn);
+  });
+  applyPetPartialHintIfAny(q);
+
+  bossTimerHandle = setInterval(() => {
+    bossTimeLeft--;
+    const timerEl = document.getElementById("boss-timer");
+    if(timerEl) timerEl.textContent = bossTimeLeft;
+    if(bossTimeLeft <= 0){
+      clearBossTimer();
+      if(!answered){
+        answered = true;
+        document.getElementById("boss-feedback").textContent = "⏰ หมดเวลา! / Time's up!";
+        resolveBossAnswer(false, null, choicesEl);
+      }
+    }
+  }, 1000);
+}
+
+function resolveBossAnswer(isCorrect, chosenBtn, choicesEl){
+  if(choicesEl) choicesEl.querySelectorAll(".choice-btn").forEach(b => b.disabled = true);
+  const pet = equippedPet ? PETS.find(p => p.id === equippedPet) : null;
+  if(isCorrect){
+    if(chosenBtn) chosenBtn.classList.add("correct");
+    document.getElementById("boss-feedback").textContent = "ถูกต้อง! / Correct!";
+    petStreakCorrect++;
+    // Phi Pop Shade: 2 correct answers in a row arms a one-hit shield for the
+    // next wrong answer — distinct from the EP5 item (that one is a single
+    // pre-armed use picked by the player; this re-arms itself on every streak).
+    if(pet && pet.effect === "streak-shield" && petStreakCorrect >= 2){
+      bossShieldActive = true;
+    }
+  } else {
+    if(chosenBtn) chosenBtn.classList.add("wrong");
+    petStreakCorrect = 0;
+    if(bossShieldActive){
+      bossShieldActive = false;
+      document.getElementById("boss-feedback").textContent = "ของวิเศษปกป้องคุณไว้! ไม่เสียหัวใจ / Your shield absorbed that — no heart lost!";
+    } else if(pet && pet.effect === "retry" && petRetryArmed){
+      // Demon Goat: no heart lost, and re-ask the SAME question instead of
+      // moving on — distinct from the item shield (which just skips ahead).
+      petRetryArmed = false;
+      renderBossPetBar();
+      document.getElementById("boss-feedback").textContent = `${pet.icon} ฝ่าฟันอุปสรรค! ไม่เสียหัวใจ ลองตอบข้อนี้ใหม่ได้เลย / No heart lost — try this one again!`;
+      setTimeout(() => { renderBossQuestion(); }, 1100);
+      return;
+    } else {
+      bossHearts--;
+      renderBossHearts();
+      document.getElementById("boss-feedback").textContent = "ไม่ถูก เสียหัวใจไป 1 ดวง / Not quite — you lost a heart.";
+    }
+  }
+  setTimeout(() => {
+    if(bossHearts <= 0){
+      // Krasue Flame's "Revive from the Dark": once per fight, survive a
+      // would-be defeat.
+      if(pet && pet.effect === "revive" && !petReviveUsed){
+        petReviveUsed = true;
+        bossHearts = 1;
+        renderBossHearts();
+        const infoEl = document.getElementById("boss-pet-info");
+        if(infoEl){
+          infoEl.style.display = "block";
+          infoEl.textContent = `${pet.icon} ${pet.skillNameTh}: ฟื้นกลับมาด้วยหัวใจ 1 ดวง! / Revived with 1 heart!`;
+        }
+      } else {
+        awardPetBonusShardsIfAny();
+        goTo("screen-boss-defeat");
+        return;
+      }
+    }
+    bossQuestionIndex++;
+    renderBossQuestion();
+  }, 1100);
+}
+
+function useBossItem(id){
+  if(bossItemUsed[id]) return;
+  const item = BOSS_ITEMS.find(i => i.id === id);
+  if(!item) return;
+  const q = bossQuestions[bossQuestionIndex];
+  bossItemUsed[id] = true;
+  renderBossItemBar();
+
+  if(item.effect === "reveal"){
+    clearBossTimer();
+    const choicesEl = document.getElementById("boss-choices");
+    const correctBtn = choicesEl && choicesEl.querySelector(`.choice-btn[data-idx="${q.correct}"]`);
+    document.getElementById("boss-feedback").textContent = "📓 เฉลยให้ฟรี! / Revealed for free!";
+    resolveBossAnswer(true, correctBtn, choicesEl);
+  } else if(item.effect === "eliminate"){
+    const choicesEl = document.getElementById("boss-choices");
+    const wrongBtns = choicesEl ? Array.from(choicesEl.querySelectorAll(".choice-btn")).filter(b => +b.dataset.idx !== q.correct && !b.disabled) : [];
+    if(wrongBtns.length > 0){
+      const pick = wrongBtns[Math.floor(Math.random() * wrongBtns.length)];
+      pick.disabled = true;
+      pick.style.opacity = "0.35";
+    }
+  } else if(item.effect === "time"){
+    bossTimeLeft += 15;
+    const timerEl = document.getElementById("boss-timer");
+    if(timerEl) timerEl.textContent = bossTimeLeft;
+  } else if(item.effect === "hint"){
+    const slot = document.getElementById("boss-hint-slot");
+    if(slot) slot.innerHTML = `<p class="hint-text">${escapeHtml(q.hint || "")}</p>`;
+  } else if(item.effect === "shield"){
+    bossShieldActive = true;
+    document.getElementById("boss-feedback").textContent = "✉️ พร้อมป้องกันการตอบผิดครั้งถัดไปแล้ว / Ready to absorb your next wrong answer.";
+  }
+}
+
+function startLevelUpSequence(){
+  document.getElementById("levelup-step-1").style.display = "";
+  document.getElementById("levelup-step-2").style.display = "none";
+  document.getElementById("levelup-step-3").style.display = "none";
+
+  const info = TIER_INFO[currentTier];
+  document.getElementById("levelup-tier-complete-heading").innerHTML =
+    `ภารกิจระดับ ${currentTier} สำเร็จ!<br><span class="en">${currentTier} Mission Complete!</span>`;
+  document.getElementById("levelup-score-summary").textContent =
+    `💰 เหรียญทองที่เก็บได้: ${totalGoldCoins} / 100`;
+}
+
+function advanceLevelUpStep(){
+  const step1 = document.getElementById("levelup-step-1");
+  const step2 = document.getElementById("levelup-step-2");
+  const step3 = document.getElementById("levelup-step-3");
+
+  if(step1.style.display !== "none"){
+    step1.style.display = "none";
+    step2.style.display = "";
+    const quote = LEVEL_UP_MENTOR_QUOTES[currentTier] || LEVEL_UP_MENTOR_QUOTES.A1;
+    document.getElementById("levelup-mentor-quote-en").textContent = quote.en;
+    document.getElementById("levelup-mentor-quote-th").textContent = quote.th;
+    launchFireworks();
+    return;
+  }
+  if(step2.style.display !== "none"){
+    step2.style.display = "none";
+    step3.style.display = "";
+    const idx = TIER_ORDER.indexOf(currentTier);
+    const next = TIER_ORDER[idx + 1];
+    const nextInfo = TIER_INFO[next];
+    document.getElementById("levelup-unlock-heading").innerHTML =
+      `ปลดล็อกระดับ ${next} แล้ว!<br><span class="en">${next} Unlocked!</span>`;
+    document.getElementById("levelup-badge-desc").textContent =
+      nextInfo ? `${nextInfo.name} — ${nextInfo.desc}` : "";
+    return;
+  }
+}
+
 function levelUpToNextTier(){
   const idx = TIER_ORDER.indexOf(currentTier);
   const next = TIER_ORDER[idx + 1];
   if(!next) return;
   currentTier = next;
   currentEpisode = 1;
-  missionScore = 0; totalGoldCoins = 0;
+  missionScore = 0; totalGoldCoins = 0; episodeScores = {};
   hintUsedMap = {}; readingSupportUsed = {}; checkpointPassed = {};
   scoreSaved = false; lastSavedEntry = null;
   goTo("screen-rollcall");
@@ -1571,10 +2951,86 @@ function renderHintUI(containerId, hintText, key){
 function startMission(mission, completeScreen){
   currentMission = mission;
   missionCompleteScreen = completeScreen || "screen-unlock";
-  stageIndex = 0; questionIndex = 0;
-  missionScore = 0; hintUsedMap = {};
+  questionIndex = 0; hintUsedMap = {};
+  if(pendingResume && pendingResume.stageIndex > 0 && pendingResume.stageIndex < mission.stages.length){
+    stageIndex = pendingResume.stageIndex;
+    missionScore = pendingResume.missionScore || 0;
+  } else {
+    stageIndex = 0;
+    missionScore = 0;
+  }
+  pendingResume = null;
   updateScoreDisplay();
   renderStage();
+}
+
+// ---------- READ-ONLY REVIEW of a completed stage ----------
+// Reached via the global "Back" button while mid-mission. Shows the
+// document/reading material plus the correct answers — never the live
+// interactive widget — so there's nothing to re-submit or change.
+let reviewingStageIndex = null;
+
+function buildStageReviewHtml(stage){
+  const imageTag = stage.image ? `<img class="doc-image" src="${escapeHtml(stage.image)}" alt="">` : "";
+  let docHtml = "";
+  let answersHtml = "";
+
+  if(stage.kind === "quiz"){
+    const caption = stage.table ? `<div class="doc-caption">${escapeHtml(stage.table.caption)}</div>` : "";
+    const note = (stage.table && stage.table.note) ? `<div class="doc-note">${escapeHtml(stage.table.note)}</div>` : "";
+    docHtml = caption + note + (stage.table ? buildTableHtml(stage.table) : `<div class="mission-text">${escapeHtml(stage.text)}</div>`) + imageTag;
+    answersHtml = stage.questions.map((q, i) =>
+      `<div class="review-qa"><b>${i + 1}. ${escapeHtml(q.q)}</b><br>✅ ${escapeHtml(q.choices[q.correct])}</div>`
+    ).join("");
+  } else if(stage.kind === "match"){
+    docHtml = `<div class="doc-caption">${escapeHtml(stage.title)}</div>${imageTag}
+      <ol class="rules-list">${stage.rules.map(r => `<li>${escapeHtml(r)}</li>`).join("")}</ol>`;
+    answersHtml = stage.situations.map(s =>
+      `<div class="review-qa"><b>${escapeHtml(s.text)}</b><br>✅ ${escapeHtml(s.correctRule)}</div>`
+    ).join("");
+  } else if(stage.kind === "sequence"){
+    docHtml = `<div class="doc-caption">${escapeHtml(stage.title)}</div>${imageTag}
+      <div class="article-text">${escapeHtml(stage.article)}</div>`;
+    answersHtml = `<div class="review-qa"><b>ลำดับที่ถูกต้อง / Correct order:</b>
+      <ol>${stage.events.map(e => `<li>${escapeHtml(e)}</li>`).join("")}</ol></div>`;
+  } else if(stage.kind === "code"){
+    docHtml = `<div class="doc-caption">${escapeHtml(stage.title)}</div>${imageTag}`;
+    answersHtml = `<div class="review-qa">
+      ${stage.entries.map(e => `<div>${e.num}. ${escapeHtml(e.clueEn)} → <b>${escapeHtml(e.answer)}</b></div>`).join("")}
+      <div>🔓 โค้ดที่ไขได้: <b>${escapeHtml(stage.code)}</b></div></div>`;
+  }
+
+  return `
+    <div class="mission-label">📋 ${escapeHtml(stage.title)}</div>
+    <div class="review-banner">✓ ทำสำเร็จแล้ว — ดูได้อย่างเดียว / Already completed — view only</div>
+    ${docHtml}
+    <div class="review-answers">${answersHtml}</div>
+  `;
+}
+
+function reviewStage(idx){
+  const mission = currentMission;
+  if(!mission || idx < 0 || idx >= mission.stages.length) return;
+  closeImageLightbox();
+  reviewingStageIndex = idx;
+  const stage = mission.stages[idx];
+  const body = document.getElementById("mission-body");
+  document.getElementById("mission-progress").textContent =
+    `${stage.label} (${idx + 1}/${mission.stages.length}) — ย้อนดู / Review`;
+  body.innerHTML = `
+    ${buildStageReviewHtml(stage)}
+    <div class="review-nav">
+      <button class="btn-secondary small" id="review-prev-btn" ${idx <= 0 ? "disabled" : ""}>← ก่อนหน้า</button>
+      <button class="btn-secondary small" id="review-next-btn" ${idx >= stageIndex - 1 ? "disabled" : ""}>ถัดไป →</button>
+    </div>
+    <button class="btn-primary small" id="review-back-btn">กลับไปทำต่อ (ข้อปัจจุบัน) / Back to current</button>
+  `;
+  const prevBtn = document.getElementById("review-prev-btn");
+  const nextBtn = document.getElementById("review-next-btn");
+  const backBtn = document.getElementById("review-back-btn");
+  if(prevBtn) prevBtn.onclick = () => reviewStage(idx - 1);
+  if(nextBtn) nextBtn.onclick = () => reviewStage(idx + 1);
+  if(backBtn) backBtn.onclick = exitStageReview;
 }
 
 // ---------- MULTI-STAGE mission (all tiers / both episodes) ----------
@@ -1628,14 +3084,21 @@ function nextStageOrUnlock(){
   if(stageIndex < mission.stages.length - 1){
     stageIndex++;
     questionIndex = 0;
+    saveProgressToSupabase(); // save sub-stage progress too, not just at episode end
     renderStage();
   } else {
     totalGoldCoins = Math.round(missionScore);
-    if(currentEpisode === 1) episode1Score = missionScore;
+    episodeScores[currentEpisode] = missionScore;
+    // Moon Shards: a separate, permanent reward for finishing this episode —
+    // never affects totalGoldCoins or the 3 story endings above.
+    const shardsEarned = moonShardsEarnedFor(missionScore);
+    moonShards += shardsEarned;
     const scoreEl = document.getElementById("unlock-score-val");
     const goldEl = document.getElementById("unlock-gold-val");
+    const shardLineEl = document.getElementById("unlock-shard-line");
     if(scoreEl) scoreEl.textContent = totalGoldCoins;
     if(goldEl) goldEl.textContent = totalGoldCoins;
+    if(shardLineEl) shardLineEl.textContent = `🌙 ได้รับเศษแสงจันทร์ +${shardsEarned} (สะสมได้ ${Math.round(moonShards)} ไว้สุ่มสัตว์เลี้ยงที่ร้าน)`;
     saveProgressToSupabase();
     goTo(missionCompleteScreen);
   }
@@ -1645,13 +3108,16 @@ function nextStageOrUnlock(){
 function renderQuizStage(stage){
   const stageKey = `${currentTier}_${stageIndex}`;
   const body = document.getElementById("mission-body");
-  const docBlock = stage.table ? buildTableHtml(stage.table) :
-    `<div class="mission-text">${escapeHtml(stage.text)}</div>` +
-    (stage.image ? `<img class="doc-image" src="${escapeHtml(stage.image)}" alt="">` : "");
+  const imageTag = stage.image ? `<img class="doc-image" src="${escapeHtml(stage.image)}" alt="">` : "";
+  const isDiary = !!(stage.title && /diary/i.test(stage.title));
+  const docBlock = stage.table ? buildTableHtml(stage.table) + imageTag :
+    `<div class="mission-text${isDiary ? " diary-text" : ""}">${escapeHtml(stage.text)}</div>` + imageTag;
   const caption = stage.table ? stage.table.caption : "READING MISSION";
+  const noteBlock = (stage.table && stage.table.note) ? `<div class="doc-note">${escapeHtml(stage.table.note)}</div>` : "";
   body.innerHTML = `
     ${stageHeader(stage, stageKey)}
     <div class="doc-caption">${escapeHtml(caption)}</div>
+    ${noteBlock}
     ${docBlock}
     <div class="quiz-progress" id="quiz-progress"></div>
     <div class="mission-question" id="quiz-q"></div>
@@ -1733,12 +3199,17 @@ function renderMatchStage(stage){
   const stageKey = `${currentTier}_${stageIndex}`;
   const body = document.getElementById("mission-body");
   const rulesHtml = stage.rules.map(r => `<li>${escapeHtml(r)}</li>`).join("");
-  const imageHtml = stage.image ? `<img class="doc-image" src="${escapeHtml(stage.image)}" alt="">` : "";
+  const imageHtml = stage.images && stage.images.length ?
+    `<div class="doc-image-row">${stage.images.map(img =>
+      `<figure class="doc-image-item"><img class="doc-image" src="${escapeHtml(img.src)}" alt="">${img.caption ? `<figcaption>${escapeHtml(img.caption)}</figcaption>` : ""}</figure>`
+    ).join("")}</div>` :
+    (stage.image ? `<img class="doc-image" src="${escapeHtml(stage.image)}" alt="">` : "");
   body.innerHTML = `
     ${stageHeader(stage, stageKey)}
     ${imageHtml}
     ${stage.hideRulesList ? "" : `<div class="doc-caption">${escapeHtml(stage.listCaption || "RULES")}</div><ol class="rules-list">${rulesHtml}</ol>`}
     <div class="quiz-progress" id="match-progress"></div>
+    <div id="match-situation-image"></div>
     <div class="mission-question" id="match-situation"></div>
     <div class="hint-slot" id="match-hint-slot"></div>
     <p class="drag-instruction">📌 ${escapeHtml(stage.pickInstruction || "เลือกข้อที่ตรงกับสถานการณ์ / Pick the one that matches")}</p>
@@ -1758,6 +3229,8 @@ function renderMatchSituation(stage){
   const key = hintKey(stage, questionIndex);
   document.getElementById("match-progress").textContent =
     `สถานการณ์ที่ ${questionIndex + 1} / ${stage.situations.length}`;
+  document.getElementById("match-situation-image").innerHTML = situation.image ?
+    `<img class="doc-image situation-image" src="${escapeHtml(situation.image)}" alt="">` : "";
   document.getElementById("match-situation").textContent = situation.text;
   document.getElementById("match-feedback").textContent = "";
   renderHintUI("match-hint-slot", situation.hint, key);
@@ -1903,6 +3376,7 @@ function renderCodeStage(stage){
   body.innerHTML = `
     ${stageHeader(stage, stageKey)}
     <div class="doc-caption">${escapeHtml(stage.title)}</div>
+    ${stage.image ? `<img class="doc-image" src="${escapeHtml(stage.image)}" alt="">` : ""}
     <div class="code-grid" id="code-grid">${rowsHtml}</div>
     <div class="code-clue-line code-down-clue">
       <strong>${stage.entries.length + 1}↓.</strong> ${escapeHtml(stage.downClueEn)} <span class="code-clue-th">${escapeHtml(stage.downClueTh)}</span>
@@ -1992,11 +3466,30 @@ function launchFireworks(){
   }
 }
 
+// Short title + "what's next" teaser text for every built episode, used by
+// renderEndingScreen() below. Only episode 1's and 2's numbers are fixed in
+// Thai digits for flavor consistency with the original copy; 3-5 are new.
+const EPISODE_TITLES = {
+  1: "Episode 1",
+  2: "Episode 2 — The Scratched Name",
+  3: "Episode 3 — Three Whistles",
+  4: "Episode 4 — The Witness",
+  5: "Episode 5 — The Bell Tower"
+};
+
+// Called by the ending screen's "CONTINUE TO EP.N" button — goes to whichever
+// screen plays that next episode's intro narrative.
+function continueToNextEpisode(){
+  const nextScreen = EPISODE_INTRO_SCREEN[currentEpisode + 1];
+  if(nextScreen) goTo(nextScreen);
+}
+
 function renderEndingScreen(){
-  // EP2 (A1 tier) combines both episodes' scores; other tiers only ever play EP1.
-  totalGoldCoins = currentEpisode === 2
-    ? Math.round((episode1Score + missionScore) / 2)
-    : Math.round(missionScore);
+  // Every finished episode's score (including this one) gets averaged into
+  // the run's total gold coins.
+  episodeScores[currentEpisode] = missionScore;
+  const scores = Object.values(episodeScores);
+  totalGoldCoins = Math.round(scores.reduce((a, b) => a + b, 0) / scores.length);
   let ending;
   if(totalGoldCoins >= 80){ ending = ENDINGS.best; lastEndingKey = "best"; }
   else if(totalGoldCoins >= 50){ ending = ENDINGS.mid; lastEndingKey = "mid"; }
@@ -2008,33 +3501,42 @@ function renderEndingScreen(){
   const headingEl = document.getElementById("ending-heading");
   const teaserEl = document.getElementById("ending-teaser");
   const continueBtn = document.getElementById("ending-continue-ep2-btn");
-  const canContinueToEp2 = currentEpisode === 1 && currentTier === "A1";
-  if(currentEpisode === 2){
-    if(headingEl) headingEl.innerHTML = `จบ Episode 2<br><span class="en">End of Episode 2</span>`;
-    if(teaserEl) teaserEl.textContent = "Episode 3 — เร็ว ๆ นี้ / Coming soon";
-  } else {
-    if(headingEl) headingEl.innerHTML = `จบ Episode 1<br><span class="en">End of Episode 1</span>`;
-    if(teaserEl){
-      teaserEl.textContent = canContinueToEp2
-        ? "ตอนต่อไป: EP.2 The Scratched Name — กดปุ่มด้านล่างเพื่อเล่นต่อได้เลย"
-        : "Episode 2: The Scratched Name — เร็ว ๆ นี้ / Coming soon";
-    }
-  }
-  if(continueBtn) continueBtn.style.display = canContinueToEp2 ? "inline-block" : "none";
+  const builtCount = episodesBuiltFor(currentTier);
+  const canContinueNext = currentEpisode < builtCount;
+  const nextEpisodeTitle = EPISODE_TITLES[currentEpisode + 1] || `Episode ${currentEpisode + 1}`;
 
-  // Level up / course complete — based on this tier's score vs its threshold.
+  if(headingEl) headingEl.innerHTML = `จบ ${EPISODE_TITLES[currentEpisode] || `Episode ${currentEpisode}`}<br><span class="en">End of ${EPISODE_TITLES[currentEpisode] || `Episode ${currentEpisode}`}</span>`;
+  if(teaserEl){
+    teaserEl.textContent = canContinueNext
+      ? `ตอนต่อไป: ${nextEpisodeTitle} — กดปุ่มด้านล่างเพื่อเล่นต่อได้เลย`
+      : `${nextEpisodeTitle} — เร็ว ๆ นี้ / Coming soon`;
+  }
+  if(continueBtn){
+    continueBtn.style.display = canContinueNext ? "inline-block" : "none";
+    continueBtn.textContent = `ไปต่อ EP.${currentEpisode + 1} / CONTINUE TO EP.${currentEpisode + 1} →`;
+  }
+
+  // Level up / course complete — only after the tier's LAST built episode is
+  // done, and only if the score passes this tier's threshold.
   const tierIdx = TIER_ORDER.indexOf(currentTier);
   const hasNextTier = tierIdx > -1 && tierIdx < TIER_ORDER.length - 1;
   const passedThreshold = totalGoldCoins >= (TIER_LEVEL_UP_THRESHOLD[currentTier] ?? 999);
-  const canLevelUp = hasNextTier && passedThreshold;
-  const isCourseComplete = !hasNextTier && passedThreshold;
+  const finishedAllEpisodes = currentEpisode >= builtCount;
+  const canLevelUp = finishedAllEpisodes && hasNextTier && passedThreshold;
+  const isCourseComplete = finishedAllEpisodes && !hasNextTier && passedThreshold;
+  // A boss battle (mixing content from every episode of this tier) gates
+  // level-up whenever the tier has all 5 episodes built — right now that's
+  // A1 only. Tiers still stuck at EP2 keep the old direct-to-level-up flow.
+  const bossReady = canLevelUp && builtCount === 5;
 
   const levelUpBtn = document.getElementById("ending-levelup-btn");
   const levelUpLabel = document.getElementById("levelup-next-tier");
   if(levelUpBtn){
-    levelUpBtn.style.display = canLevelUp ? "inline-block" : "none";
+    levelUpBtn.style.display = (canLevelUp && !bossReady) ? "inline-block" : "none";
     if(canLevelUp && levelUpLabel) levelUpLabel.textContent = TIER_ORDER[tierIdx + 1];
   }
+  const bossBtn = document.getElementById("ending-boss-btn");
+  if(bossBtn) bossBtn.style.display = bossReady ? "inline-block" : "none";
 
   const courseBanner = document.getElementById("course-complete-banner");
   if(courseBanner){
@@ -2048,11 +3550,21 @@ function renderEndingScreen(){
     }
   }
 
+  // Last-built-episode completion reward — a badge payoff instead of landing
+  // with nothing when there's no next episode yet (unless the bigger
+  // course-complete celebration above is already showing).
+  const ep2Badge = document.getElementById("ep2-reward-badge");
+  if(ep2Badge){
+    const showFinalBadge = finishedAllEpisodes && !isCourseComplete;
+    ep2Badge.style.display = showFinalBadge ? "flex" : "none";
+    if(showFinalBadge) launchFireworks();
+  }
+
   renderPassagesInto("story-passages-screen-ending", "screen-ending", [
     {
       en: ending.en,
       vocab: [],
-      hint: currentEpisode === 2 ? "เรื่องราวจะไปต่อยังไงใน Episode 3?" : "เรื่องราวจะไปต่อยังไงใน Episode 2?",
+      hint: `เรื่องราวจะไปต่อยังไงใน Episode ${currentEpisode + 1}?`,
       thai: ending.th
     }
   ]);
@@ -2145,8 +3657,14 @@ function buildTableHtml(table){
 
 // ================= OPTIONAL LOGIN + PROGRESS SYNC (Supabase) =================
 // Login is entirely optional — logged-out players play normally with no
-// interruption. Logging in (magic-link email, no password) lets progress
-// sync to Supabase so the player can resume on another device/session.
+// interruption. Logging in (username + password, like a typical mobile game —
+// no email ever sent) lets progress sync to Supabase so the player can resume
+// on another device/session. Internally each username is mapped to a fake
+// email (username@scoutcamp.local) because Supabase Auth's email/password
+// provider requires an email-shaped identifier; the player never sees this.
+// IMPORTANT: this only works once "Confirm email" is turned OFF in the
+// Supabase Dashboard under Authentication > Providers > Email — otherwise
+// signUp() will succeed but return no session (no email is sent to confirm).
 const SUPABASE_URL = "https://yodjtxintftakmulupfj.supabase.co";
 const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlvZGp0eGludGZ0YWttdWx1cGZqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwNjU1MDYsImV4cCI6MjExMDY0MTUwNn0.3E5Lp7jzhhclHUPC6tNv4P_R-xhlGsodU9B0qyB2Izo";
 
@@ -2168,48 +3686,198 @@ function initSupabaseAuth(){
   });
 }
 
+// Tracks whether this is the very first time we've resolved an auth state in
+// this page load — so a returning, already-logged-in player is sent straight
+// to the title screen, but logging back in later (after an explicit logout)
+// also lands there, without re-triggering on every unrelated auth event.
+let hasEnteredGameAfterLogin = false;
+
 function onLoggedIn(user){
   currentUser = user;
-  const loggedOutBox = document.getElementById("auth-bar-logged-out");
   const loggedInBox = document.getElementById("auth-bar-logged-in");
-  if(loggedOutBox) loggedOutBox.style.display = "none";
   if(loggedInBox) loggedInBox.style.display = "flex";
-  const emailEl = document.getElementById("auth-user-email");
-  if(emailEl) emailEl.textContent = user.email || "";
+  const nameEl = document.getElementById("auth-user-email");
+  if(nameEl){
+    // Prefer the username we stored at sign-up; fall back to stripping the
+    // "@scoutcamp.local" fake-email suffix for older accounts.
+    const uname = (user.user_metadata && user.user_metadata.username) || (user.email || "").split("@")[0];
+    nameEl.textContent = uname;
+  }
+  // Login is mandatory and is the first screen — once it succeeds (fresh
+  // login, signup, or a restored session on page load), move the player
+  // past it into the game. loadProgressFromSupabase() may still redirect
+  // further (into a resumed episode) once its async lookup resolves.
+  if(!hasEnteredGameAfterLogin){
+    hasEnteredGameAfterLogin = true;
+    goTo("screen-title");
+  }
   loadProgressFromSupabase();
 }
 
 function onLoggedOut(){
   currentUser = null;
-  const loggedOutBox = document.getElementById("auth-bar-logged-out");
   const loggedInBox = document.getElementById("auth-bar-logged-in");
-  if(loggedOutBox) loggedOutBox.style.display = "block";
   if(loggedInBox) loggedInBox.style.display = "none";
-}
-
-function toggleLoginForm(){
-  const form = document.getElementById("auth-login-form");
-  if(!form) return;
-  form.style.display = form.style.display === "none" ? "flex" : "none";
-}
-
-function sendMagicLink(){
-  if(!sb) return;
-  const emailInput = document.getElementById("auth-email-input");
+  // No guest play — logging out (or never having logged in) always means
+  // the mandatory login screen.
+  hasEnteredGameAfterLogin = false;
   const statusEl = document.getElementById("auth-login-status");
-  const email = emailInput ? emailInput.value.trim() : "";
-  if(!email){ if(statusEl) statusEl.textContent = "กรอกอีเมลก่อนนะคะ"; return; }
-  if(statusEl) statusEl.textContent = "กำลังส่งลิงก์...";
-  sb.auth.signInWithOtp({ email, options: { emailRedirectTo: window.location.href } })
-    .then(({ error }) => {
-      if(statusEl) statusEl.textContent = error
-        ? "ส่งไม่สำเร็จ ลองใหม่อีกครั้ง"
-        : "ส่งลิงก์แล้ว เช็กอีเมลของคุณ (อาจอยู่ใน Junk/Spam)";
-    });
+  if(statusEl) statusEl.textContent = "";
+  goTo("screen-login");
 }
 
-function logoutUser(){
+// Turns a player-chosen username into the fake email Supabase Auth needs
+// internally. Keeps only safe characters so the result is always a valid
+// email local-part.
+function usernameToFakeEmail(rawUsername){
+  const clean = rawUsername.trim().toLowerCase().replace(/[^a-z0-9_]/g, "");
+  return `${clean}@scoutcamp.local`;
+}
+
+// Single button for both login and signup, like a typical mobile game:
+// try to log in first; if there's no account with that username yet (or the
+// password is simply wrong), attempt to create one. No email is ever sent.
+function loginOrSignUp(){
   if(!sb) return;
+  const userInput = document.getElementById("auth-username-input");
+  const passInput = document.getElementById("auth-password-input");
+  const statusEl = document.getElementById("auth-login-status");
+  const rawUsername = userInput ? userInput.value.trim() : "";
+  const password = passInput ? passInput.value : "";
+
+  if(rawUsername.length < 3){
+    if(statusEl) statusEl.textContent = "ชื่อผู้ใช้ต้องมีอย่างน้อย 3 ตัวอักษร (a-z, 0-9, _)";
+    return;
+  }
+  if(password.length < 6){
+    if(statusEl) statusEl.textContent = "รหัสผ่านต้องมีอย่างน้อย 6 ตัวอักษร";
+    return;
+  }
+
+  const email = usernameToFakeEmail(rawUsername);
+  if(statusEl) statusEl.textContent = "กำลังเข้าสู่ระบบ...";
+
+  sb.auth.signInWithPassword({ email, password }).then(({ error: signInError }) => {
+    if(!signInError) return; // onAuthStateChange fires onLoggedIn automatically
+
+    // No matching account (or wrong password) — try creating a new one.
+    if(statusEl) statusEl.textContent = "กำลังสร้างบัญชีใหม่...";
+    sb.auth.signUp({ email, password, options: { data: { username: rawUsername } } })
+      .then(({ data, error: signUpError }) => {
+        if(!statusEl) return;
+        if(signUpError){
+          statusEl.textContent = signUpError.message && signUpError.message.toLowerCase().includes("already registered")
+            ? "ชื่อผู้ใช้นี้มีคนใช้แล้ว หรือรหัสผ่านไม่ถูกต้อง"
+            : `สมัครไม่สำเร็จ: ${signUpError.message || "ลองใหม่อีกครั้ง"}`;
+          return;
+        }
+        if(!data || !data.session){
+          // signUp succeeded but returned no session — almost always means
+          // "Confirm email" is still ON in the Supabase Dashboard.
+          statusEl.textContent = "สมัครสำเร็จ แต่เข้าสู่ระบบอัตโนมัติไม่ได้ — ต้องปิด \"Confirm email\" ใน Supabase Dashboard ก่อน";
+          return;
+        }
+        statusEl.textContent = "สมัครสมาชิกสำเร็จ!";
+      });
+  });
+}
+
+// Friendly flavor lines for the session-summary screen's exit message — one
+// is picked at random each time so a player who signs out often doesn't see
+// the exact same line every time.
+const EXIT_FRIENDLY_MESSAGES = [
+  "ทุกบรรทัดที่คุณอ่าน คือแสงไฟฉายที่ส่องให้ความลับคืนนี้ชัดเจนขึ้น พักสายตาสักนิด แล้วค่อยกลับมาไขปริศนาต่อด้วยกันนะ",
+  "กองไฟยังไม่มอดนะ เบาะแสที่เก็บไว้ยังอยู่ครบ รอคุณกลับมาสืบต่อเมื่อพร้อมเลย",
+  "สมุดบันทึกภารกิจของคุณปลอดภัยดี ปิดเล่มไว้ก่อนได้ แล้วค่อยเปิดอ่านต่อเมื่อพร้อมสวมบทนักสืบอีกครั้ง"
+];
+
+// Remembers which screen the player was on right before they opened the
+// session-summary checkpoint, so "กลับเข้าสู่ระบบเดิมอีกครั้ง" can put them
+// back exactly there — without re-running that screen's mount logic (which,
+// for screen-rollcall especially, would otherwise restart the mission and
+// wipe their in-progress score).
+let preLogoutScreenId = null;
+
+// Called by the "ออกจากระบบ" button — instead of signing out immediately,
+// show a friendly recap of where the player is and what's next, so leaving
+// feels like a deliberate pause in the story rather than an abrupt cutoff.
+function openSessionSummaryBeforeLogout(){
+  const active = document.querySelector(".screen.active");
+  preLogoutScreenId = active ? active.id : "screen-title";
+  renderSessionSummaryScreen();
+  goTo("screen-session-summary");
+}
+
+function renderSessionSummaryScreen(){
+  const uname = (currentUser && ((currentUser.user_metadata && currentUser.user_metadata.username) || (currentUser.email || "").split("@")[0])) || "นักผจญภัย";
+  const unameEl = document.getElementById("session-summary-username");
+  if(unameEl) unameEl.textContent = uname;
+
+  const episodeTitle = EPISODE_TITLES[currentEpisode] || `Episode ${currentEpisode}`;
+  const mission = currentMission;
+  let stageText = episodeTitle;
+  let nextText;
+
+  if(mission && mission.stages && mission.stages[stageIndex]){
+    const stage = mission.stages[stageIndex];
+    stageText = `${episodeTitle} — ${stage.label}: ${stage.title}`;
+    if(stageIndex < mission.stages.length - 1){
+      nextText = `เอกสารถัดไป: "${mission.stages[stageIndex + 1].title}"`;
+    } else {
+      nextText = `อ่านเอกสารนี้ให้ครบ แล้วไปเผชิญหน้ากับด่านปราบบอสของ ${episodeTitle} ได้เลย!`;
+    }
+  } else {
+    const nextEpTitle = EPISODE_TITLES[currentEpisode + 1];
+    nextText = nextEpTitle ? `${nextEpTitle} — ตอนถัดไปของเรื่องรออยู่` : "ภารกิจตอนถัดไปกำลังจะมาเร็ว ๆ นี้";
+  }
+
+  const stageEl = document.getElementById("session-summary-stage");
+  if(stageEl) stageEl.textContent = stageText;
+  const nextEl = document.getElementById("session-summary-next");
+  if(nextEl) nextEl.textContent = nextText;
+
+  const scoreEl = document.getElementById("session-summary-score");
+  if(scoreEl) scoreEl.textContent = Math.round(missionScore || 0);
+  const goldEl = document.getElementById("session-summary-gold");
+  if(goldEl) goldEl.textContent = totalGoldCoins > 0 ? `(เหรียญทองสะสม ${Math.round(totalGoldCoins)})` : "";
+
+  const pct = Math.max(0, Math.min(100, Math.round(missionScore || 0)));
+  const fillEl = document.getElementById("session-summary-progress-fill");
+  if(fillEl) fillEl.style.width = pct + "%";
+  const pctEl = document.getElementById("session-summary-progress-pct");
+  if(pctEl) pctEl.textContent = pct + "%";
+
+  const msgEl = document.getElementById("session-summary-message");
+  if(msgEl) msgEl.textContent = EXIT_FRIENDLY_MESSAGES[Math.floor(Math.random() * EXIT_FRIENDLY_MESSAGES.length)];
+}
+
+// "กลับเข้าสู่ระบบเดิมอีกครั้ง" — the player changed their mind. Restore the
+// screen they were on WITHOUT going through goTo()'s per-screen mount logic:
+// goTo("screen-rollcall") would call startMission() again and reset their
+// in-progress stage/score, since nothing marks this as a resume. Nothing
+// about their progress changed while the summary was open, so just swap
+// visibility back, mirroring goTo()'s generic bookkeeping only.
+function cancelLogout(){
+  closeImageLightbox();
+  const target = preLogoutScreenId || "screen-title";
+  preLogoutScreenId = null;
+  document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+  const targetEl = document.getElementById(target);
+  if(targetEl) targetEl.classList.add("active");
+  window.scrollTo({top:0, behavior:"smooth"});
+  const backBtn = document.getElementById("global-back-btn");
+  if(backBtn) backBtn.style.display = BACK_ENABLED_SCREENS.includes(target) ? "inline-flex" : "none";
+  const petShopBtn = document.getElementById("pet-shop-float-btn");
+  if(petShopBtn) petShopBtn.style.display = PET_SHOP_BUTTON_SCREENS.includes(target) ? "inline-flex" : "none";
+  if(MUSIC_SCREENS.includes(target)) startBgMusic(); else stopBgMusic();
+  researchTrackScreenEnter(target);
+}
+
+// "กลับไปหน้าเข้าสู่ระบบ / สลับผู้เล่น" — confirmed: actually sign out now.
+// onAuthStateChange fires onLoggedOut(), which sends the player to screen-login.
+function confirmLogoutNow(){
+  if(!sb) return;
+  preLogoutScreenId = null;
   sb.auth.signOut();
 }
 
@@ -2224,6 +3892,9 @@ function saveProgressToSupabase(){
     stage_index: stageIndex,
     mission_score: Math.round(missionScore || 0),
     gold_coins_total: Math.round(totalGoldCoins || 0),
+    moon_shards: Math.round(moonShards || 0),
+    pets_owned: petsOwned,
+    equipped_pet: equippedPet,
     updated_at: new Date().toISOString()
   }).then(({ error }) => { if(error) console.warn("saveProgressToSupabase failed:", error); });
 }
@@ -2234,16 +3905,124 @@ function loadProgressFromSupabase(){
   sb.from("game_progress").select("*").eq("user_id", currentUser.id).maybeSingle()
     .then(({ data, error }) => {
       if(error || !data) return;
-      const resume = confirm(
-        `พบความคืบหน้าเดิมของคุณ: ระดับ ${data.tier} (คะแนนล่าสุด ${data.mission_score}/100)\n\n` +
-        `กด OK เพื่อเล่นต่อจากระดับนี้ หรือ Cancel เพื่อเริ่มเล่นใหม่`
-      );
-      if(resume){
-        currentTier = data.tier || "A1";
-        currentEpisode = data.episode || 1;
-        goTo("screen-rollcall");
+
+      // Moon Shards + pet collection are account-level and persistent —
+      // restore them regardless of whether the player resumes or restarts
+      // the mission progress below.
+      moonShards = data.moon_shards || 0;
+      try {
+        petsOwned = typeof data.pets_owned === "string" ? JSON.parse(data.pets_owned) : (data.pets_owned || {});
+      } catch(e) { petsOwned = {}; }
+      equippedPet = data.equipped_pet || null;
+
+      let resumeTier = data.tier || "A1";
+      let resumeEpisode = data.episode || 1;
+      // The save at the end of an episode's last stage still records that
+      // same episode number (the player hasn't clicked "Continue to EP.2"
+      // yet) — so a saved stage_index sitting on the final stage means
+      // the episode was actually finished. Resume into the next episode
+      // instead of replaying the one that's already done.
+      const finishedMission = missionForEpisode(resumeEpisode, resumeTier);
+      const lastStageIdx = finishedMission ? finishedMission.stages.length - 1 : null;
+      const episodeWasFinished = lastStageIdx !== null && typeof data.stage_index === "number" && data.stage_index >= lastStageIdx;
+      let resumeTargetScreen = "screen-rollcall";
+      let resumePending = null;
+      const nextIntroScreen = EPISODE_INTRO_SCREEN[resumeEpisode + 1];
+
+      if(episodeWasFinished && nextIntroScreen && missionForEpisode(resumeEpisode + 1, resumeTier)){
+        // Finished that episode already — move on to the next episode's
+        // intro/narrative screen first, same as the normal "ไปต่อ EP.N"
+        // button flow — NOT straight into the next episode's mission stages.
+        resumeEpisode = resumeEpisode + 1;
+        resumeTargetScreen = nextIntroScreen;
+      } else if(typeof data.stage_index === "number" && data.stage_index > 0){
+        // Mid-episode save (player quit partway through) — pick up at the
+        // exact sub-stage and score they were on, instead of restarting
+        // the whole episode. startMission() reads and clears this.
+        resumePending = { stageIndex: data.stage_index, missionScore: data.mission_score || 0 };
       }
+
+      // Describe where the player actually left off (the episode that was
+      // saved, not the resume target) for the "welcome back" dialog's status
+      // line — same "Episode — label: title" shape used on the session-summary
+      // checkpoint, so the two screens read consistently.
+      const savedEpisodeTitle = EPISODE_TITLES[data.episode || 1] || `Episode ${data.episode || 1}`;
+      let statusText = savedEpisodeTitle;
+      if(episodeWasFinished){
+        statusText = `${savedEpisodeTitle} (ไขจบแล้ว)`;
+      } else if(finishedMission && finishedMission.stages && typeof data.stage_index === "number" && finishedMission.stages[data.stage_index]){
+        const st = finishedMission.stages[data.stage_index];
+        statusText = `${savedEpisodeTitle} — ${st.label}: ${st.title}`;
+      }
+
+      showResumeDialog(statusText, () => {
+        currentTier = resumeTier;
+        currentEpisode = resumeEpisode;
+        pendingResume = resumePending;
+        goTo(resumeTargetScreen);
+      });
     });
 }
+
+// Friendly "welcome back" checkpoint shown right after login when a saved
+// session is found — replaces the old plain window.confirm() popup, which
+// couldn't be styled and read as a generic browser alert rather than part of
+// the game. onResume runs only if the player chooses to continue; choosing
+// "เริ่มภารกิจใหม่" just closes the dialog and leaves them on screen-title,
+// same as the old confirm()'s Cancel path.
+function showResumeDialog(statusText, onResume){
+  const uname = (currentUser && ((currentUser.user_metadata && currentUser.user_metadata.username) || (currentUser.email || "").split("@")[0])) || "นักผจญภัย";
+  const overlay = document.getElementById("resume-dialog-overlay");
+  const textEl = document.getElementById("resume-dialog-text");
+  const resumeBtn = document.getElementById("resume-dialog-resume-btn");
+  const restartBtn = document.getElementById("resume-dialog-restart-btn");
+  if(!overlay || !textEl || !resumeBtn || !restartBtn) return;
+
+  textEl.innerHTML =
+    `ยินดีต้อนรับกลับมา <b>${escapeHtml(uname)}</b> 🌙<br>` +
+    `คุณไขปริศนาไว้ถึง “${escapeHtml(statusText)}” แล้ว ไฟฉายของคุณยังพร้อมส่องทางต่อเสมอ<br><br>` +
+    `อยากไปต่อจากจุดเดิมไหมคะ?`;
+
+  overlay.classList.add("active");
+
+  const cleanup = () => {
+    overlay.classList.remove("active");
+    resumeBtn.onclick = null;
+    restartBtn.onclick = null;
+  };
+  resumeBtn.onclick = () => { cleanup(); onResume(); };
+  restartBtn.onclick = () => { cleanup(); };
+}
+
+// ---------------- Click-to-enlarge image lightbox ----------------
+// Mission/document images (Character Board, Description Cards, newspaper
+// clippings, etc.) are rendered into innerHTML dynamically, so a single
+// delegated listener on the document catches every one of them, present or
+// future, rather than wiring an onclick per render function. Mobile can
+// already pinch-zoom these images natively; this just adds a tap/click
+// option everywhere (most useful on desktop, where pinch-zoom isn't available).
+document.addEventListener("click", (e) => {
+  const img = e.target.closest("img.doc-image, img.passage-image");
+  if(img) openImageLightbox(img.src);
+});
+
+function openImageLightbox(src){
+  if(!src) return;
+  const overlay = document.getElementById("image-lightbox");
+  const img = document.getElementById("image-lightbox-img");
+  if(!overlay || !img) return;
+  img.src = src;
+  overlay.classList.add("active");
+}
+
+function closeImageLightbox(e){
+  if(e) e.stopPropagation();
+  const overlay = document.getElementById("image-lightbox");
+  if(overlay) overlay.classList.remove("active");
+}
+
+document.addEventListener("keydown", (e) => {
+  if(e.key === "Escape") closeImageLightbox();
+});
 
 document.addEventListener("DOMContentLoaded", initSupabaseAuth);
