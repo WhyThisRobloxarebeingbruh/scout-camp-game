@@ -932,27 +932,46 @@ const STORY_SCREENS = {
     ]
   },
   "screen-ep5-outro": {
-    nextScreen: "screen-ending",
+    nextScreen: "screen-ep5-challenge",
     nextLabel: "NEXT",
     passages: [
       {
-        en: "DING! DING! DING! The school bell rings three times — the same sound from Mr. Wichai's statement. You run to the top of the bell tower. Mr. Wichai is there. \"You found my board,\" he says. \"I put all the papers here. I want to tell everyone what really happened to Tawan. He saved Chom that night.\"",
-        vocab: [{ word: "you found my board", th: "แกเจอบอร์ดของฉันแล้วสินะ" }],
-        hint: "ครูวิชัยพูดว่าใครเป็นคนช่วยชมไว้จริง ๆ?",
-        thai: "ดิ๊ง! ดิ๊ง! ดิ๊ง! ระฆังโรงเรียนดังสามครั้ง เสียงเดียวกับในคำให้การของครูวิชัย คุณวิ่งขึ้นไปบนยอดหอระฆัง ครูวิชัยอยู่ที่นั่น \"แกเจอบอร์ดของฉันแล้วสินะ\" เขาพูด \"ฉันเอาเอกสารทั้งหมดมาติดไว้ตรงนี้ ฉันอยากให้ทุกคนรู้ความจริงว่าเกิดอะไรขึ้นกับตะวัน เขาช่วยชมไว้คืนนั้น\""
+        en: "DING! DING! DING! The school bell rings three times. You stop — you know this sound! You read about it in Mr. Wichai's statement. You run to the top of the bell tower. Tae and Mook go after you. Mr. Wichai is there.",
+        vocab: [{ word: "you know this sound", th: "คุณจำเสียงนี้ได้" }],
+        hint: "ใครตามคุณขึ้นไปบนหอระฆังด้วย?",
+        thai: "ดิ๊ง! ดิ๊ง! ดิ๊ง! ระฆังโรงเรียนดังสามครั้ง คุณหยุดชะงัก — คุณจำเสียงนี้ได้! คุณเคยอ่านเจอในคำให้การของครูวิชัย คุณวิ่งขึ้นไปบนยอดหอระฆัง แต๊กับมุกตามคุณขึ้นไปด้วย ครูวิชัยอยู่ที่นั่น"
       },
       {
-        en: "\"When the third whistle sounds, I will answer it for the children. I will be the last scout in the line.\" The shadow stops counting and turns to face you. \"Patrol Seven. One more.\" Mr. Wichai walks closer. You know what he is about to do. You must stop him!",
+        en: "\"You found my board,\" Mr. Wichai says. \"Sir, did you make it?\" you ask. \"Yes. I put all the papers here. I want to tell everyone what really happened to Tawan.\"",
+        vocab: [{ word: "you found my board", th: "แกเจอบอร์ดของฉันแล้วสินะ" }],
+        hint: "ใครเป็นคนทำบอร์ดปริศนานั้น?",
+        thai: "\"แกเจอบอร์ดของฉันแล้วสินะ\" ครูวิชัยพูด \"ครูเป็นคนทำเหรอครับ?\" คุณถาม \"ใช่ ฉันเอาเอกสารทั้งหมดมาติดไว้ตรงนี้ ฉันอยากให้ทุกคนรู้ความจริงว่าเกิดอะไรขึ้นกับตะวัน\""
+      },
+      {
+        en: "\"But people say Tawan started the fire and ran away,\" Tae says. \"That's not true,\" Mr. Wichai says. \"Tawan saved Chom that night.\" \"Then, what happened to Tawan?\" Mook asks. Mr. Wichai is quiet for a moment.",
+        quote: true,
+        vocab: [{ word: "Tawan saved Chom that night", th: "ตะวันช่วยชมไว้คืนนั้น" }],
+        hint: "ครูวิชัยยืนยันว่าตะวันทำอะไรในคืนนั้นกันแน่?",
+        thai: "\"แต่คนเขาว่าตะวันเป็นคนจุดไฟแล้วหนีไปนะ\" แต๊พูด \"ไม่จริงเลย\" ครูวิชัยพูด \"ตะวันช่วยชมไว้ในคืนนั้นต่างหาก\" \"แล้วตะวันเป็นยังไงต่อคะ?\" มุกถาม ครูวิชัยเงียบไปครู่หนึ่ง"
+      },
+      {
+        en: "\"This year, I want everyone to know what really happened. When the third whistle sounds, I will answer it for the children. I will be the last scout in the line. Then it will all end.\"",
         quote: true,
         vocab: [{ word: "the last scout in the line", th: "ลูกเสือคนสุดท้ายในแถว" }],
         hint: "ครูวิชัยตั้งใจจะทำอะไรเมื่อเสียงนกหวีดที่สามดังขึ้น?",
-        thai: "\"เมื่อเสียงนกหวีดที่สามดังขึ้น ฉันจะตอบรับแทนเด็ก ๆ ฉันจะเป็นลูกเสือคนสุดท้ายในแถว\" เงาหยุดนับแล้วหันมามองคุณ \"หมู่เจ็ด อีกคนเดียว\" ครูวิชัยเดินเข้ามาใกล้ คุณรู้ว่าเขากำลังจะทำอะไร คุณต้องหยุดเขาให้ได้!"
+        thai: "\"ปีนี้ ฉันอยากให้ทุกคนรู้ความจริง เมื่อเสียงนกหวีดที่สามดังขึ้น ฉันจะตอบรับแทนเด็ก ๆ ฉันจะเป็นลูกเสือคนสุดท้ายในแถว แล้วทุกอย่างก็จะจบลง\""
       },
       {
-        en: "Your flashlight shakes in your hand. This is the last puzzle of the night — solving it would be the only way to stop him and bring Tae and Mook back. (That final challenge is still being designed — coming soon.)",
-        vocab: [{ word: "still being designed", th: "ยังอยู่ระหว่างออกแบบ" }],
+        en: "02:55 AM. The shadow keeps counting in a low voice. Then, it stops. Slowly, the shadow turns to face you. \"Patrol Seven. One more.\" Mr. Wichai walks closer. You know what he is going to do. You must stop him!",
+        vocab: [{ word: "in a low voice", th: "ด้วยเสียงแผ่วเบา" }],
+        hint: "คุณต้องทำอะไรก่อนที่ครูวิชัยจะเดินมาถึง?",
+        thai: "ตีสองห้าสิบห้า เงานั้นยังคงนับด้วยเสียงแผ่วเบา แล้วก็หยุด เงาค่อยๆ หันมามองคุณ \"หมู่เจ็ด อีกคนเดียว\" ครูวิชัยเดินเข้ามาใกล้ คุณรู้ว่าเขากำลังจะทำอะไร คุณต้องหยุดเขาให้ได้!"
+      },
+      {
+        en: "Your flashlight shakes in your hand. This is the last puzzle of the night — solving it is the only way to stop him and bring Tae and Mook back.",
+        vocab: [{ word: "the last puzzle", th: "ปริศนาสุดท้าย" }],
         hint: "ภารกิจสุดท้ายของคืนนี้คืออะไร?",
-        thai: "ไฟฉายในมือคุณสั่นเทา นี่คือปริศนาสุดท้ายของคืนนี้ การไขปริศนานี้คือทางเดียวที่จะหยุดครูวิชัยและพาแต๊กับมุกกลับมาได้ (ด่านสุดท้ายนี้ยังอยู่ระหว่างออกแบบ — เร็ว ๆ นี้)"
+        thai: "ไฟฉายในมือคุณสั่นเทา นี่คือปริศนาสุดท้ายของคืนนี้ การไขปริศนานี้คือทางเดียวที่จะหยุดครูวิชัยและพาแต๊กับมุกกลับมาได้"
       }
     ]
   }
@@ -1383,6 +1402,99 @@ const EPISODE_MISSIONS = { 1: MISSIONS, 2: EP2_MISSIONS, 3: EP3_MISSIONS, 4: EP4
 function missionForEpisode(ep, tier){
   const table = EPISODE_MISSIONS[ep];
   return table ? table[tier] : undefined;
+}
+
+// ---- EP5 final challenge: word-guess puzzle (replaces the originally
+// planned Contexto-style semantic-similarity game, which needs an AI/API
+// backend this static game doesn't have). Letter-guess format instead,
+// themed around the flashlight (losing battery bars on a wrong guess)
+// rather than a literal hangman figure. ----
+const EP5_WORD_PUZZLE = {
+  word: "WHISTLE",
+  clueEn: "You put it in your mouth and blow. Mr. Wichai used it every night at camp — and he blew it three times that night, too.",
+  clueTh: "ของที่ใส่ปากแล้วเป่า ครูวิชัยใช้มันทุกคืนที่ค่าย และคืนนั้นก็เป่ามันสามครั้งด้วยเช่นกัน",
+  maxWrong: 6
+};
+let wgGuessed = [];
+let wgWrongCount = 0;
+let wgSolved = false;
+
+function renderEp5ChallengeScreen(){
+  wgGuessed = [];
+  wgWrongCount = 0;
+  wgSolved = false;
+  document.getElementById("wg-clue").innerHTML =
+    `<p class="mission-instruction-en">${escapeHtml(EP5_WORD_PUZZLE.clueEn)}</p>
+     <p class="mission-instruction-en is-thai">${escapeHtml(EP5_WORD_PUZZLE.clueTh)}</p>`;
+  document.getElementById("wg-feedback").textContent = "";
+  document.getElementById("next-area-screen-ep5-challenge").innerHTML = "";
+  renderWgBattery();
+  renderWgWord();
+  renderWgKeyboard();
+}
+
+function renderWgBattery(){
+  const left = EP5_WORD_PUZZLE.maxWrong - wgWrongCount;
+  const bar = document.getElementById("wg-battery-bar");
+  bar.innerHTML = Array.from({ length: EP5_WORD_PUZZLE.maxWrong }, (_, i) =>
+    `<span class="wg-battery-seg${i < left ? " on" : ""}"></span>`
+  ).join("");
+}
+
+function renderWgWord(){
+  const row = document.getElementById("wg-word-row");
+  row.innerHTML = EP5_WORD_PUZZLE.word.split("").map(ch =>
+    `<span class="wg-letter-box${wgGuessed.includes(ch) ? " revealed" : ""}">${wgGuessed.includes(ch) ? ch : ""}</span>`
+  ).join("");
+}
+
+function renderWgKeyboard(){
+  const kb = document.getElementById("wg-keyboard");
+  const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+  kb.innerHTML = letters.map(ch => {
+    const used = wgGuessed.includes(ch);
+    const correct = used && EP5_WORD_PUZZLE.word.includes(ch);
+    const cls = used ? (correct ? " wg-key-correct" : " wg-key-wrong") : "";
+    return `<button class="wg-key${cls}" data-letter="${ch}" ${used ? "disabled" : ""}>${ch}</button>`;
+  }).join("");
+  kb.querySelectorAll(".wg-key").forEach(btn => {
+    btn.onclick = () => guessWgLetter(btn.dataset.letter);
+  });
+}
+
+function guessWgLetter(letter){
+  if(wgSolved || wgGuessed.includes(letter)) return;
+  wgGuessed.push(letter);
+  const fb = document.getElementById("wg-feedback");
+  if(EP5_WORD_PUZZLE.word.includes(letter)){
+    const allRevealed = EP5_WORD_PUZZLE.word.split("").every(ch => wgGuessed.includes(ch));
+    if(allRevealed){
+      wgSolved = true;
+      fb.textContent = "เก่งมาก! ไขคำได้แล้ว / Solved it!";
+      const nextArea = document.getElementById("next-area-screen-ep5-challenge");
+      nextArea.innerHTML = `<button class="btn-primary" onclick="goTo('screen-ending')">NEXT</button>`;
+    } else {
+      fb.textContent = "ถูกต้อง! / Correct letter!";
+    }
+  } else {
+    wgWrongCount++;
+    researchStats.missionWrong++;
+    if(wgWrongCount >= EP5_WORD_PUZZLE.maxWrong){
+      // Never hard-fails the player — flashlight "runs out" but the word is
+      // revealed and they move on, same forgiving spirit as the rest of
+      // the game's reading stages.
+      wgGuessed = EP5_WORD_PUZZLE.word.split("");
+      wgSolved = true;
+      fb.textContent = "ไฟฉายใกล้หมดแบตแล้ว แต่เรารู้คำตอบแล้ว! / Flashlight's almost out — but we found the word!";
+      const nextArea = document.getElementById("next-area-screen-ep5-challenge");
+      nextArea.innerHTML = `<button class="btn-primary" onclick="goTo('screen-ending')">NEXT</button>`;
+    } else {
+      fb.textContent = "ยังไม่ถูก ลองตัวอื่นดู / Not quite — try another letter.";
+    }
+  }
+  renderWgBattery();
+  renderWgWord();
+  renderWgKeyboard();
 }
 // How many episodes currently exist for a tier — only A1 has EP3-5 so far;
 // the other three CEFR tiers still stop after EP2 (same as before).
@@ -1822,6 +1934,7 @@ function goTo(screenId, opts){
   if(screenId === "screen-pet-gacha") renderPetGachaScreen();
   if(screenId === "screen-boss-fight") startBossFight();
   if(screenId === "screen-boss-victory") launchFireworks();
+  if(screenId === "screen-ep5-challenge") renderEp5ChallengeScreen();
 
   if(MUSIC_SCREENS.includes(screenId)) startBgMusic();
   else stopBgMusic();
@@ -3251,9 +3364,19 @@ function renderMatchStage(stage){
       `<figure class="doc-image-item"><img class="doc-image" src="${escapeHtml(img.src)}" alt="">${img.caption ? `<figcaption>${escapeHtml(img.caption)}</figcaption>` : ""}</figure>`
     ).join("")}</div>` :
     (stage.image ? `<img class="doc-image" src="${escapeHtml(stage.image)}" alt="">` : "");
+  // Some match stages (e.g. a full witness statement to read before sorting
+  // evidence) carry their reading passage in stage.table (caption + note),
+  // the same shape used by quiz stages — render it here too, or the player
+  // never sees the document and can't actually answer the situations below.
+  const tableBlock = stage.table ? `
+    <div class="doc-caption">${escapeHtml(stage.table.caption)}</div>
+    ${stage.table.note ? `<div class="mission-text diary-text">${escapeHtml(stage.table.note)}</div>` : ""}
+    ${stage.table.rows ? buildTableHtml(stage.table) : ""}
+  ` : "";
   body.innerHTML = `
     ${stageHeader(stage, stageKey)}
     ${imageHtml}
+    ${tableBlock}
     ${stage.hideRulesList ? "" : `<div class="doc-caption">${escapeHtml(stage.listCaption || "RULES")}</div><ol class="rules-list">${rulesHtml}</ol>`}
     <div class="quiz-progress" id="match-progress"></div>
     <div id="match-situation-image"></div>
