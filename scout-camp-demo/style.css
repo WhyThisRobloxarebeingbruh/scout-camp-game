@@ -256,6 +256,10 @@ html,body{margin:0;padding:0;height:100%;background:radial-gradient(ellipse at 5
 /* Mission */
 .mission-panel{margin-top:14px;background:rgba(243,234,211,.06);border:1px dashed rgba(232,194,103,.4);
   border-radius:12px;padding:16px;text-align:left;}
+.stage-story-row{display:flex;align-items:flex-start;gap:10px;margin-bottom:14px;padding-bottom:12px;
+  border-bottom:1px solid rgba(232,194,103,.25);}
+.stage-story-line{font-size:.88rem;line-height:1.7;color:#e8dcc0;font-style:italic;margin:0;flex:1;}
+.stage-story-line.is-thai{color:#f3ead3;}
 .mission-label{font-size:.7rem;letter-spacing:1.5px;color:var(--accent);font-weight:800;margin-bottom:10px;}
 .mission-text{font-size:.92rem;line-height:1.7;color:var(--paper);white-space:pre-line;margin-bottom:14px;
   font-family:"Courier New",monospace;background:rgba(0,0,0,.25);padding:12px;border-radius:8px;}

@@ -877,10 +877,24 @@ const STORY_SCREENS = {
     nextLabel: "NEXT",
     passages: [
       {
-        en: "You finish reading both statements. Then Uncle Chom steps out of the dark, keys jingling in his hand. \"Uncle Chom? What are you doing here?\" \"Don't believe everything in those papers,\" he says. \"I was the little one.\"",
+        en: "You finish reading both statements. Then Uncle Chom steps out of the dark, keys jingling in his hand. Tae looks surprised. \"Uncle Chom? What are you doing here?\" \"Don't believe everything in those papers,\" he says.",
+        vocab: [{ word: "jingling", th: "เสียงกุญแจกระทบกัน" }],
+        hint: "ลุงชมเดินออกมาจากความมืดพร้อมอะไรในมือ?",
+        thai: "คุณอ่านคำให้การทั้งสองฉบับจบ แล้วลุงชมก็เดินออกมาจากความมืด มือถือพวงกุญแจ แต๊ทำหน้าแปลกใจ \"ลุงชม? มาทำอะไรที่นี่ครับ?\" \"อย่าเชื่อทุกอย่างในเอกสารพวกนั้น\" ลุงชมพูด"
+      },
+      {
+        en: "\"What do you mean?\" Tae asks. Uncle Chom looks at you and Tae. He takes a deep breath. \"I was the little one.\"",
+        quote: true,
         vocab: [{ word: "I was the little one", th: "ฉันคือ \"คนตัวเล็ก\" ที่พูดถึง (ชมเอง)" }],
         hint: "ลุงชมเฉลยว่าตัวเองคือใครในเรื่องราวนี้?",
-        thai: "คุณอ่านคำให้การทั้งสองฉบับจบ แล้วลุงชมก็เดินออกมาจากความมืด มือถือพวงกุญแจ \"ลุงชม? มาทำอะไรที่นี่ครับ?\" \"อย่าเชื่อทุกอย่างในเอกสารพวกนั้น\" ลุงชมพูด \"ฉันคือคนตัวเล็กคนนั้น\""
+        thai: "\"หมายความว่ายังไงครับ?\" แต๊ถาม ลุงชมมองมาที่คุณกับแต๊ สูดหายใจลึก ๆ \"ฉันคือคนตัวเล็กคนนั้น\""
+      },
+      {
+        en: "Tae looks at him in surprise. Uncle Chom takes out an old paper. \"I have something to show you.\"",
+        image: "images/ep4-chom-photo.jpg",
+        vocab: [{ word: "takes out", th: "หยิบออกมา" }],
+        hint: "ลุงชมหยิบอะไรออกมาให้ดู?",
+        thai: "แต๊มองลุงชมด้วยความประหลาดใจ ลุงชมหยิบกระดาษเก่า ๆ ออกมา \"ฉันมีอะไรจะให้ดู\""
       },
       {
         en: "\"Mr. Wichai said Tawan ran away,\" you say. \"But Chom said Tawan saved him!\" Tae says. \"Who should we believe?\" Tae looks around and shouts, \"Hey! If you're here, show yourself! HERE! I'm right here! Come and get me!\"",
@@ -1109,6 +1123,8 @@ const EP3_A1_MISSION = {
       kind: "sequence",
       label: "เอกสาร 2 / Document 2",
       title: "Tawan's Scout Camp Logbook — January 24, 1998",
+      storyEn: "Under the old things, you find an old book with dust on it. You pick it up and look at the cover. \"It's the old scout camp book...\" Tae says. You open the book. Some pages are missing. The pages are not in the right order. You look at them. They tell the story of the scout camp in 1998.",
+      storyTh: "ใต้อุปกรณ์เก่า ๆ คุณพบสมุดเล่มหนึ่งที่เต็มไปด้วยฝุ่น คุณหยิบมันขึ้นมาดูที่ปก \"นี่มันสมุดค่ายลูกเสือเล่มเก่านี่...\" แต๊พูด คุณเปิดสมุดออกดู บางหน้าหายไป และหน้าที่เหลือก็เรียงสลับกันหมด คุณอ่านดูแล้วพบว่ามันเล่าเรื่องราวค่ายลูกเสือเมื่อปี 1998",
       instructionTh: "สมุดบันทึกค่ายลูกเสือของตะวันหน้าขาดและเรียงสลับกัน อ่านแล้วเรียงเหตุการณ์ให้ถูกต้อง",
       instructionEn: "The pages of Tawan's camp logbook are torn out and out of order. Read them and put the events back in order.",
       hint: "สังเกตช่วงเวลาในแต่ละข้อความ: today, in the afternoon, 9:00 PM, 2:10 AM, และตอนที่กลิ่นไหม้ลอยมา",
@@ -1126,6 +1142,8 @@ These torn pages from the logbook are not in the right order. Put them back in t
       kind: "quiz",
       label: "เอกสาร 3 / Document 3",
       title: "Crack the Locked Door — Fill in the Logbook",
+      storyEn: "Tae speaks quietly. \"Do you think Kru W. is Mr. Wichai?\" Just then, you and Tae see a man walking through the rain. It is Mr. Wichai! He is going to Building 1. He has an old folder and a lighter in his hands. You and Tae run after him. But when you get to Building 1, the door is locked!",
+      storyTh: "แต๊พูดเบา ๆ ว่า \"แกคิดว่าครูดับเบิลยูคืออาจารย์วิชัยรึเปล่า?\" พอดีกับที่คุณกับแต๊เห็นชายคนหนึ่งเดินฝ่าสายฝนมา เป็นอาจารย์วิชัย! เขากำลังมุ่งหน้าไปตึก 1 มือถือโฟลเดอร์เก่า ๆ กับไฟแช็ก คุณกับแต๊วิ่งตามไป แต่พอถึงตึก 1 ประตูกลับถูกล็อกไว้!",
       instructionTh: "อ่านข้อความจากสมุดบันทึก แล้วเลือกคำที่เติมลงในช่องว่างแต่ละข้อให้ถูกต้อง เพื่อปลดล็อกประตู",
       instructionEn: "Read the logbook passage, then choose the word that correctly fills each numbered blank to unlock the door.",
       text: `Today, we had many scout activities. We put up our tents and learned how to tie knots. Kru W. taught us how to use a compass 1.)___ read a map. The little one was the youngest boy in Group 7. He was good at these activities and always helped his friends.
@@ -3050,7 +3068,14 @@ function renderStage(){
 // This applies ONLY to the instruction line — story text, dialogue, clues,
 // puzzles and answers are never auto-translated.
 function stageHeader(stage, stageKey){
+  const storyBlock = stage.storyEn ? `
+    <div class="stage-story-row">
+      <p class="stage-story-line" id="story-text-${stageKey}">${escapeHtml(stage.storyEn)}</p>
+      <button class="btn-lang-toggle" id="story-toggle-${stageKey}" data-lang="en">TH</button>
+    </div>
+  ` : "";
   return `
+    ${storyBlock}
     <div class="mission-label">📋 ${escapeHtml(stage.title)}</div>
     <div class="instruction-row">
       <p class="mission-instruction-en" id="instr-text-${stageKey}">${escapeHtml(stage.instructionEn)}</p>
@@ -3062,21 +3087,43 @@ function stageHeader(stage, stageKey){
 function wireInstructionToggle(stage, stageKey){
   const btn = document.getElementById(`instr-toggle-${stageKey}`);
   const textEl = document.getElementById(`instr-text-${stageKey}`);
-  if(!btn || !textEl) return;
-  btn.onclick = () => {
-    const showingEn = btn.dataset.lang === "en";
-    if(showingEn){
-      textEl.textContent = stage.instructionTh;
-      textEl.classList.add("is-thai");
-      btn.textContent = "EN";
-      btn.dataset.lang = "th";
-    } else {
-      textEl.textContent = stage.instructionEn;
-      textEl.classList.remove("is-thai");
-      btn.textContent = "TH";
-      btn.dataset.lang = "en";
+  if(btn && textEl){
+    btn.onclick = () => {
+      const showingEn = btn.dataset.lang === "en";
+      if(showingEn){
+        textEl.textContent = stage.instructionTh;
+        textEl.classList.add("is-thai");
+        btn.textContent = "EN";
+        btn.dataset.lang = "th";
+      } else {
+        textEl.textContent = stage.instructionEn;
+        textEl.classList.remove("is-thai");
+        btn.textContent = "TH";
+        btn.dataset.lang = "en";
+      }
+    };
+  }
+
+  if(stage.storyEn){
+    const storyBtn = document.getElementById(`story-toggle-${stageKey}`);
+    const storyEl = document.getElementById(`story-text-${stageKey}`);
+    if(storyBtn && storyEl){
+      storyBtn.onclick = () => {
+        const showingEn = storyBtn.dataset.lang === "en";
+        if(showingEn){
+          storyEl.textContent = stage.storyTh;
+          storyEl.classList.add("is-thai");
+          storyBtn.textContent = "EN";
+          storyBtn.dataset.lang = "th";
+        } else {
+          storyEl.textContent = stage.storyEn;
+          storyEl.classList.remove("is-thai");
+          storyBtn.textContent = "TH";
+          storyBtn.dataset.lang = "en";
+        }
+      };
     }
-  };
+  }
 }
 
 function nextStageOrUnlock(){
